@@ -134,13 +134,13 @@ it's it's one of the cryptos and it's a big one and it's been around but you kno
 like bullshitting and you know and a lot of that was kind of convincing because you know the uh
 
 0:03:25.2 --> 0:03:30.9
-the signals were coming from places like andreason horowitz and union square ventures and sequoia
+the signals were coming from places like Andreessen Horowitz and union square ventures and sequoia
 
 0:03:30.9 --> 0:03:37.1
 capital and you know these are the firms that if you come from you know platforms and market
 
 0:03:37.1 --> 0:03:42.3
-networks and sas companies and ad tech etc i mean these are the people that you read and do business
+networks and SaaS companies and ad tech etc i mean these are the people that you read and do business
 
 0:03:42.3 --> 0:03:47.8
 with. And it's a lot of the best thinkers in the venture space. I've lost a tremendous amount of
@@ -158,7 +158,7 @@ realized that Bitcoin was totally different than all the other cryptos. And that
 see any reason for any of them to ever hold value you know over the long term versus bitcoin
 
 0:04:12.2 --> 0:04:20.8
-and it it made me then i i was not subject to gal man amnesia it made me start to be very critical
+and it it made me then i i was not subject to Gell-Mann amnesia it made me start to be very critical
 
 0:04:20.8 --> 0:04:27.6
 of everything that i read and learned coming out of the venture industry and out of you know the
@@ -167,7 +167,7 @@ of everything that i read and learned coming out of the venture industry and out
 mouths of august startup founders and etc and i just started to be very skeptical about the things
 
 0:04:33.2 --> 0:04:34.9
-that they set in every other industry too.
+that they said in every other industry too.
 
 0:04:35.8 --> 0:04:38.4
 So that kind of just rolled
@@ -245,7 +245,7 @@ I've spent also like a decade in startups, VC, investing, you know, early stage 
 And I think I read the same people that you were reading from, right?
 
 0:05:45.0 --> 0:05:53.3
-And for example, I think Mark Anderson has an essay that's probably from like 2012, 2013,
+And for example, I think Marc Andreessen has an essay that's probably from like 2012, 2013,
 
 0:05:53.3 --> 0:05:57.1
 where he talks about Bitcoin and the profound impact and blah, blah, blah,
@@ -305,10 +305,10 @@ the 90s uh really you know all the way up through probably the gfc so even even 
 they would have that version of silicon valley would have gotten it a lot more deeply uh i think
 
 0:07:11.1 --> 0:07:15.8
-the bankers started moving out to silicon valley and some of the dc firms started to function more
+the bankers started moving out to silicon valley and some of the VC firms started to function more
 
 0:07:15.8 --> 0:07:18.9
-I was banks a little bit around the dot-com,
+as banks a little bit around the dot-com,
 
 0:07:18.9 --> 0:07:22.3
 but the huge switchover
@@ -350,7 +350,7 @@ until probably 2013, 2014 that I actually was aware of how these firms were actu
 deals and that they were actually bankers, not VCs in many cases. So a classic early
 
 0:08:15.1 --> 0:08:19.5
-example of this, and Jason was probably doing this from the very beginning, but it was really
+example of this, Andreessen was probably doing this from the very beginning, but it was really
 
 0:08:19.5 --> 0:08:30.0
 obvious by 2013-14. I remember they did a Pinterest round. And so they worked with management on the
@@ -362,7 +362,7 @@ same side of the table as management and set a very high valuation and agreed to
 with a small investment. And then the only way to get into the round for everybody else was through
 
 0:08:43.2 --> 0:08:50.9
-an Andres and SPV, where they get two and 20 on the SPV plus their fund. And so it was just kind
+an Andreessen SPV, where they get two and 20 on the SPV plus their fund. And so it was just kind
 
 0:08:50.9 --> 0:08:57.1
 of, it turned into the age of packaging and marketing. And it wasn't about placing bets
@@ -425,7 +425,7 @@ that didn't have any sort of scruples to pass up.
 Bitcoin in self-custody is the revolution,
 
 0:09:53.9 --> 0:09:56.3
-but as we've recently seen with the cold card exploit,
+but as we've recently seen with the COLDCARD exploit,
 
 0:09:56.4 --> 0:10:00.4
 you could have done everything right and still fall victim to faulty software.
@@ -443,13 +443,13 @@ and that's how I found the Bitcoin Way.
 Their security experts taught me how to self-custody my Bitcoin the right way with air-gapped wallets, backups, running a node, the full architecture.
 
 0:10:16.3 --> 0:10:21.3
-None of their customers were affected by the cold card exploit because they had the proper setup.
+None of their customers were affected by the COLDCARD exploit because they had the proper setup.
 
 0:10:21.7 --> 0:10:24.9
 Bitcoin is way less stressful when it's not a solo mission.
 
 0:10:25.3 --> 0:10:34.1
-That's why a partner with the Bitcoin Way aiming to help 1,000 people get a 100% self-custody setup so they can enjoy the same sovereignty as I do.
+That's why I partner with the Bitcoin Way aiming to help 1,000 people get a 100% self-custody setup so they can enjoy the same sovereignty as I do.
 
 0:10:34.1 --> 0:10:40.0
 You can book a free intro call today with the BitcoinWay team at thebitcoinway.com slash Bram.
@@ -467,7 +467,7 @@ Most people think buying Bitcoin with a DCA strategy means one thing.
 Same amount, same interval, forever.
 
 0:10:56.6 --> 0:10:58.2
-Infity takes a different approach.
+Invity takes a different approach.
 
 0:10:58.4 --> 0:11:00.7
 They have four automated Bitcoin strategies,
@@ -482,13 +482,13 @@ depending on longer-term market conditions.
 And if you want to be more aggressive,
 
 0:11:09.5 --> 0:11:12.6
-their TurboBuy feature adds 60% extra buying power
+their Turbo Buy feature adds 60% extra buying power
 
 0:11:12.6 --> 0:11:14.2
 to every recurring purchase.
 
 0:11:14.6 --> 0:11:16.7
-Their flagship strategy, TurboBuy Plus,
+Their flagship strategy, Turbo Buy Plus,
 
 0:11:16.8 --> 0:11:19.4
 combines that extra buying power with dynamic buying,
@@ -506,7 +506,7 @@ So instead of forcing everyone into the same DCA strategy,
 you can choose how you want to stack.
 
 0:11:28.9 --> 0:11:31.5
-If you're new to Infity, download it through my link below,
+If you're new to Invity, download it through my link below,
 
 0:11:31.5 --> 0:11:33.7
 use code BRAM, that's B-R-A-M,
@@ -518,7 +518,7 @@ and earn up to 50 euros in Bitcoin
 across your first 10 recurring buys.
 
 0:11:37.8 --> 0:11:40.0
-Now have fun stacking those sets.
+Now have fun stacking those sats.
 
 0:11:41.9 --> 0:11:43.4
 So I kind of feel, you know,
@@ -530,7 +530,7 @@ perhaps it was more like the money incentives
 like you're sharing that attracted more people
 
 0:11:49.6 --> 0:11:51.5
-to crypto slash web tree
+to crypto slash Web3
 
 0:11:51.5 --> 0:11:55.9
 than rather, you know, technological profoundness
@@ -611,7 +611,7 @@ has. So they're kind of the market for lending. And that ends up being kind of j
 Bitcoin financial services anyway. It doesn't really have to be separate, which is why I think
 
 0:13:23.0 --> 0:13:28.2
-you've seen a lot of the exchanges and brokerages add lending. And then I think Ledin, which is a
+you've seen a lot of the exchanges and brokerages add lending. And then I think Ledn, which is a
 
 0:13:28.2 --> 0:13:33.5
 tether company now, I think they're getting into brokerage, right? Because it's just another
@@ -629,7 +629,7 @@ there are better financial partners and worse financial partners. But it is a co
 business. It probably historically, I don't even know if the entire industry broadly because
 
 0:14:02.0 --> 0:14:06.8
-there's been so many bad companies it's probably been negative some and i think like the best
+there's been so many bad companies it's probably been negative-sum and i think like the best
 
 0:14:06.8 --> 0:14:12.1
 miners just kind of eat the lunch of all the other ones so you know you better be really good and you
@@ -680,7 +680,7 @@ and so can fidelity and you know morgan stanley i don't know if they have real b
 got multiple private funds and they have their etf now so i think the vast majority of the volumes
 
 0:15:45.8 --> 0:15:51.0
-is going through crypto exchanges and then trad fi firms that are mostly selling paper products
+is going through crypto exchanges and then TradFi firms that are mostly selling paper products
 
 0:15:51.0 --> 0:15:57.6
 and occasionally on-chain bitcoin i kind of want to focus also on on education on on bitcoin i
@@ -773,7 +773,7 @@ one or two or three things that I'd basically heard or read from other people. A
 actually the subject of my speech to kick off Pacific Bitcoin in 2023, which is about when it
 
 0:18:42.8 --> 0:18:48.8
-really crystallized for me so i'm you know four years into swan which i started in fall of 2019
+really crystallized for me so i'm you know four years into Swan which i started in fall of 2019
 
 0:18:48.8 --> 0:18:54.9
 basically and after four years i was kind of hitting that you know to kind of keep trotting
@@ -782,10 +782,10 @@ basically and after four years i was kind of hitting that you know to kind of ke
 this stuff out and keep doing it and uh you know i really credit my my cousin uh excited to go see
 
 0:19:02.0 --> 0:19:09.0
-cameron's uh cameron get married out in uh out in california next month um he came to a swan salon
+cameron's uh cameron get married out in uh out in california next month um he came to a Swan salon
 
 0:19:09.0 --> 0:19:14.1
-that was that's our monthly event series for private clients of swan and i was just you know
+that was that's our monthly event series for private clients of Swan and i was just you know
 
 0:19:14.1 --> 0:19:18.5
 sharing with him after that i kind of it was a little draining to be on stage because i felt
@@ -908,10 +908,10 @@ So it's hard because I've talked about this before
 and other people are better at it than me.
 
 0:21:00.8 --> 0:21:20.7
-You know, so like, it's like, I don't want to go in and talk about layered money when, you know, Nick Batia came up with the concept, you know, or, you know, I think I did a video about, you know, the 168 years between the invention of the telegraph and Bitcoin and how that was just such a weird interregnum period where contract and settlement happened at different times.
+You know, so like, it's like, I don't want to go in and talk about layered money when, you know, Nik Bhatia came up with the concept, you know, or, you know, I think I did a video about, you know, the 168 years between the invention of the telegraph and Bitcoin and how that was just such a weird interregnum period where contract and settlement happened at different times.
 
 0:21:20.7 --> 0:21:24.9
-but that's obviously straight from Broken Money with Lynn Alden.
+but that's obviously straight from Broken Money with Lyn Alden.
 
 0:21:25.0 --> 0:21:27.2
 And I know I'm not doing as good a job as she is,
@@ -956,7 +956,7 @@ have permission to go and basically like use a cheat sheet and go back to the be
 come out before you actually have a duty you have a duty to go back and like you know do your own
 
 0:22:12.4 --> 0:22:18.7
-version of you know stefan laver's introduction to austrian economics episode 71 from like 2017
+version of you know Stephan Livera's introduction to austrian economics episode 71 from like 2017
 
 0:22:18.7 --> 0:22:20.8
 or 2018 like your audience
@@ -1067,7 +1067,7 @@ And we don't talk about it much in the Bitcoin community, which is that, you kno
 There is no imminent collapse.
 
 0:24:30.2 --> 0:24:34.7
-I never believed in, you know, Waymar hyperinflation happening next year.
+I never believed in, you know, Weimar hyperinflation happening next year.
 
 0:24:34.9 --> 0:24:39.9
 I didn't believe it in 2020 or 22 or 24, and I don't believe in it in 2026 either.
@@ -1169,13 +1169,13 @@ up a credit card and sell a little bitcoin to pay off that credit card you know 
 you if you want to make that your your only store of value it's rather easy to do uh in my i think
 
 0:26:49.1 --> 0:26:55.0
-most people most bitcoiners and swan private clients i mean it's they keep enough fiat around
+most people most bitcoiners and Swan private clients i mean it's they keep enough fiat around
 
 0:26:55.0 --> 0:27:00.7
 to pay the next few months of bills because it's just convenience factor you know or maybe a little
 
 0:27:00.7 --> 0:27:05.9
-bit more than that if they are worried that bitcoin might you know go down 80 as it sometimes
+bit more than that if they are worried that bitcoin might you know go down 80% as it sometimes
 
 0:27:05.9 --> 0:27:12.8
 has in the past but that's really it you know you can be mostly bitcoin today or all bitcoin if you
@@ -1193,7 +1193,7 @@ that has to happen but it's it's open to you right now if you choose to i talked
 republic of congo today and for example the congo is one of the countries that i think seven or nine
 
 0:27:36.4 --> 0:27:41.3
-countries that have the central afghan franc or something right so their main currency is a
+countries that have the Central African franc or something right so their main currency is a
 
 0:27:41.3 --> 0:27:48.4
 currency created by france who doesn't use that currency internally uh actually only to buy uh
@@ -1346,7 +1346,7 @@ the euro will be gone before 2050 I think so too actually yeah I don't I don't k
 way of kind of sticking around longer than you think so i don't know like if i were going to say
 
 0:30:38.0 --> 0:30:45.2
-what year is like my over under where 50 of the time it would be dead before and 50 after yes
+what year is like my over under where 50% of the time it would be dead before and 50 after yes
 
 0:30:45.2 --> 0:30:51.2
 easier to do on a country by country basis because i could see like a very small subset still keeping
@@ -1529,7 +1529,7 @@ how it just practically goes
 or this is not from first principles
 
 0:35:23.7 --> 0:35:27.1
-he's been collecting a bunch of gold stars
+Like if something has happened... He's been collecting a bunch of gold stars
 
 0:35:27.1 --> 0:35:29.0
 from enablers
@@ -1691,7 +1691,7 @@ then they don't have the the right well they just they just will get fucking vot
 because people don't like that yeah you know it boils down this is something that uh i talked
 
 0:39:08.7 --> 0:39:14.1
-about with safe dean on a on a show with him a few months ago you know and he the the whole article
+about with Saifedean on a on a show with him a few months ago you know and he the the whole article
 
 0:39:14.1 --> 0:39:21.6
 and video i did was basically um just pulling back the layers of the onion of something he said
@@ -1736,10 +1736,10 @@ themselves and how much thievery they've accomplished they've completely lost th
 moral high ground in that argument now i also have seen you talk about you know uh 6102 right
 
 0:40:37.7 --> 0:40:43.5
-the gold seizure and that this idea of taking wealth i think in europe you know i saw christine
+the gold seizure and that this idea of taking wealth i think in europe you know i saw Christine
 
 0:40:43.5 --> 0:40:48.6
-lagart talk about you know there's x amount of money in savings accounts which is not productive
+Lagarde talk about you know there's x amount of money in savings accounts which is not productive
 
 0:40:48.6 --> 0:40:53.7
 we should make it productive you know they're slowly kind of like upping you know going up the
@@ -1901,7 +1901,7 @@ really fun. And I think that's a big part of it. And they don't go down the rabb
 because it just, it looks and feels like a stock. It's something that, you know,
 
 0:43:00.7 --> 0:43:04.2
-skewnomorphically designed. It's now just showing up in your brokerage account and you don't really
+skeuomorphically designed. It's now just showing up in your brokerage account and you don't really
 
 0:43:04.2 --> 0:43:14.1
 feel like it has to be any different than a stock. But because there's very minimal bounce rate,
@@ -1934,7 +1934,7 @@ The early ones are already here. Two-thirds to three-quarters of our new clients
 this year already had an ETF.
 
 0:43:50.1 --> 0:43:53.2
-And then they saw a Lin Alden interview
+And then they saw a Lyn Alden interview
 
 0:43:53.2 --> 0:43:54.9
 or saw me on YouTube or whatever
@@ -2138,7 +2138,7 @@ but do something productive, make sure you get some sun, make sure you get some
 exercise uh spend some time with your family and buy bitcoin and if you do those five things
 
 0:47:23.1 --> 0:47:28.0
-every day and i've been doing that since swan launched i guess we launched our recurring
+every day and i've been doing that since Swan launched i guess we launched our recurring
 
 0:47:28.0 --> 0:47:34.7
 plans in like march of 2020 so i've bought i think initially it was weekly and then after like a year
@@ -2150,7 +2150,7 @@ we turned on daily so i'm buying you know at least weekly for six plus years and
 and a half years or something i just think that's the best way to go i think you should make the
 
 0:47:44.7 --> 0:47:47.5
-decision once and just, you know, Bitcoin and shell.
+decision once and just, you know, Bitcoin and chill.
 
 0:47:48.1 --> 0:47:51.9
 Yeah, I agree. All right. I want to ask you my last question and I ask everyone the same question,
