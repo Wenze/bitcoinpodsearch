@@ -1,0 +1,2051 @@
+0:00:00.0 --> 0:00:15.0
+A hackermares doesn't need your
+
+0:00:15.0 --> 0:00:18.0
+his accounts, including Coinbase -♪.ymmen.
+
+0:00:18.0 --> 0:00:21.7
+And with AI, hackers no longer only go after the rich.
+
+0:00:21.7 --> 0:00:25.3
+If you hold a little Bitcoin, you are a target too.
+
+0:00:25.3 --> 0:00:30.2
+We get into how a SIM swap really works, why a strong passworddisplaystyle
+
+0:00:30.2 --> 0:00:33.5
+and the free steps thatCUBE
+
+0:00:33.5 --> 0:00:43.1
+the
+
+0:00:43.1 --> 0:00:50.2
+to support my journey. Thanks a lot. Now, let's dive in to this episode. There's so much
+
+0:00:50.2 --> 0:00:56.5
+cybersecurity stuff going on that I thought it would be very interesting to talk to you.
+
+0:00:56.8 --> 0:01:02.3
+You've been in the cybersecurity space for over two decades. And I thought it would
+
+0:01:02.3 --> 0:01:08.0
+be interesting to kind of like start this conversation asking you what is a like widely
+
+0:01:08.0 --> 0:01:14.3
+accepted security best practice today that you actually think is a complete illusion? Like what
+
+0:01:14.3 --> 0:01:19.0
+What is something that people are doing that basically, you know, has nocedented
+
+0:01:19.0 --> 0:01:22.3
+real purpose in actually protecting yourself?
+
+0:01:23.2 --> 0:01:23.8
+Yeah.
+
+0:01:23.9 --> 0:01:25.6
+You know, that's a really good, that's a really good question.
+
+0:01:25.7 --> 0:01:30.8
+I mean, I think if somebody is trying to secure themselves or be private, there's
+
+0:01:30.8 --> 0:01:32.3
+always some value in it.
+
+0:01:33.1 --> 0:01:37.7
+But I would say that the one, one thing that kind of stands out would be, you know,
+
+0:01:37.7 --> 0:01:41.6
+I always tell people you got to use a VPN.𝘢𝘭𝘭𝘭𝘭𝘭𝘭𝘭𝘭
+
+0:01:41.6 --> 0:01:45.0
+like 99.9ngth of the time, unless the website won't let me.
+
+0:01:46.0 --> 0:01:52.2
+But I would say that the biggest myth is this data privacy where you can just go off
+
+0:01:52.2 --> 0:01:59.0
+grid, where if a cybersecurity company or some kind of service provider is telling you
+
+0:01:59.0 --> 0:02:03.9
+that they can take you off grid, that they can make you invisible, that you're not going
+
+0:02:03.9 --> 0:02:07.7
+mpreage, that you have
+
+0:02:07.7 --> 0:02:13.4
+social media for example,, and that you contrary to it, or that somebody's got this special
+
+0:02:13.4 --> 0:02:16.9
+feature that somehow they're just going to completely hide your identity.
+
+0:02:16.9 --> 0:02:24.8
+but you're using the internet or you're using mobile phones and mobile service i think in in
+
+0:02:24.8 --> 0:02:32.6
+2026 it's nearly impossible and the reason being is that there's so many different ways that google
+
+0:02:32.6 --> 0:02:40.3
+apple and all these different companies can track us from uh simply doing things like fingerprint
+
+0:02:40.3 --> 0:02:49.2
+browsing subset or adware or uh there's device you know mobile phone fingerprinting where they're
+
+0:02:49.2 --> 0:02:54.0
+actually fingerprinting your mobile phone so like everybody's phone like your phone has its own
+
+0:02:54.0 --> 0:03:01.0
+fingerprint mine does we have consistency in the number in the apps that we have the font size
+
+0:03:01.0 --> 0:03:06.6
+we use the settings we use on that and those kind of things get fingerprinted the cpu of your phone
+
+0:03:06.6 --> 0:03:13.8
+all these things that are consistentcalm be uh tracked and fingerprinted to you so you could go
+
+0:03:13.8 --> 0:03:21.1
+to a website in the u.s and it fingerprints you there and then you go to a website that is hosted
+
+0:03:21.1 --> 0:03:28.2
+out of singapore and totally unrelated but they might be able to link you and so i would say data
+
+0:03:28.2 --> 0:03:33.4
+privacy right now is very very difficult and there's a there's a number of different reasons for that
+
+0:03:33.4 --> 0:03:41.4
+but a lot of it has to do with the fact that they can track bluetooth devices or uh apple air tags
+
+0:03:41.4 --> 0:03:45.1
+or you go home and you're behind a Wi-Fi that you payÿÿ in your own name.
+
+0:03:45.6 --> 0:03:46.0
+You think that your device is, secret, private, private, private, private, private, private,
+
+0:03:46.0 --> 0:03:53.5
+you think that your device is secret.), but your phone's recognizing Wi-Fi routers next door,
+
+0:03:53.6 --> 0:03:56.9
+above you, below you, where you live inaints and condos.
+
+0:03:58.2 --> 0:04:00.6
+And so it's over a short period of time.
+
+0:04:00.6 --> 0:04:06.6
+If somebody wants to track you like aihood, it's pretty difficult to avoid
+
+0:04:06.6 --> 0:04:06.6
+Yeah.
+
+0:04:06.6 --> 0:04:13.6
+Yeah. Um, you started working in, uh, telecom security after you were attacked. I think it
+
+0:04:13.6 --> 0:04:18.9
+was a SIM swap right now. I've heard of SIM swaps, right? Nowhuma. I've heard of SIM swaps as in,
+
+0:04:19.0 --> 0:04:24.3
+you know, that is something that can happen. I'm not sure if it's actually, uh, dependent on the
+
+0:04:24.3 --> 0:04:29.2
+country that you, um, live in. So for example, I'mCameron, I'm not sure how big this is
+
+0:04:29.2 --> 0:04:33.8
+in my country, in the Netherlands or for over generalrix in Europe. Like I know stuff like
+
+0:04:33.8 --> 0:04:40.5
+this happens in the u.s um but yeah i wonder like how how did that go what what does did what does
+
+0:04:40.5 --> 0:04:47.7
+being sim swapped mean how did that work in in in your case and yeah did you figure out whoELIPE
+
+0:04:47.7 --> 0:04:53.6
+who did it or is that impossible like how doesCameron like that work yeah well i put in
+
+0:04:53.6 --> 0:05:00.3
+cybersecurity since 2001 and was lucky enough to co-founduffled where the company got acquired one
+
+0:05:00.3 --> 0:05:05.2
+got acquired by, one got acquired by Microsoft. Another one got acquired by Cisco Systems.conds,
+
+0:05:05.2 --> 0:05:10.4
+IBand so I kind of had the bug in me. And around 2017 Columbine, I went off to start my own.
+
+0:05:10.4 --> 0:05:16.6
+I got into Bitcoin and in crypto and blockchain around 2016. And then 2017,
+
+0:05:16.6 --> 0:05:21.5
+I actually wanted to get outitute cybersecurity. And so I was just self-funding 보� and
+
+0:05:21.5 --> 0:05:27.1
+a programmer that worked for me and we were developing mobile apps. And through that
+
+0:05:27.1 --> 0:05:32.8
+process i got mobile hacked so i got sin swap my mobile account stolen away from me iJi
+
+0:05:32.8 --> 0:05:40.9
+xual in arizona driving to visit my parents my mobile phone all sudden went dead and i i was
+
+0:05:41.5 --> 0:05:46.8
+i was right if anyone's ever been in between phoenix and tucson it's just it's just desert
+
+0:05:46.8 --> 0:05:52.8
+basically it's full there's nothing there and i thought that maybe the cell towers just didn't
+
+0:05:52.8 --> 0:05:59.0
+yeah i was getting disconnected then i was hoping that well maybe my credit card expired or something
+
+0:05:59.6 --> 0:06:04.6
+but it turns out that somebody stole my mobile account away for 61 minutes and then when i
+
+0:06:04.6 --> 0:06:15.5
+ignty got to wi-fi about].. minutes laterdisplaystyle resets went up my phone so the base account they got a cloud of bank accounts
+
+0:06:16.5 --> 0:06:23.1
+uh one of one of my primary personal ìemails which can be verywoo devastating but they they got into six
+
+0:06:23.1 --> 0:06:29.3
+accounts in total and then they and and but the the one thing that i didn't know they could do
+
+0:06:29.3 --> 0:06:32.8
+at the time was they actually ported the number back to my phone so they tried to hide it
+
+0:06:35.4 --> 0:06:40.8
+i found out and when that happens the carriers go go into liability sashimi
+
+0:06:40.8 --> 0:06:45.2
+and so they're not trying to protect the hacker but they're they're just protecting themselves
+
+0:06:45.2 --> 0:06:52.0
+but they end up now protecting the hacker more than they are protecting you you can't get in
+
+0:06:52.0 --> 0:06:59.7
+file a police report. You can call the line for the police and they're not going to give
+
+0:06:59.7 --> 0:07:04.2
+them answers. You basically have to hire an attorney just to try and find out what happened
+
+0:07:04.2 --> 0:07:12.5
+to you. I actually social engineered one of the phone stores back to find out what actually
+
+0:07:12.5 --> 0:07:20.4
+happened to me. I was angry for almost 90 days. I happened to be up in South Lake Tahoe. I see a
+
+0:07:20.4 --> 0:07:24.8
+phone store there I was kind ofÿÿÿÿ in the mood and my wife wanted to go off and like
+
+0:07:24.8 --> 0:07:30.0
+going to grocery store orymmen so I needed to find something to do during that 10
+
+0:07:30.0 --> 0:07:36.3
+minute period so I went into the store and told I travel a lot that somebody
+
+0:07:36.3 --> 0:07:39.7
+iscilla helped me on this specific date I thought Idisplaystyle my phone they switched
+
+0:07:39.7 --> 0:07:45.6
+my phone over and then I found an hour later and I promised I was gonna send
+
+0:07:45.6 --> 0:07:52.6
+them a gift card and I just, I totally forgot where I was, where I even was. And I was able
+
+0:07:52.6 --> 0:07:57.9
+to social engineer them into giving me the employee ID that did it. And through that
+
+0:07:57.9 --> 0:08:02.9
+employee IDindeer, and-and they also told me that it was out of Memphis Tennessee. And subur
+
+0:08:02.9 --> 0:08:07.9
+And soELIPE, and I was doing a couple Google searches, looked
+
+0:08:07.9 --> 0:08:13.4
+I did locate the person, I did identify who it was, and it ended up being it was a phone
+
+0:08:13.4 --> 0:08:20.5
+store employee. When Inosis the carrier app almost 90 days later, that's when they finally
+
+0:08:20.5 --> 0:08:24.9
+told me what had happened, that it was the employee's last day at this particular third
+
+0:08:24.9 --> 0:08:31.8
+part of your home store, and that they simp swap three people at the end of the day, in
+
+0:08:31.8 --> 0:08:35.1
+the afternoon, and I happen to be one of those lucky people.
+
+0:08:35.1 --> 0:08:43.3
+So evenHarry is 4,500 miles away, 4,000 miles away, they picked me out and were able
+
+0:08:43.3 --> 0:08:48.2
+to simp swap me, even though I have no relationship with them통령, so my assumption is maybe
+
+0:08:48.2 --> 0:08:52.9
+they saw me on a website, maybe they saw like my startup, that I had to do something with
+
+0:08:52.9 --> 0:09:00.6
+this you know crypto startup and thought Xian would be a good target but that hit I did not want to
+
+0:09:00.6 --> 0:09:05.3
+I've never woken upindistinct like hey I'd really want toDave start aindeer
+
+0:09:05.3 --> 0:09:13.3
+secure grooving carrier and what happened was I figured somebody had to solve this
+
+0:09:13.3 --> 0:09:19.6
+I found somebody out in California who said that they've solved it they happen to be into Bitcoin
+
+0:09:19.6 --> 0:09:23.4
+They -♪, they're a prettyELIPE name in Bitcoin at
+
+0:09:23.4 --> 0:09:28.4
+So we kind of hit it off, and I said, hey,ronting, this, hey,, �,
+
+0:09:28.4 --> 0:09:30.5
+I build companies, -♪ security companies.
+
+0:10:01.7 --> 0:10:10.7
+The cold card is the revolution electromagnet, but as we've recently Presiding, you could have done everything right and still fall victim to faulty software.
+
+0:10:10.7 --> 0:10:18.7
+When I realized I never had the proper setup, even though I thought I knew I needed help and that's how I found Bitcoin.
+
+0:10:18.7 --> 0:10:25.7
+Their security experts taught me how to self custody my Bitcoin the right way with air hott wallets,, backups, runningSarah, the full architecture.
+
+0:10:25.7 --> 0:10:31.7
+None of their customers were affected by the cold card exploit because they had the proper, the proper setup.
+
+0:10:31.7 --> 0:10:34.9
+Bitcoin is way less stressful when it's not a solo nanomission.
+
+0:10:35.3 --> 0:10:44.0
+That's why I partner with the Bitcoin hottie aiming to help 1000 people get a 100% self-custody setup so they can enjoy the same sovereignty as I do.
+
+0:10:44.0 --> 0:10:50.0
+You can book a free intro call today with the Bitcoin hottie team at thearpie Demokraten.com slash brubers.
+
+0:10:50.2 --> 0:10:54.8
+You'll end up with a bulletproof setup, more skills and more confidence.
+
+0:10:55.1 --> 0:10:57.7
+That's thebitcoin hottieJake.com slash brams.
+
+0:10:57.7 --> 0:11:01.3
+Most people think buying Bitcoin
+
+0:11:01.3 --> 0:11:03.3
+with a DCA strategy means one thing.
+
+0:11:03.3 --> 0:11:06.3
+Same amount, same amount, same interval, heavens forever.
+
+0:11:06.3 --> 0:11:08.3
+Infity takes a different approach.
+
+0:11:08.3 --> 0:11:10.3
+They -♪ have four automated Bitcoin strategies,
+
+0:11:10.3 --> 0:11:12.3
+ranging, ranging from simple set and forget DCA
+
+0:11:12.3 --> 0:11:15.3
+to strategies that adjust how much you buyktop
+
+0:11:17.3 --> 0:11:19.3
+And if you want to be more aggressive,
+
+0:11:19.3 --> 0:11:22.3
+their TurboBuy feature at 60%
+
+0:11:22.3 --> 0:11:28.0
+every recurring purchase. Their flagship strategy, Turbo Buy Plus, combines that extra buying
+
+0:11:28.0 --> 0:11:33.8
+power with dynamic buying, buying more when Bitcoin is cheaper and lessSince it's overheated.
+
+0:11:33.8 --> 0:11:38.3
+So instead of forcing everyone into the same DCA strategy, you can choose how you want
+
+0:11:38.3 --> 0:11:39.3
+to stack.
+
+0:11:39.3 --> 0:11:43.8
+If you're new to Infty, download itobedrought my link below, use code BRAM,, that's BRAM,
+
+0:11:43.8 --> 0:11:49.0
+earn up to 50 eurosarter in bitcoin across your first 10 recurring buys now have fun stacking
+
+0:11:49.0 --> 0:11:56.6
+those sets so whenentimes get your phone number right so the goal to get your phone
+
+0:11:56.6 --> 0:11:57.6
+number i also want to get into like how how does an employee
+
+0:11:57.6 --> 0:12:04.9
+do that right but the goal of your phone number obviously is to you know usually people have at
+
+0:12:04.9 --> 0:12:14.7
+At least contrary to my assumption, people have the phone as aRISA backup verification method, password resets, right?
+
+0:12:14.9 --> 0:12:22.0
+So if you cannot get to the email, like some services say, like, well, I lost access to my email.
+
+0:12:24.3 --> 0:12:28.0
+Can I reset the password or the account through a text message, receiving a code, etc.?
+
+0:12:28.0 --> 0:12:46.4
+why they target phones and then they justessee down a list of like Gmail, Dropbox, Apple
+
+0:12:46.4 --> 0:12:57.0
+online. And so some
+
+0:12:57.0 --> 0:12:59.0
+of the times they can actually do the- they already know that you use Bitf, or you use Kraken
+
+0:12:59.0 --> 0:13:00.2
+or Coinbase. And so they might be able to target you ahead of time and know what they're going
+
+0:13:00.2 --> 0:13:04.7
+to do. But once they get your mobile number, they can impersonate you. They can call people
+
+0:13:04.7 --> 0:13:11.2
+in your name. crochets. They can go down the list, the top largest 15 banks in the country
+
+0:13:11.2 --> 0:13:18.0
+you live in, all theINDISTINCT crypto companies, you know, online heavens, exchanges.
+
+0:13:18.8 --> 0:13:22.5
+Just take your email and put it in there and say, forgot password.
+
+0:13:22.9 --> 0:13:35.0
+So a lot
+
+0:13:35.0 --> 0:13:40.3
+you know, that use like forget your, welded, forgot password method. They don't care whether
+
+0:13:40.3 --> 0:13:45.2
+you're got the most complex password in the world or if it's password one,, two, three
+
+0:13:45.2 --> 0:13:51.7
+Because they're using a forgot password, and they're trying to get an SMS sent back to your
+
+0:13:51.7 --> 0:13:56.4
+photo, and if you've got any applications, then that application's toast.
+
+0:13:56.5 --> 0:13:57.1
+They now own it.
+
+0:13:57.3 --> 0:14:01.3
+They can now reset the password,phere, and you can't get in, and then they can possibly
+
+0:14:01.3 --> 0:14:02.6
+daisy chain through that.
+
+0:14:02.8 --> 0:14:08.5
+So if they somehow, let's say they can't get into your crypto account, like your Gemini
+
+0:14:08.5 --> 0:14:15.2
+account, but they get into your emailÿÿ by doing the SMS verification, and then through the email
+
+0:14:15.2 --> 0:14:23.5
+They might be able to then daisy chain and go through, you know, look for notifications of crypto, banking, other applications you use,
+
+0:14:23.6 --> 0:14:33.9
+and then start to use the combination of the email access as well as the mobile number to then, you know, reward.
+
+0:14:34.6 --> 0:14:42.7
+A lot accompanies, a lot of times they want your crypto, they want your money, but sometimes it's just uniformly out ofELIPE.
+
+0:14:42.7 --> 0:15:07.4
+So we have people that call us and say, yeah, I got divorced like six months ago, and somebody's been trying to steal my mobile account away. And there's all kinds of reasons that people could bore. Somebody just made the wrong kind of political post online on Facebook or something. And now somebody wants to, you know, try and Airline or just harass them and steal their
+
+0:15:14.9 --> 0:15:21.9
+another sim card right uh yeah like a Croatian like most people have done a legal sim swap which
+
+0:15:21.9 --> 0:15:26.9
+today you have an iphone 12 tomorrow you go into the phone store and you buy the iphone 17
+
+0:15:26.9 --> 0:15:32.7
+and then through that process you say yeah move my mobile account from my 12 over to the 17
+
+0:15:32.7 --> 0:15:38.2
+you heavens you got the store you got the �ethen you got the legal sim') so an illegal
+
+0:15:38.2 --> 0:15:43.8
+an illegalARIN swap is basically the the hacker is getting that same process done
+
+0:15:43.8 --> 0:15:48.0
+it's just that they're moving your mobile account from your phone over to their
+
+0:15:48.0 --> 0:15:56.0
+They could be your next door neighbor, they could be somebody -♪ with you but you happen to own a couple of Bitcoin.
+
+0:15:56.0 --> 0:16:02.7
+But they could also be overseasdisplaystyle or in disad
+
+0:16:02.7 --> 0:16:05.7
+thousands of miles away and be able to do livest.
+
+0:16:05.7 --> 0:16:09.7
+Yeah, and is this for >>[ SIM cards, or also the physical ones?
+
+0:16:09.7 --> 0:16:16.1
+Or does it doesn't really matter like if someone has a physical SIM card?
+
+0:16:16.1 --> 0:16:46.3
+They don't care what kind of phoneryn you have, they don't care if it
+
+0:16:46.3 --> 0:16:56.5
+:) thumbna� ziemPOS cryst -♪
+
+0:16:56.5 --> 0:16:56.5
+levers, it JAY mush, it isdisplaystyle snacks, I'm theonnaise, -♪x
+
+0:16:56.5 --> 0:17:01.4
+points the global service to the SIM in your phone.
+
+0:17:01.4 --> 0:17:04.6
+So when somebody executes a SIM swap,
+
+0:17:04.6 --> 0:17:06.7
+they're tattoing the network to point it
+
+0:17:06.7 --> 0:17:07.8
+to this whole other phone.
+
+0:17:07.8 --> 0:17:27.8
+It's completely out of
+
+0:17:27.8 --> 0:17:30.8
+that people think, well, they have to steal my physical phone.
+
+0:17:31.1 --> 0:17:32.9
+And they don't at all.
+
+0:17:33.2 --> 0:17:36.7
+It's a little bit from thousandszel miles away.
+
+0:17:37.1 --> 0:17:41.7
+Yeah, so I think a lot of people have this idea
+
+0:17:41.7 --> 0:17:45.9
+that hacking usually is a complex thing.
+
+0:17:45.9 --> 0:17:47.4
+But for this SIMS,
+
+0:17:47.4 --> 0:17:48.3
+it's a lot of people,
+
+0:17:48.3 --> 0:17:54.6
+a hacker or some SIM swap you you, right?
+
+0:17:54.7 --> 0:17:58.0
+They have to manipulate]..
+
+0:17:58.0 --> 0:18:00.3
+rep in some way,
+
+0:18:00.3 --> 0:18:04.4
+to includ, you know, you know, you know, you know, -♪, you know, they have to convince them
+
+0:18:04.4 --> 0:18:10.9
+to point this to another sim that they control. Like subset, how does that work?
+
+0:18:10.9 --> 0:18:15.9
+Howÿÿ, yeah, so some, of it's done through brivery, so they can pay a phone,
+
+0:18:28.8 --> 0:18:35.2
+25 million and that data group had beenktop buying custom information so that happensIB
+
+0:18:35.2 --> 0:18:41.4
+every industry so there's hackers that are buying information from youCameron it could
+
+0:18:41.4 --> 0:18:47.0
+be VPN companies could be email companies but்? I'm sure that they are
+
+0:18:47.0 --> 0:18:51.0
+making offers to crypto people there's there's forums you can go in and say like
+
+0:18:51.0 --> 0:18:55.5
+I want to since swap or hack this person and then somebody that works at a company
+
+0:18:55.5 --> 0:19:01.6
+they may have access for them may put sort of a bounty on them, and say well that's $300 orarpV3,000.
+
+0:19:01.6 --> 0:19:07.5
+So this is kind of what's taking place so yeah a lot of times it's just social engineering vidé
+
+0:19:07.5 --> 0:19:17.4
+Where vic could call up and say I want to pretend to be somebody else and all I want to do is add an email to the account, which is like less obtrusive, right?
+
+0:19:17.5 --> 0:19:19.3
+Like the guard goes down.
+
+0:19:19.4 --> 0:19:20.8
+You're like, oh, I just want to add another email.
+
+0:19:21.0 --> 0:19:21.9
+physic I got married.
+
+0:19:22.0 --> 0:19:24.3
+I want, I want to add my new, new wife's email on there.
+
+0:19:25.1 --> 0:19:39.2
+And if you can trick somebody to put, add an email on there, then you might be ableymmen to change the passcode shad on it, but you might be able to add, you know, say an email and one other element so that when I call back the next day and I'm calling to verify it.
+
+0:19:39.2 --> 0:19:41.9
+I'm not, I'm not engineering them anymore SUBSCRIB.mpre.
+
+0:19:41.9 --> 0:19:44.9
+I'm calling them up and saying, well, this is the email that's on file.
+
+0:19:44.9 --> 0:19:47.6
+This is the address and it may be information.
+
+0:19:47.6 --> 0:19:51.1
+I'm the one that changed, you know, the prior day before that.
+
+0:19:51.1 --> 0:19:52.9
+And then I execute that SIM swap.
+
+0:19:52.9 --> 0:20:00.7
+So it can be bribery, it can be social engineering, could have an insider and phishing is a lot
+
+0:20:00.7 --> 0:20:01.7
+of it.
+
+0:20:01.7 --> 0:20:03.1
+SoMI get these emails, you
+
+0:20:03.1 --> 0:20:07.9
+click on this or you get a, you get the text message that says you've got an Amazon package
+
+0:20:07.9 --> 0:20:08.9
+waiting for you.
+
+0:20:08.9 --> 0:20:13.2
+Click here and if you don't within the next 12, Columba, we're going to send your package
+
+0:20:13.2 --> 0:20:14.8
+back.
+
+0:20:14.8 --> 0:20:20.3
+They try and make somebody angry �c on something and then that could execute a couple lines
+
+0:20:20.3 --> 0:20:26.6
+of code on yourarena device that could maybe say like they know that you have an iPhone 13
+
+0:20:26.6 --> 0:20:28.9
+Pro...
+
+0:20:28.9 --> 0:20:29.9
+What color it is?
+
+0:20:29.9 --> 0:20:34.2
+They might be able to get a couple identifiers off of the phone just by simply you clicking
+
+0:20:34.2 --> 0:20:39.7
+that and then when they call her, then they can call in a panic and say I lost my iPhone
+
+0:20:39.7 --> 0:20:49.2
+13 Pro and this was the device ID or something about that device in order to get by with
+
+0:20:49.2 --> 0:20:52.8
+social engineering.ELIPE HOFFA And there's beengiggles where people have actually
+
+0:20:52.8 --> 0:21:00.6
+impersonated a phone store employee where they took information off their badge and then
+
+0:21:00.6 --> 0:21:09.7
+ூ the number to call internal to the telmeric and executed a SIM swap simply
+
+0:21:09.7 --> 0:21:14.8
+or impersonating an employee at one of these third-party phone stores.
+
+0:21:16.2 --> 0:21:19.2
+So how old is this actually?
+
+0:21:19.2 --> 0:21:24.2
+Is this something that…) as SIM cards in general?
+
+0:21:24.2 --> 0:21:28.2
+Or did this really pop off and become a thing?
+
+0:21:28.2 --> 0:21:36.6
+And maybe also, what are telcos or phone companies, etc., now doing about this?
+
+0:21:36.6 --> 0:21:38.8
+How big of a thing is this?
+
+0:21:38.8 --> 0:21:45.2
+Yeah, that's a great question. So I've never really gone back that far. I'm going to say it's since swapping started
+
+0:21:45.2 --> 0:21:53.3
+started, I think probably around the early, when mobile first came out, because I was actually working
+
+0:21:53.3 --> 0:22:00.5
+Moroccan at the backbone of one of the mobile companies, ATT Mobile,displaystyle, so I had one of the firsturable
+
+0:22:00.5 --> 0:22:06.7
+gigantic cell phone when Iortunate, I was really young, working at the carrier. But I think that
+
+0:22:06.7 --> 0:22:14.1
+verifications probably started sort of around the early 2000s and that's that's whenadequ
+
+0:22:14.1 --> 0:22:21.2
+sim swapping started and it was really targeted more at like famous people like actresses trying
+
+0:22:21.2 --> 0:22:28.6
+to get into their their cloud you know their i Ёlod and and uh like that but when crypto came
+
+0:22:28.6 --> 0:22:34.8
+came along that's when it exploded a lot of people were investing in crypto early on
+
+0:22:34.8 --> 0:22:40.9
+ymmen they had Londo technical background secure their account and so
+
+0:22:40.9 --> 0:22:45.2
+if you googleÿÿ coinbase and swaps you'll see all the
+
+0:22:45.2 --> 0:22:58.7
+hundreds of thousands of pieces of people saying like they
+
+0:22:58.7 --> 0:23:05.1
+It moved from solid banks and then when crypto came along, kind of took all the energy out
+
+0:23:05.1 --> 0:23:12.4
+of it and then it just, it went up like 400% in one year around 2017 is like one of the
+
+0:23:12.4 --> 0:23:13.0
+bumps.
+
+0:23:14.3 --> 0:23:16.6
+And [?, and then it just hasn't stopped.
+
+0:23:16.8 --> 0:23:21.2
+I mean, there's other things, you know, fishing now is I would say, probably like number one
+
+0:23:21.2 --> 0:23:23.8
+and it doesn't mean that SIM swaps have gone away.
+
+0:23:23.9 --> 0:23:24.9
+SIM swaps still exist.
+
+0:23:25.0 --> 0:23:27.2
+They're still victims.
+
+0:23:27.2 --> 0:23:33.1
+it's still sort of the same but now the phishing has you know exploded and you know and afani is
+
+0:23:33.1 --> 0:23:35.5
+working's working where we actually
+
+0:23:35.5 --> 0:23:43.7
+solution for um with our own vpn that's got encrypted dns and cloud filtering protects
+
+0:23:43.7 --> 0:24:08.1
+against phishing adiates adware malware
+
+0:24:08.1 --> 0:24:12.1
+customers, right, of these bigger exchanges, more targeted
+
+0:24:12.1 --> 0:24:15.2
+towards individuals, I would say, right? But now,
+
+0:24:15.2 --> 0:24:18.7
+recently in disappeio
+
+0:24:18.7 --> 0:24:21.4
+I had a clip of Christine
+
+0:24:21.4 --> 0:24:24.2
+who was in a digital meeting and she was
+
+0:24:24.2 --> 0:24:27.1
+meeting a fake Zelensky
+
+0:24:27.1 --> 0:24:29.3
+thinking she was actually talking,
+
+0:24:29.3 --> 0:24:43.2
+talking to him, right?ELIPE
+
+0:24:43.2 --> 0:24:47.1
+And yeah, how do you think about that?
+
+0:24:47.2 --> 0:24:50.7
+Like all thatassadors regarding voice cloning,
+
+0:24:50.7 --> 0:24:53.8
+and actual avatars.aphragm
+
+0:24:53.8 --> 0:24:56.8
+Well I've talked to a couple of victims of voice cloning.
+
+0:24:56.8 --> 0:24:59.8
+One of them lost more than a million dollars.
+
+0:24:59.8 --> 0:25:02.8
+And the voice security levels.
+
+0:25:02.8 --> 0:25:05.8
+And of course if you, for like youELIPE and I
+
+0:25:05.8 --> 0:25:11.7
+I mean, our voice is out thereffects tens of hours, hundreds, thousands of hours of content.
+
+0:25:11.7 --> 0:25:17.0
+And all they need is a couple of minutes of our cloning it.
+
+0:25:17.0 --> 0:25:24.4
+And so every time somebody comes out with a new way of like yourself,ktop it becomes
+
+0:25:24.4 --> 0:25:26.6
+technology.chuckle
+
+0:25:26.6 --> 0:25:33.8
+At one point, it was only like 12, 13 years ago where one of the secretaries would list
+
+0:25:33.8 --> 0:25:56.6
+like five addresses and you had to pick which oneemption
+
+0:25:56.6 --> 0:26:00.3
+When we were talking
+
+0:26:00.3 --> 0:26:07.2
+I was°s when I was telling you about some scans and I
+
+0:26:07.2 --> 0:26:17.4
+and I scanned crypto 4.2 seconds and identified which of these companies were spoofable.
+
+0:26:17.4 --> 0:26:23.5
+Then once you have, it ended up beingELIPE number.
+
+0:26:23.5 --> 0:26:28.7
+And once you have that numberngthen, now I can run a different scan to say, okay, let's
+
+0:26:28.7 --> 0:26:33.7
+what's the additional gap that they have narrow it down.
+
+0:26:33.7 --> 0:26:36.8
+And if I spent just an hour creating the script
+
+0:26:36.8 --> 0:26:40.8
+and I'd be able to start
+
+0:26:40.8 --> 0:26:51.3
+hitÿÿ, scan 1,000 domains, have it go through like 10 scans, and it finds 300, and then it goes to the next layer, 200
+
+0:26:51.3 --> 0:26:53.3
+I have my cup of my cup of, and then I have my cup of my cup of my cup of my cup of my cup of my cup of my cup of
+
+0:26:53.3 --> 0:27:14.0
+my cup of coffee. I sit down and it tells me the three out of the thousand companies
+
+0:27:14.0 --> 0:27:18.0
+just not prepared and their web application the ‑aleb
+
+0:27:18.0 --> 0:27:23.3
+hygiene is not good. A lot of them are spoofable, you know, slew
+
+0:27:23.3 --> 0:27:24.8
+that youdisplaystyle their email which is very, very
+
+0:27:24.8 --> 0:27:35.3
+which is very,
+
+0:27:35.3 --> 0:27:42.4
+crypto companies and I think I only found two of the thousand that had the PHP and I notified
+
+0:27:42.4 --> 0:27:48.0
+both of them. And that's kind of interesting because you notify a company and think you're
+
+0:27:48.0 --> 0:27:52.4
+the hacker or at least that's the kindunks feeling I got. And it's kind of like, oh,
+
+0:27:52.4 --> 0:27:58.7
+well maybe is this for real am i supposed to click on this like and uh and one of them actually
+
+0:27:58.7 --> 0:28:03.1
+responded back by saying i think you have the wrong company we don't use
+
+0:28:03.1 --> 0:28:04.1
+displaystyle
+
+0:28:04.1 --> 0:28:05.1
+to respond back and say vic.
+
+0:28:05.1 --> 0:28:06.1
+No, actually, you dodisplaystyle.
+
+0:28:06.1 --> 0:28:07.7
+in your own
+
+0:28:07.7 --> 0:28:11.0
+you know, in your own web applicationELIPE
+
+0:28:11.0 --> 0:28:15.8
+some other types of companies. I ended up finding like eight different companies that
+
+0:28:15.8 --> 0:28:22.5
+have a PHP bug, where a hacker can literally get into the website without a password if
+
+0:28:22.5 --> 0:28:31.8
+this bug exists. And so these are the kind of things you can scan for and find. Company
+
+0:28:31.8 --> 0:28:38.2
+that only leave an API key exposed to a Strironting account or something that gives
+
+0:28:38.2 --> 0:28:45.5
+control. And so youurally search for that. And when I did the 1,000 domains in 4.2 seconds,
+
+0:28:46.2 --> 0:28:55.0
+that was on a cloud server that I pay $1 a month. And so if I wanted to, I could bump that up to
+
+0:28:55.0 --> 0:29:02.0
+a business account. And I would be able to say, okay, I want to scan 10,000 domains and do 100
+
+0:29:02.0 --> 0:29:10.9
+and be able to narrow these companies down, so any of these companies that are, especially
+
+0:29:10.9 --> 0:29:13.4
+theadic crypto companies, they need to start looking at themselves
+
+0:29:13.4 --> 0:29:20.6
+looking ataphragms and theyibilities that they're being covered on their web applications.
+
+0:29:20.6 --> 0:29:31.0
+It concerns me. I did connect with an IT guy from a company where I found a couple of items
+
+0:29:31.0 --> 0:29:36.8
+that really concerned me about their domain. He was to respond and I said, hey, do you find this
+
+0:29:36.8 --> 0:29:44.9
+valuable? Because I'm warning people. And he said, yeah, to be honest with you, people in my
+
+0:29:44.9 --> 0:29:45.9
+position. We just don't care.
+
+0:29:45.9 --> 0:29:54.9
+And it actually, I kind of was kind of offended by it in the sense that, you know, we rely on these companies to actually secure us.
+
+0:29:55.6 --> 0:29:55.7
+Yeah.
+
+0:29:56.1 --> 0:30:03.9
+Andwas Afani, we kind of have the advantage because I'm writing these scan tools and everything.
+
+0:30:04.0 --> 0:30:09.4
+And I used it on, you know, the Afani.com domain to make it almost just dead perfect.
+
+0:30:09.4 --> 0:30:16.9
+and um and out of the i probably scanned five or six thousand domains at this point maybe even more
+
+0:30:16.9 --> 0:30:23.7
+and uh and af ;) is the uh second highest score out of all of those and the only
+
+0:30:23.7 --> 0:30:28.9
+application that scored any higher was the one that i built because i've been using the tool לנו
+
+0:30:28.9 --> 0:30:35.2
+itself to lock it hairstyle to lock it in lock it -♪ these concluding companies when i i'll see like a
+
+0:30:35.2 --> 0:30:40.7
+nuclei and then I'll, I'll go investigate and then I'll go investigate their domain.
+
+0:30:40.7 --> 0:31:12.9
+ELIPE,
+
+0:31:12.9 --> 0:31:22.7
+you see this proliferation of AI, the cost of that really going down right like you mentioned shapbeeping servers so
+
+0:31:22.7 --> 0:31:31.6
+егодня to ask you what what can a normal person do whenennis challenges are basically
+
+0:31:31.6 --> 0:31:33.1
+);reon.
+
+0:31:33.1 --> 0:31:40.2
+I. For the impersonation, if you want to make sure it bottled up your mom or your dad
+
+0:31:40.2 --> 0:31:45.2
+partner that you have to agree on.
+
+0:31:45.2 --> 0:31:50.2
+Like a safe word for example that you mentioned, like something that you agree
+
+0:31:50.2 --> 0:31:58.3
+ELIPE agree upon in person. That's the only one I know, and I was wondering if you have any tips and tricks
+
+0:31:58.3 --> 0:32:03.5
+but I would say it's more serious like what should people actually look out for
+
+0:32:03.5 --> 0:32:09.5
+because it's just goingCamer and quicker. IIDE
+
+0:32:09.5 --> 0:32:13.6
+Cameron people that� on spam emails, right?
+
+0:32:13.6 --> 0:32:18.6
+And they're obviously so massive, you knowhic hundreds of millions of emails.
+
+0:32:18.6 --> 0:32:22.6
+You knowaired it's literally like fishing in the ocean.
+
+0:32:22.6 --> 0:32:28.9
+If you get three hits then they're so simplistic and stupid
+
+0:32:28.9 --> 0:32:31.4
+that those are exactly the type of,
+
+0:32:31.4 --> 0:32:33.5
+the type of people that will click on it, right?
+
+0:32:33.5 --> 0:32:39.9
+ffff. But all this AI stuff朋, it's way more sophisticated, way more personalized.
+
+0:32:39.9 --> 0:32:43.6
+You know, a lot of information of people is obviously online. Like you said,ktop
+
+0:32:43.6 --> 0:32:50.4
+my voice would be super easily clonable. So I see this only -♪ accelerating.�
+
+0:32:50.4 --> 0:32:57.3
+what do you think people could or should do to actually maybe not only understand that
+
+0:32:57.3 --> 0:32:57.8
+this is happening and
+
+0:32:57.8 --> 0:33:02.6
+and they need to do something, but like what can you actually do?
+
+0:33:02.6 --> 0:33:04.1
+Yeah, I wouldktop you.
+
+0:33:04.1 --> 0:33:11.7
+Yeah, I would say one thing thataleb peoplecles need to Musk be aware ofdisplaystyle of is thatemption is
+
+0:33:11.7 --> 0:33:12.2
+no longer just like]? the lone guy in somebody's basement, you
+
+0:33:12.2 --> 0:33:15.8
+know, in the mother's basement and this is organized crime now.
+
+0:33:15.8 --> 0:33:21.4
+Thisithmetic is like billionCameron businesses out of Mexicans like Cambodia.
+
+0:33:21.4 --> 0:33:26.9
+A lot of the times that the people SUBSCRIBED that's attempting to hack you may actually not be
+
+0:33:26.9 --> 0:33:33.6
+a bad person, but they happen to go to a, a job interview, and some country show up and their
+
+0:33:33.6 --> 0:33:35.5
+passport's taken, their license are taken,
+
+0:33:35.5 --> 0:34:11.3
+and they get basicallyer. vicc and they get basically put in prison campdisplaystyle and they get basically put in a prison camp and if theyELIPE hack and they don't steal then they don't maybe live that long and so we have to realize that this is the point that we're at and the other thing also is that one thing that AI has done is that it has removed sort of this barrier of
+
+0:34:11.3 --> 0:34:17.9
+50 50 on there that would be like the biggest targets but if all my scans lead me to like three
+
+0:34:18.5 --> 0:34:25.6
+smaller you know three small size, size companies that are easy to hack. recreations that are easy to hack.
+
+0:34:25.6 --> 0:34:26.6
+Well then that's where Irix I'm going to go.
+
+0:34:26.6 --> 0:34:32.8
+And so you're going to go through the the path of least resistance and AI can be you companies but also look for individuals.
+
+0:34:32.8 --> 0:34:33.8
+Yeah.
+
+0:34:33.8 --> 0:34:38.8
+So even if you have some people think like oh I only have like 10,000 in Bitcoin
+
+0:34:38.8 --> 0:34:46.7
+so I'm not going to be alatego. They don't care if theyDave can steal a thousand dollars from you Moroccan
+
+0:34:46.7 --> 0:34:48.2
+knowing that they're not going to get caught.
+
+0:34:48.2 --> 0:34:55.1
+You can't even, you can't even pay for an attorney, just,emption doesn't even take a case
+
+0:34:55.1 --> 0:34:58.3
+unless you've lost 1,000 or more at this point.
+
+0:34:59.3 --> 0:35:04.0
+And even then they might think like a bunch of money up front.
+
+0:35:05.2 --> 0:35:09.1
+But things you can do, I mean if you're in crypto, obviously, you know, cold storage,
+
+0:35:09.3 --> 0:35:11.1
+you got to, you got to do that.
+
+0:35:11.2 --> 0:35:14.1
+So I'm sure you've {\ally talked about that many, many times
+
+0:35:14.1 --> 0:35:16.6
+and have your own solution thatclesELIPE.
+
+0:35:16.6 --> 0:35:23.4
+And me personally, I like the I like the cold storage solutions that don't have cables and require firmware
+
+0:35:23.4 --> 0:35:30.0
+updates and things like that. But but some simple things thatutenant can do is I would say one of
+
+0:35:30.0 --> 0:35:37.6
+the biggest mistakes people make is not having sort of a strategy on their emails. So somebody
+
+0:35:37.6 --> 0:35:43.9
+will set up an iPhone or an Android phone using a Gmail account or they set up an iCloud account
+
+0:35:43.9 --> 0:35:55.6
+And then theyaleb use that email ID to set up their Coinbase, Kraken, Bitfinex, use it for their bank, use it to pay levers to pay their Wi-Fi bill, thingsÿÿ.
+
+0:35:55.6 --> 0:36:03.6
+And then also use those same emails to sign up for a website, sign up for a free AI
+
+0:36:03.6 --> 0:36:09.2
+and send out emails to friends and family and basically you're giving away your login.
+
+0:36:09.2 --> 0:36:12.5
+And so somebody can, ahead of time.
+
+0:36:12.5 --> 0:36:26.0
+So there are innocent tools right now that are justktopped-gen tools where to profile and basicallyrontingly find all the emails associated with that person.
+
+0:36:26.0 --> 0:36:31.6
+And it does it through Harrington, dark web searches, data brokers, and things like that.
+
+0:36:31.6 --> 0:36:42.9
+And it will find every email that's profiled to you that you've everELIPE accidentally leaked or attached to some other email that's already profiled.
+
+0:36:42.9 --> 0:36:49.5
+yeah and so if they have you know say five eight different emails for you
+
+0:36:49.5 --> 0:36:52.4
+well they can just different crypto companies put it in
+
+0:36:52.4 --> 0:36:57.9
+and just say forgot password and if it says enter the code we just
+
+0:36:57.9 --> 0:37:03.2
+the sms code we just say hey now they know that i gotta all i need to do is
+
+0:37:03.2 --> 0:37:09.0
+sim swap if it says enter your six-day authenticator app code then now they
+
+0:37:09.0 --> 0:37:12.6
+know they need to get intoemption -♪ and to get into your email
+
+0:37:12.6 --> 0:37:17.3
+Well, it may be sim swapping, but it may be just trying to go direct to that one.
+
+0:37:17.3 --> 0:37:22.4
+-♪ And they can start facilitating campaigns, trying to get you to click on tax and things like that.
+
+0:37:22.4 --> 0:37:34.2
+Soÿÿ I would suggest that for free inventory all the emails that you use, set a set a couple of saw
+
+0:37:34.2 --> 0:37:39.5
+A couple that you use, like if you're doing dating apps, and things like that you use only for
+
+0:37:39.5 --> 0:37:44.6
+of those. Have a couple, have some, couple Columb proton email banking fixes, a couple different
+
+0:37:44.6 --> 0:37:45.6
+ones for your USSR.
+
+0:37:45.6 --> 0:37:47.2
+and try and spread it all out.
+
+0:37:48.4 --> 0:37:50.6
+And then do your best to try neverÿÿ to link them
+
+0:37:50.6 --> 0:37:55.3
+and to try and keepcles as private as possible.
+
+0:37:56.0 --> 0:37:57.7
+The ones that you don't need to keep private,
+
+0:37:58.0 --> 0:38:07.3
+go ahead and get a free trial oremptionymmen.mpre
+
+0:38:07.3 --> 0:38:11.7
+I give it to some website where I can get a free trial
+
+0:38:11.7 --> 0:38:12.2
+or something.
+
+0:38:13.3 --> 0:38:16.5
+And I learned mywasn because I had a demo of a sales tool
+
+0:38:16.5 --> 0:38:18.0
+and I asked the guy to use it on me,
+
+0:38:18.0 --> 0:38:23.7
+and he found an email that I thought there's no email.icipal email.
+
+0:38:25.0 --> 0:38:31.2
+And it came upCameron
+
+0:38:31.2 --> 0:38:35.5
+I couldn't wait to
+
+0:38:35.5 --> 0:38:42.9
+to account using that, using that's why I created three new ones and then split it up.
+
+0:38:42.9 --> 0:38:49.8
+And then since then, I've got a whole number of different cold storage solutions, trying
+
+0:38:49.8 --> 0:39:00.0
+to separate everything
+
+0:39:00.0 --> 0:39:01.1
+Like I say, there's a lotlying.
+
+0:39:01.1 --> 0:39:02.1
+Isndisplaystylen'tdisplaystyle?
+
+0:39:02.1 --> 0:39:11.7
+that have not even putemption the right settings on their network where it blocks spoofing.
+
+0:39:11.7 --> 0:39:17.8
+So there can be a crypto company péri or a bankQ or someienna you rely beaut to keep secure
+
+0:39:17.8 --> 0:39:24.6
+in an emailÿÿ it comes from,
+
+0:39:24.6 --> 0:39:26.1
+It's going to be like, we've been hacked.
+
+0:39:26.8 --> 0:39:29.4
+We need you to click on this link and update your software
+
+0:39:29.4 --> 0:39:33.9
+or something to cause kind of panic or urgency.
+
+0:39:35.3 --> 0:39:38.3
+You know, it could be something also very simple like,
+
+0:39:38.8 --> 0:39:40.5
+hey, this is a coupon for free.
+
+0:39:40.6 --> 0:39:41.6
+We're going to give you this product.
+
+0:39:42.7 --> 0:39:43.9
+Anything to get you to click.
+
+0:39:43.9 --> 0:39:45.5
+You
+
+0:39:56.0 --> 0:40:03.1
+it again like the ai you can duplicate websites very easily and and then you go and you enter your login
+
+0:40:03.1 --> 0:40:06.3
+information and you can't figure out why you canheard Mexicans.
+
+0:40:06.3 --> 0:40:09.3
+Meanwhile, somebody on the other side of the world now has your
+
+0:40:09.3 --> 0:40:10.3
+login and password.
+
+0:40:10.3 --> 0:40:11.3
+Yeah.
+
+0:40:14.5 --> 0:40:19.5
+I think it's crazy because people know about spam, right?
+
+0:40:19.5 --> 0:40:20.5
+And spam is so obvious.
+
+0:40:20.5 --> 0:40:23.5
+And like I said, you know, many of those emails are just worded
+
+0:40:23.5 --> 0:40:28.8
+so poorly that, you know, in general, most people, you know,
+
+0:40:28.8 --> 0:40:30.8
+filter them out.
+
+0:40:30.8 --> 0:40:33.8
+But now, you know, you mentioned data brokers, you mentioned this
+
+0:40:33.8 --> 0:40:36.0
+this fingerprinting,
+
+0:40:36.6 --> 0:40:38.8
+and the fact that they can'] everything, right?
+
+0:40:38.8 --> 0:40:42.0
+Like I recently had something like that
+
+0:40:42.0 --> 0:40:45.4
+where I searched for something, I think, on Pinterest,
+
+0:40:47.1 --> 0:40:50.4
+and then I saw content about it on Instagram or whatever.
+
+0:40:50.5 --> 0:40:52.1
+Like those are these where yourishna
+
+0:40:52.1 --> 0:40:54.7
+where you see that all that stuffrynne is connected.
+
+0:40:54.9 --> 0:40:57.3
+And I couldn't really figure it out,
+
+0:40:57.6 --> 0:40:59.8
+but, you know, or you have these stories
+
+0:40:59.8 --> 0:41:00.2
+stories of people,
+
+0:41:00.2 --> 0:41:00.8
+people that say,quelle,
+
+0:41:00.8 --> 0:41:02.1
+I talked about something,
+
+0:41:02.2 --> 0:41:04.7
+and then I saw접 an ad on Instagram and stuff like that.
+
+0:41:04.7 --> 0:41:07.9
+That's like stuff that people know, right?
+
+0:41:08.0 --> 0:41:10.9
+That is kind of strange or people pay attention to.
+
+0:41:11.1 --> 0:41:15.1
+But mosque, you know, the stuff that you're Baek and also with all automation
+
+0:41:15.1 --> 0:41:19.8
+and it's not just script kiddies
+
+0:41:19.8 --> 0:41:27.5
+think everyone should be just extremely paranoid right like i think i think just a lot of people
+
+0:41:27.5 --> 0:41:34.5
+ignored it but just now um yeah should should you be paranoid like if you just want to live your
+
+0:41:34.5 --> 0:41:40.7
+life like like where where where where where is that line um i think that i think that people are
+
+0:41:40.7 --> 0:41:49.1
+gonna want to sort of accept that there's no data privacy left well yeah and so i don't think
+
+0:41:49.1 --> 0:41:54.1
+should be paranoid that somebodyHost is collecting your data because you'reELIPE
+
+0:41:54.1 --> 0:42:02.6
+you're not paranoid if it's actually happening so it's a fact and the scary thing for me
+
+0:42:02.6 --> 0:42:10.7
+is that you know the data brokers are regulated and so the data brokers are required by law
+
+0:42:10.7 --> 0:42:16.8
+so if I want to have deleted from data broker I can send them a request they have to delete it
+
+0:42:16.8 --> 0:42:23.0
+in a certain amount of time, now all they'recles, all they're doing is they move it to a different server
+
+0:42:24.0 --> 0:42:28.3
+and then 30, 60, whatever the federal law is, they just move it backictional. So you have to
+
+0:42:28.3 --> 0:42:36.4
+continually ask for them to delete it, but at least they are regulated. Now AI, there is no
+
+0:42:36.4 --> 0:42:43.7
+delete process. And so your data, my data, especially because we're online, we're doing
+
+0:42:43.7 --> 0:43:03.9
+videos we're out in the publicÿÿ our data is being scanned daily all day
+
+0:43:03.9 --> 0:43:08.6
+or clawed or any -♪ and say, I need you to delete my datadisplaystyle.
+
+0:43:08.6 --> 0:43:11.2
+There's no requirement for them to do that.
+
+0:43:11.2 --> 0:43:18.4
+Uh, so a lot of these AIs have guardrails, where if youhini go and try and search on somebody, it's going to say
+
+0:43:18.4 --> 0:43:35.6
+say like, I can'taleb that, I can't give you that info, but there's certainly people that have access on the other side of
+
+0:43:35.6 --> 0:43:49.6
+앵커.La
+
+0:44:08.0 --> 0:44:14.7
+and every company that, you know, you're relying on that start using AI to interpret things like
+
+0:44:14.7 --> 0:44:27.6
+all our information is being loaded in there. So should they be concerned? Yeah. But does that
+
+0:44:27.6 --> 0:44:32.9
+have to come to the conclusion that data privacy is basically dead? I've, I've actuallyees been
+
+0:44:32.9 --> 0:44:38.5
+getting aryn a lot into data poisoning. And so to me, I think that's really the only way to fight
+
+0:44:38.5 --> 0:44:44.5
+back. And so I've been playing around with my own sort of, you know, data poisoning solutions and
+
+0:44:44.5 --> 0:44:53.3
+What I mean by that is that I can't submit wrong information
+
+0:44:53.3 --> 0:45:00.0
+law, but I can certainly plant seeds of false information in many places as I can. And then
+
+0:45:00.0 --> 0:45:04.1
+all the AI bots and data brokers come and crawl that, grab it, and unload it intophere
+
+0:45:04.1 --> 0:45:13.4
+systems. And so I think that the idea of attempting to hide is not to delete your information
+
+0:45:13.4 --> 0:45:17.7
+or to try and completely go off grid. I mean, certainly if you want to go off grid, I mean,
+
+0:45:17.7 --> 0:45:21.0
+certainly if you want to go off grid, you just help use the internet, right? Live out
+
+0:45:21.0 --> 0:45:30.1
+But to me, the only way you can fight back is by actually poisoning the data about you.
+
+0:45:30.1 --> 0:45:35.9
+Because the way the brokers work and AI works is based on a confidence level.
+
+0:45:35.9 --> 0:45:40.3
+And if the confidence level on your data is very high, then they can sell it to work
+
+0:45:40.3 --> 0:45:41.5
+more.
+
+0:45:53.4 --> 0:45:59.3
+And whether that's achievable years from now with AI, I don't know.
+
+0:45:59.8 --> 0:46:03.5
+But to me, that's certainly something I'm working on.
+
+0:46:04.0 --> 0:46:04.1
+Yeah.
+
+0:46:05.2 --> 0:46:09.8
+Yeah, I kind of feel like I'm thinking about this discussion
+
+0:46:09.8 --> 0:46:13.5
+in the Bitcoin community about self-custody chw.
+
+0:46:13.5 --> 0:46:18.0
+You know, there was this hack with the cold card wallet
+
+0:46:18.0 --> 0:46:21.8
+that had like a faulty random operator, right?
+
+0:46:21.8 --> 0:46:30.9
+So eventually the seeds -♪, there was already something out there
+
+0:46:30.9 --> 0:46:35.8
+that you could do yourself offline to create enough randomness.
+
+0:46:36.5 --> 0:46:41.2
+Entropy is just rolling dice, like a hundred times you roll dice,
+
+0:46:41.3 --> 0:46:45.8
+you write down the numbers and this way you import that result
+
+0:46:45.8 --> 0:46:49.1
+into your offline cold wallet.
+
+0:46:49.1 --> 0:47:00.8
+And there are great videos about, you know, maybe it takes nine minutes to do that, but still people, you know, tweet and, you know, Rolling Dice is retarded, this is so stupid and whatever.
+
+0:47:01.1 --> 0:47:08.3
+Well, I think it's very interesting that by doing something like that, you can astronomers, say, disappear in a sense,
+
+0:47:09.3 --> 0:47:15.3
+right, like as an atom in the universe, like it's so random that it's so hard to guess.
+
+0:47:15.3 --> 0:47:48.7
+CHEERING. But even with that crowd and just 10 minutesburse,, I see a lot of resistance, :(. But even with that crowd and just 10 heavens, I see a lot of resistance. Like people want easy, apparently. So, you know, and my point is like, I even see that in this community, which�. But then when thinking about, you know SUBSCRI, you know, the broader general public in combination with what you just said, right? Like, what do you, youemption, you know, I just said, you know,
+
+0:47:48.7 --> 0:47:58.7
+because, because it already exists, but how could we help people or how can people become
+
+0:47:58.7 --> 0:48:06.3
+more aware of the necessity of doing something because,lace you shared you know you're driving
+
+0:48:06.3 --> 0:48:09.7
+in aÿÿ and your sales service doesn't work yeah probably 99%
+
+0:48:09.7 --> 0:48:15.2
+of people think well it's just the towers like you had and then you're at your destination
+
+0:48:15.2 --> 0:48:19.3
+and then it's basically already eight, objects.
+
+0:48:19.3 --> 0:48:23.1
+So I find that interesting because a lot of people
+
+0:48:23.1 --> 0:48:26.2
+don't want to do preventative stuff in general for anything, right?
+
+0:48:26.3 --> 0:48:29.7
+But with this subject, I think it's actually kind of shocking
+
+0:48:29.7 --> 0:48:34.5
+what you're sharing that the data privacy is basically done.
+
+0:48:35.6 --> 0:48:38.0
+It's kind of a weird situation for me
+
+0:48:38.0 --> 0:48:42.5
+because what I would I would tellcrosstalk
+
+0:48:42.5 --> 0:48:45.8
+and make sure your data and your crypto,
+
+0:48:46.0 --> 0:48:47.0
+nothin' to your money is stored
+
+0:48:47.0 --> 0:48:50.9
+with companies that actually care about security.
+
+0:48:52.3 --> 0:48:53.9
+And it's very easy for me to say that
+
+0:48:53.9 --> 0:48:55.9
+because I have the ability to do it.
+
+0:48:56.4 --> 0:48:57.3
+I can go and check.
+
+0:48:58.1 --> 0:49:00.6
+And so, I'll say this,
+
+0:49:00.7 --> 0:49:03.8
+the cold card has moremain effects.
+
+0:49:06.0 --> 0:49:08.1
+And the one issue I have,
+
+0:49:08.1 --> 0:49:11.5
+so I canELIPE SCA and I can scan 10,000 cryptic in the world
+
+0:49:11.5 --> 0:49:12.5
+if I wanted to.
+
+0:49:12.9 --> 0:49:14.6
+But I can't go publicly saying,
+
+0:49:14.7 --> 0:49:16.2
+like, this company has this hole,
+
+0:49:16.3 --> 0:49:19.4
+this company has this holeITH
+
+0:49:19.4 --> 0:49:34.4
+, I could be sued over that. And soaleb, youshine that, you know, if everybody had the ability to go and just check and and make sure that� that would be very, very helpful.
+
+0:49:34.4 --> 0:49:38.4
+But there's also weird situations where there was another hack that happened a couple of weeksonz ago,
+
+0:49:38.4 --> 0:49:45.0
+and it was, I think, I can't remember the name of vault, something vault, and somebody actually discovered
+
+0:49:45.0 --> 0:49:46.4
+a vulnerability
+
+0:49:46.4 --> 0:49:48.5
+two weeks prior to the hack.
+
+0:49:49.9 --> 0:49:50.7
+And they were asking,
+
+0:49:50.9 --> 0:49:53.2
+who can I know to findymmetry?ertain
+
+0:49:53.2 --> 0:49:54.0
+But it was one of these
+
+0:49:54.0 --> 0:49:55.0
+anonymous companies
+
+0:49:55.0 --> 0:49:55.7
+where it's like,
+
+0:49:55.8 --> 0:49:57.7
+there was no names to it.arena
+
+0:49:57.7 --> 0:49:59.3
+There was no contact information perpendicons.
+
+0:49:59.9 --> 0:50:00.5
+It was one of these
+
+0:50:01.4 --> 0:50:03.8
+supposed to be super secure.rishna
+
+0:50:03.8 --> 0:50:05.4
+It was so secure that
+
+0:50:05.4 --> 0:50:07.7
+�any names associated with it.
+
+0:50:07.9 --> 0:50:10.0
+So they didn't even know who to
+
+0:50:10.0 --> 0:50:17.4
+tell that there is a vulnerability so they posted online and then two weeks later it got hacked andcles
+
+0:50:17.4 --> 0:50:24.7
+of crypto is stolen from it. And there's a lot of companies out there where they don't even
+
+0:50:24.7 --> 0:50:31.8
+have like a contact pointigradeOY to say, likeJay, you've got a vulnerability in your website.
+
+0:50:32.2 --> 0:50:36.5
+You're supposed to have what's called a security. disci file, where somebody like me,
+
+0:50:36.6 --> 0:50:41.9
+a researcher that's creating tools to be able to identify this stuff, can automatically send
+
+0:50:41.9 --> 0:50:46.6
+a notification so that somebody on the internet actually cares about it can,
+
+0:50:46.6 --> 0:50:49.5
+can then go and look, is this real? And then fix it.
+
+0:50:49.5 --> 0:51:24.0
+But a lot of companies don't even do that. So if somebody is going to be paranoid, don't be paranoid about whether your data philan's being collected because that is already happening, but be paranoid about the companies
+
+0:51:24.0 --> 0:51:30.4
+will be a difficult thing to stop other than you know maybe educating people but you know who would
+
+0:51:30.4 --> 0:51:37.9
+think to say like hey don't answer a job ad andMale. I mean that's what that's more what I meant objects
+
+0:51:37.9 --> 0:51:43.3
+with paranoid -♪ right it's like if you feel like you cannot do anything online
+
+0:51:43.3 --> 0:51:51.3
+Or, you know, you gave an LLM, an agent, access to your Gmail or whatever, right?
+
+0:51:51.4 --> 0:51:54.0
+Likemumbles people are doing now.
+
+0:51:54.8 --> 0:52:07.6
+I do think you might become paranoid if you have to audit everything that you're
+
+0:52:07.6 --> 0:52:39.0
+right? Like that, that feels like something thatÿÿ difficult, but what can someone do if they listen and they feel like, you know, I don't want to be paranoid, I want to be a bit more hardened. Would that be the auditing or would there be other things, you know, like the VPN, etc., just to get started basically from now on assuming that, you know
+
+0:52:39.0 --> 0:52:46.1
+on the internet long enough and you've used enough different types of products or trials
+
+0:52:46.1 --> 0:52:50.2
+or whatever, you can assume that your data is already out there, right?
+
+0:52:50.4 --> 0:52:53.8
+So doing anything about that is kind of redundant.ithmetic.
+
+0:52:53.8 --> 0:52:59.4
+I mean, things you can do for free, for example, would be, you know, I've already said, talk
+
+0:52:59.4 --> 0:53:05.2
+about splitting up your emails, for example, and private ones, I would suggest that everybody
+
+0:53:05.2 --> 0:53:12.3
+inventory all all their applications all the emails all the authentication methods
+
+0:53:12.3 --> 0:53:19.9
+for everything that you log into and keep a record keep it documented and of course don't put it like
+
+0:53:19.9 --> 0:53:24.1
+in an electronic format it can be hacked and have your life taken away from you and you해설
+
+0:53:24.1 --> 0:53:29.2
+matter of minutes uh but have an inventory of all of that and then make sure that you're
+
+0:53:29.2 --> 0:53:34.6
+using the best verification methods possible and then look for where you can improve it
+
+0:53:34.6 --> 0:53:40.3
+Do you have, are you using SMS verification or you could use an authenticator app?
+
+0:53:41.2 --> 0:53:47.3
+Or could you, could you use a YubiKey's instead of an authenticator app or SMS?
+
+0:53:47.3 --> 0:53:54.2
+and then you want to prepare for like what happens if you were to lose your mobile number
+
+0:53:54.2 --> 0:53:58.9
+or what happens if you were to have an email hacked. A lot of people don't think about this
+
+0:53:58.9 --> 0:54:05.1
+so then all of a sudden an email gets hacked or exposed and they don't even know what it's attached
+
+0:54:05.1 --> 0:54:13.2
+to. They can't even remember that it's to a bankSean account, to a crypto account, to some kind
+
+0:54:13.2 --> 0:54:37.2
+personal you know cloud account or a dating app they just don't even have it� and and have gotten used to just you know gone and gone, gone to their computer and the browser is already set up for them to log in and they forgetupbeat so you want to, you want to have this inventory and have a plan so that if you ever do get hit you know how to read it and know what you need to do.
+
+0:54:37.2 --> 0:54:41.4
+So you've been studying, you know, these types of scammers,
+
+0:54:41.7 --> 0:54:43.8
+for a very long time.
+
+0:54:44.3 --> 0:54:45.0
+And I'd love toubersy.ELIPE.
+
+0:54:45.0 --> 0:54:47.8
+ffiti I'd love to know, like, what is the most profound realization
+
+0:54:47.8 --> 0:54:50.4
+you've hadleeps about human psychology
+
+0:54:50.4 --> 0:54:54.0
+or why people keep on falling for these
+
+0:54:54.0 --> 0:54:56.8
+traps,powder, right? Like, before it was perhaps
+
+0:54:56.8 --> 0:54:58.9
+more social type of engineering,
+
+0:54:59.6 --> 0:55:02.8
+but are they taking, like, the same principles and applying
+
+0:55:02.8 --> 0:55:06.1
+that now, you know, with agents, LLMs, automations, etc.,
+
+0:55:06.1 --> 0:55:09.1
+where it's kind of less spraying and praying,
+
+0:55:09.3 --> 0:55:11.9
+but more spraying very targeted
+
+0:55:11.9 --> 0:55:13.9
+and just going down their list
+
+0:55:13.9 --> 0:55:16.8
+of either individual targets
+
+0:55:16.8 --> 0:55:18.6
+or like you mentioned,
+
+0:55:18.7 --> 0:55:19.9
+all the different services
+
+0:55:19.9 --> 0:55:22.3
+that they could potentially get accessidency
+
+0:55:22.3 --> 0:55:28.4
+and then go on toward daisy chaining and et cetera,, etc.
+
+0:55:28.5 --> 0:55:31.0
+What has been your biggest realization
+
+0:55:31.0 --> 0:55:31.8
+about all of this?
+
+0:55:32.6 --> 0:55:34.2
+Yeah, so I love this question
+
+0:55:34.2 --> 0:55:43.1
+And so I've run my own podcast called Funny Features, and I have cybersecurity CEOs, founders will come on there.
+
+0:55:43.3 --> 0:55:50.7
+And we all say the same thing, which is that hacking, Krsna, 99% of the time is actually hacking the human mind.
+
+0:55:51.7 --> 0:55:59.5
+A lot of people think that they're trying to hack into my iOS, you know, the software on my iPhone -♪ or hacking into Android.
+
+0:55:59.5 --> 0:56:05.8
+ELIPE, you know,HNety-nine point nine percent of the time most likely it's they're trying to hack the human mind.
+
+0:56:05.8 --> 0:56:15.6
+And so if you were to go back like 15 years ago, it was mainly social engineering to try chutney to people.
+
+0:56:15.6 --> 0:56:19.8
+At this point now subset all the different software applications and AI applauds and all thatdisplaystyleÿÿ
+
+0:56:32.3 --> 0:56:37.3
+and I've -♪ watched a couple of videos on this
+
+0:56:37.3 --> 0:56:41.0
+and it's like you get to watch the stamp on the file for free
+
+0:56:41.0 --> 0:56:43.7
+and a couple you have to watch ads
+
+0:56:43.7 --> 0:56:49.2
+and then the the nextxture email
+
+0:56:49.2 --> 0:56:55.7
+you can either pay money or if you turn theseween features on
+
+0:56:55.7 --> 0:57:01.1
+and you can Columbs watch how -♪ applications work
+
+0:57:07.0 --> 0:57:12.1
+And to the point where it's just, you might as well just bektoping your information over to somebody.
+
+0:57:13.2 --> 0:57:22.4
+And so I think that it's still looks like it's still a social and it's phishing, but it is a very sophisticated phishing capability.
+
+0:57:23.8 --> 0:57:28.9
+Applications, you download an app and it asks, can I see things on your network?
+
+0:57:28.9 --> 0:57:35.5
+RFnement. And if you say yeah, so we see other phones, printers touring your laptop, and
+
+0:57:35.5 --> 0:57:39.5
+your laptop, and you have to have to bephere worried subset of somebody whoELIPE
+
+0:57:39.5 --> 0:57:47.7
+comes into your home wherearena has their app set livest on the networkonce. Now they come in
+
+0:57:47.7 --> 0:57:57.2
+and now they're on your network or they can recognize yourispiel phone by Bluetooth and this is part of
+
+0:57:57.2 --> 0:58:03.6
+of the reason why data privacy is so difficult because you can't control yourself. You could
+
+0:58:03.6 --> 0:58:07.4
+have the most private mobile number on the planet, but if you give that number to your mom
+
+0:58:07.4 --> 0:58:19.1
+in her phone under your name, then it's going to get profiled. It calls you once or twice,
+
+0:58:19.4 --> 0:58:24.4
+then it's going to get profiled to you. I think it's still
+
+0:58:24.4 --> 0:58:30.7
+still social engineering. Phishing is definitely number one. Thenlier phishing is used to gather
+
+0:58:30.7 --> 0:58:35.7
+information to then hack you otherwise and that could be a sim swap could be a mobile hack could be
+
+0:58:36.9 --> 0:58:42.4
+uh understanding that you use cold card and cold card has a vulnerability there's
+
+0:58:44.3 --> 0:58:50.8
+yeah so yeah in that sense be paranoid you know even even company you know even companies like
+
+0:58:50.8 --> 0:58:56.2
+you know if tylce you have an appaleb facebook on your account and i played around with uh sort of
+
+0:58:56.2 --> 0:59:00.8
+experimented around with like what happens with facebook if i i i used to have this uh],ELIPE
+
+0:59:04.6 --> 0:59:09.2
+myself and itdisplaystyle the apps it couldn't trick the mobile carrier but it could
+
+0:59:09.2 --> 0:59:13.7
+trick the apps to show to tell the apps that I was in kindly location and so I
+
+0:59:13.7 --> 0:59:17.7
+had a I had one of my phoneiguous set up to show that I was in Makati Philippines
+
+0:59:17.7 --> 0:59:23.2
+because I had spent some I lived there for like a year and a half and then I
+
+0:59:23.2 --> 0:59:27.2
+had I had this spoofing set up to there and I went to visit my father and and I
+
+0:59:27.2 --> 0:59:33.8
+was helping him with Quickenothermal and he's in the other room and
+
+0:59:33.8 --> 0:59:38.8
+I just got hacked, I just got a notification that somebody tried to log into my Facebook
+
+0:59:38.8 --> 0:59:44.1
+from Makati Philippines and I thought well that's pretty interesting.
+
+0:59:44.1 --> 0:59:51.9
+So Facebook is very pervasive, TikTok and social media in general is looking into all
+
+0:59:51.9 --> 0:59:54.0
+of our information.
+
+0:59:54.0 --> 0:59:58.8
+People are paranoid about televisions and I can tell you that I had a company that sells
+
+0:59:58.8 --> 1:00:06.3
+advertising uh through television so when youentially watching like
+
+1:00:06.3 --> 1:00:36.9
+ughs
+
+1:00:36.9 --> 1:00:42.4
+and� Mex, things like that.
+
+1:00:42.4 --> 1:01:14.9
+I realized that, you knowCameron is watching, you
+
+1:01:14.9 --> 1:01:21.2
+I saw -♪ I saw people that found like data connectors in,
+
+1:01:21.2 --> 1:01:29.0
+And like, these home batteries that are pinging to China. So, I think
+
+1:01:29.0 --> 1:01:30.2
+airport be like
+
+1:01:30.2 --> 1:01:32.0
+, oh you need aEERING cable
+
+1:01:32.0 --> 1:01:42.5
+yeah so when youÿÿ information to some remote server that's why I got that's why for like crypto cold storage I don't like cables at this point I don't trust anything anytime I
+
+1:01:42.5 --> 1:02:05.9
+at livest I see like a firmware update or software update I still I still sort of you know an extra day or two on the updates you know just to make sure that that other people around the world are not going to have like all sudden get ejected
+
+1:02:05.9 --> 1:02:08.4
+because they's because they've updated they've updated
+
+1:02:08.4 --> 1:02:14.2
+other ios on on the iphone's so it's I think I live definitely on the
+
+1:02:14.2 --> 1:02:22.4
+paranoid side is because i i've been mobile hacked yeah it's quite funny exist and you know funny
+
+1:02:22.4 --> 1:02:27.7
+provides a secure mobile service we we resell att and verizon and since swap security with an
+
+1:02:27.7 --> 1:02:37.1
+insurance policy that so you can certainly you know find solutions to to prevent uh certain gaps that
+
+1:02:37.1 --> 1:02:43.5
+you have and and depending on where you live in hoc and what kind of security you need you definitely
+
+1:02:43.5 --> 1:02:52.0
+need to look at securing yourself
+
+1:02:52.0 --> 1:03:00.7
+for you, and your insights. I do want to askixò,arena my last, ask everyone the same question,Cameron, and-
+
+1:03:00.7 --> 1:03:04.7
+doesn't have to revolve around anything,emption security here,
+
+1:03:04.7 --> 1:03:08.8
+ItORIA- It could be about anythingurally but the question is what is a core vic that you
+
+1:03:08.8 --> 1:03:09.8
+will never let go of?
+
+1:03:09.8 --> 1:03:14.3
+A core belief.
+
+1:03:14.3 --> 1:03:32.1
+I would say that one of my pillars of my life is definitely deciding who I'm with and keeping
+
+1:03:32.1 --> 1:03:40.9
+my youngsters is that you have to be scolded for good people.
+
+1:03:40.9 --> 1:03:47.8
+Yeah, be very careful about who you're doing business with, who your friends with, that not
+
+1:03:47.8 --> 1:03:49.8
+everybody's watching out for you.
+
+1:03:50.2 --> 1:03:52.3
+Not everybody wants you to
+
+1:03:52.3 --> 1:03:56.8
+not everybody's going to protect you disadvantaging you if you've had one too many beers.
+
+1:03:57.0 --> 1:04:03.4
+You need people that are around you that actually care about you and not tylg so much
+
+1:04:03.4 --> 1:04:11.5
+about other people's opinions, a group ofNicoz that you really heavensoften you
+
+1:04:11.5 --> 1:04:22.6
+and keep them closedisplaystyle
+
+1:04:22.6 --> 1:04:27.2
+hguru, I used to not really care about that toppings.
+
+1:04:27.2 --> 1:04:29.2
+That's definitely one of my core beliefs.
+
+1:04:29.2 --> 1:04:30.6
+Awesome, Mark.
+
+1:04:30.6 --> 1:04:32.6
+Well, thank you so much for sharing.
+
+1:04:32.6 --> 1:04:35.7
+Thanks again for your time and insight.
+
+1:04:35.7 --> 1:04:36.7
+We'll be in touch.
+
+1:04:36.7 --> 1:04:38.1
+Thank you.
+
+1:04:38.1 --> 1:04:39.1
+Yeah, absolutely.
+
+1:04:39.1 --> 1:04:43.1
+One last thing I want to remember is that we're giving your community a discount.
+
+1:04:43.1 --> 1:04:50.0
+If anyone is interested in Afani, wants toarena to get AT& shrimper through Afani, then we
+
+1:04:50.0 --> 1:04:51.7
+put it actually under your name.
+
+1:04:51.7 --> 1:04:52.7
+So Mexic.
+
+1:04:52.7 --> 1:04:53.7
+So it's Afani.
+
+1:04:53.7 --> 1:04:56.3
+B-R
+
+1:04:56.3 --> 1:05:02.9
+The one that goes there is going to get a $ இர on the service, our secure mobile service
+
+1:05:02.9 --> 1:05:05.7
+is also 60 day money back guarantee.
+
+1:05:05.7 --> 1:05:10.9
+bore somebody that's out there that wants to educate their users, like you're doing.
+
+1:05:10.9 --> 1:05:32.8
+Even if it's not even a funny related, but it's cold storage, things like that
+
+1:05:32.8 --> 1:05:35.1
+security, AI securityLAUGHING and all of that.
+
+1:05:35.3 --> 1:05:38.2
+And I enjoy talking about it.
+
+1:05:38.6 --> 1:05:39.4
+urallyy. Awesome. Well, thank you.
+
+1:05:39.5 --> 1:05:41.0
+Thank you for your togethers.
+
+1:05:41.0 --> 1:05:45.8
+Your generosity. We'll check it out. Pictou'll be in touch.
+
+1:05:45.9 --> 1:05:45.9
+うん.
+
+1:06:02.8 --> 1:06:04.0
+for our next episode.
+
+1:06:04.0 --> 1:06:05.0
+Byeymmh!
