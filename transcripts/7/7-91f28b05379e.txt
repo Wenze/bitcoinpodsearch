@@ -1,0 +1,2480 @@
+0:00:00.0 --> 0:00:05.2
+Why are so many people losing faith in the future while Bitcoiners seem to be doing the opposite?
+
+0:00:05.2 --> 0:00:14.2
+I felt that difference myself. Understanding Bitcoin didn't make the world less uncertain, but it gave me a foundation I could actually understand and build upon.
+
+0:00:14.2 --> 0:00:21.8
+And my guest today, Will Reeves, is seeing something similar. People buying homes, starting families, and making plans for the future.
+
+0:00:21.8 --> 0:00:30.0
+But Will also sees something that most people are missing. Artificial intelligence is about to face the same problem Satoshi already solved,
+
+0:00:30.0 --> 0:00:33.9
+with Bitcoin. If you're enjoying my content, it would mean a lot to me if you could subscribe to
+
+0:00:33.9 --> 0:00:39.0
+the channel and like my video to support my journey. Thanks a lot. Now let's dive in to this
+
+0:00:39.0 --> 0:00:46.6
+episode. All right, Will Reeves, welcome back to Bitcoin for Millennials. It's always good to be
+
+0:00:46.6 --> 0:00:52.0
+back, man. The world has changed since last time we spoke. It's crazy that there's so much going
+
+0:00:52.0 --> 0:00:56.7
+on. And this is actually something I wanted to talk about with you because I know you've been
+
+0:00:56.7 --> 0:01:02.9
+talking a lot about kind of like the life and death and possible rebirth of the american dream
+
+0:01:02.9 --> 0:01:08.9
+and what happens when that idea kind of becomes more global and now you know with all the stuff
+
+0:01:08.9 --> 0:01:15.3
+that we're seeing from a european point of view i i just would love to learn what what the core of
+
+0:01:15.3 --> 0:01:22.0
+that concept is for you um right now because i'll share one thing i saw i don't know if you saw that
+
+0:01:22.0 --> 0:01:23.8
+video but there was like a video by
+
+0:01:23.8 --> 0:01:26.0
+Spencer Pratt who was like
+
+0:01:26.0 --> 0:01:28.3
+this reality
+
+0:01:28.3 --> 0:01:30.4
+TV guy right
+
+0:01:30.4 --> 0:01:32.5
+I don't even know what he did before it doesn't really matter
+
+0:01:32.5 --> 0:01:33.9
+he ran for mayor in LA
+
+0:01:33.9 --> 0:01:36.4
+looks like he was winning then he
+
+0:01:36.4 --> 0:01:38.5
+lost big time which was extremely
+
+0:01:38.5 --> 0:01:40.5
+weird I think he lost his home
+
+0:01:40.5 --> 0:01:42.6
+in like a big fire
+
+0:01:42.6 --> 0:01:44.4
+there and so he was kind of like battling
+
+0:01:44.4 --> 0:01:46.5
+against all the mismanagement and stuff like that
+
+0:01:46.5 --> 0:01:48.4
+but he had an amazing video
+
+0:01:48.4 --> 0:01:50.4
+with an amazing speech about
+
+0:01:50.4 --> 0:01:52.5
+like the American spirit
+
+0:01:52.5 --> 0:01:57.6
+and the core of that was kind of like you know um you know for example he took donald trump
+
+0:01:57.6 --> 0:02:03.4
+and it's not necessarily about donald trump but more like you know all the keyboard warriors and
+
+0:02:03.4 --> 0:02:11.2
+people you know that are hating on you know xyz person that has achieved whatever right and uh
+
+0:02:11.2 --> 0:02:17.8
+he summarized it with who the fuck are you and i love that like for me you know from my point of
+
+0:02:17.8 --> 0:02:25.3
+you that is kind of like the american spirit or the american dream is is that i think everyone
+
+0:02:25.3 --> 0:02:32.3
+will be applauded for the effort and also if you reach something and um you know in history there's
+
+0:02:32.3 --> 0:02:39.3
+a lot of polarizing figures on on any side of any aisle right but i for me again what i see from
+
+0:02:39.3 --> 0:02:45.8
+from europe you know the core of the american dream is like the effort is always applauded so
+
+0:02:45.8 --> 0:02:52.4
+and respect it so i i really wonder what what your idea around this this concept is i think there's
+
+0:02:52.4 --> 0:02:59.1
+definitely something there and that you know um there's a few ways to look at you know american
+
+0:02:59.1 --> 0:03:07.2
+history one is through the lens of um the you know great triumphs and you know frontier but
+
+0:03:07.2 --> 0:03:14.3
+at the end of the day it's it's a trail of these efforts and a lot of these efforts are either you
+
+0:03:14.3 --> 0:03:18.1
+have on one side you have the stories that we always hear you have the george washington's you
+
+0:03:18.1 --> 0:03:22.8
+have just the people's emerging from nowhere and doing great things where in any other country
+
+0:03:22.8 --> 0:03:28.7
+people would have said who the fuck are you you know what why do you uh feel like you have uh
+
+0:03:28.7 --> 0:03:34.4
+the ability to take this challenge on or to do this thing and we have amazing stories of like
+
+0:03:34.4 --> 0:03:42.4
+people uh you know emerging and creating a whole new you know um line i think one of my the biography
+
+0:03:42.4 --> 0:03:49.7
+I just finished reading was about Washington. And my favorite piece of it was not his own
+
+0:03:49.7 --> 0:03:56.4
+writings about his own life, but was the French who were here supporting it would look at him
+
+0:03:56.4 --> 0:04:01.4
+in absolute awe being like, you know, he would show up if he showed up in the courts in France,
+
+0:04:01.4 --> 0:04:08.2
+he would have been laughed out. And he has he presents such a different caricature than the
+
+0:04:08.2 --> 0:04:12.6
+world ever had. I think a lot of it is just someone who says, I'm going to stand up and I'm
+
+0:04:12.6 --> 0:04:17.4
+going to go try it. And it's that effort piece. And then you also have the other side, which is
+
+0:04:17.4 --> 0:04:21.1
+the other side of the American sphere, which is the effort, which is the hucksterism, which is
+
+0:04:21.1 --> 0:04:26.8
+the Barnum and Bailey, which is the snake oil salesman. All these things have kind of lived
+
+0:04:26.8 --> 0:04:35.2
+together always. And I think I don't know if I've seen that Spencer Pratt video, but I think what
+
+0:04:35.2 --> 0:04:45.2
+what we're seeing is when effort is artificially, um, dampered or, uh, or contorted in a way when
+
+0:04:45.2 --> 0:04:50.4
+the effort is there, when the idea and spirit is good, and then it gets crushed out of nowhere
+
+0:04:50.4 --> 0:05:00.5
+from just other forces at work, whether that is, um, you know, bureaucracy or, um, uh, experts in
+
+0:05:00.5 --> 0:05:06.2
+various regions, putting it down. I think we don't like when we see that effort, even if it's coming
+
+0:05:06.2 --> 0:05:11.4
+from, you know, dubious parts. Donald Trump is a great character in this. He's almost both sides
+
+0:05:11.4 --> 0:05:19.9
+of that American story in one, the huckster and the hero occupying the same person. And when we
+
+0:05:19.9 --> 0:05:25.8
+feel like that path is being blocked off, I think is when a lot of the story, a lot of the spirit
+
+0:05:25.8 --> 0:05:32.6
+starts to, to fade and it kind of turns in on itself because what we know is not the American
+
+0:05:32.6 --> 0:05:38.9
+dream is all the vestiges of what we were told, you know, like, um, you know, buy a home and work
+
+0:05:38.9 --> 0:05:46.0
+hard and all those things were really just decorations on the dream itself. They weren't
+
+0:05:46.0 --> 0:05:52.0
+the actual dream. They were kind of commodified into being what we were told is it, but you can
+
+0:05:52.0 --> 0:05:57.9
+see it today is that almost all of those things that we were told are single handedly, you know,
+
+0:05:57.9 --> 0:06:03.6
+eroding in front of us, the homeownership, you know, essentially, you know, good getting out
+
+0:06:03.6 --> 0:06:09.1
+of reach of majority of young Americans, the average homeowner buying is now almost 40 years
+
+0:06:09.1 --> 0:06:14.3
+old, where before it was, you know, in their 20s. You know, people saying that, you know,
+
+0:06:14.3 --> 0:06:19.5
+the same paycheck, where if you asked a boomer, what's like a great paycheck to live a great
+
+0:06:19.5 --> 0:06:26.0
+solid life. And they'd probably say something like $50,000 or something. And a Gen Z would
+
+0:06:26.0 --> 0:06:32.8
+say something upwards of a million. And it's rapidly changed in such a short period of time.
+
+0:06:32.9 --> 0:06:38.4
+And so what we know the American dream is not are these kind of decorations and vestiges of it. It's
+
+0:06:38.4 --> 0:06:44.8
+something more primal and more of a spiritual sense, I think, more than a thing or an actual
+
+0:06:44.8 --> 0:06:50.1
+outcome yeah this was also for me the core of that video right like some people probably turned
+
+0:06:50.1 --> 0:06:55.3
+this conversation off when they heard oh you know donald trump is an example but it's it it is just
+
+0:06:55.3 --> 0:07:01.4
+an example right like so in the video spencer talks about you know this is a guy who does just
+
+0:07:01.4 --> 0:07:06.8
+did stuff right like you don't have to agree you don't have to like this person it's just someone
+
+0:07:06.8 --> 0:07:11.0
+like for example he says like you know he became a billionaire in a time where it was extremely hard
+
+0:07:11.0 --> 0:07:14.9
+to become a billionaire and you can have all discussions around that doesn't really matter
+
+0:07:14.9 --> 0:07:20.2
+because the point is you know who the fuck are you like go do it yourself and what if it was that
+
+0:07:20.2 --> 0:07:27.2
+easy right and what i like about the message and i like to look you know beyond the the figure is
+
+0:07:27.2 --> 0:07:32.2
+is what we're talking about here is that i think there's something like that in everyone right and
+
+0:07:32.2 --> 0:07:37.2
+that is what you just said you know i think again just from my european point of view and my
+
+0:07:37.2 --> 0:07:42.2
+understanding of like you know decoration of independence and american value is like you can
+
+0:07:42.2 --> 0:07:48.9
+come here anyone can come here and and contribute and do their thing and try to build something
+
+0:07:48.9 --> 0:07:54.8
+right and and so that's i think also why the disparity is very high you know i recently was
+
+0:07:54.8 --> 0:08:00.8
+um in the u.s in the in the summer right and you know european minds cannot comprehend you know
+
+0:08:00.8 --> 0:08:10.3
+well the disparity you know like it is you know yeah like you know i i can see five ferraris turn
+
+0:08:10.3 --> 0:08:16.9
+the corner and see five homeless people right getting getting stuff from a trash bin and and
+
+0:08:16.9 --> 0:08:23.6
+in in in Europe or at least you know my my corner that is is never the case right so
+
+0:08:23.6 --> 0:08:32.0
+it's just interesting to see that this kind of like call to action I think is open to anyone
+
+0:08:32.0 --> 0:08:40.9
+I think it's also clear that it's not for every for everyone which I I think is okay but like you
+
+0:08:40.9 --> 0:08:48.1
+said you know this open opportunity that the call that anyone can answer has has been severely
+
+0:08:48.1 --> 0:08:55.7
+distorted by by fiat money right and i and i also i think another thing is you know when we talk
+
+0:08:55.7 --> 0:09:01.7
+about this stuff there's there's a lot of uh things that are kind of like true at the same time
+
+0:09:01.7 --> 0:09:06.6
+like good and bad things that are true at the same time so for example i think today like i said you
+
+0:09:06.6 --> 0:09:11.6
+know fiat money has really distorted this this path or these things that you can achieve like
+
+0:09:11.6 --> 0:09:16.3
+you said right like the home and building a family in a car and like all these things that
+
+0:09:16.3 --> 0:09:22.2
+i think many people would agree is what many people um want right that is distorted but in
+
+0:09:22.2 --> 0:09:30.1
+the beginning of fiat money right or just the history of the united states i'd say up until
+
+0:09:30.1 --> 0:09:39.0
+50 60 years ago right so let's say the first 200 180 200 years so much stuff has been built it is
+
+0:09:39.0 --> 0:09:46.8
+it is insane how you can create a superpower in 250 years like there's a lot of good stuff that
+
+0:09:46.8 --> 0:09:53.2
+is i think part of this um way of looking at life or building a state or a nation or whatever
+
+0:09:53.2 --> 0:09:58.0
+obviously again also a lot of bad stuff and stuff that doesn't work and stuff that that you see
+
+0:09:58.0 --> 0:10:03.0
+right but i think there was a path before that a lot of people saw and a lot of people found
+
+0:10:03.0 --> 0:10:07.7
+interesting and that's why they came to america right but now it's super super distorted like
+
+0:10:07.7 --> 0:10:15.8
+you said like you know a random 23 year old cannot buy a house and 40 years ago it it was easy you
+
+0:10:15.8 --> 0:10:20.2
+just walk into a bank and you said i saw that house can i buy that house yeah sure you can buy
+
+0:10:20.2 --> 0:10:26.1
+you can buy this house right so you can get into the plumbing and why that you know doesn't work
+
+0:10:26.1 --> 0:10:32.9
+anymore and whatnot but i think people seeing that it's now so distorted also is what makes a lot of
+
+0:10:32.9 --> 0:10:37.2
+people very confused right so in earlier conversations we talked about you know this
+
+0:10:37.2 --> 0:10:41.6
+broken money system and that it creates a lot of uncertainty for people makes them really
+
+0:10:41.6 --> 0:10:48.7
+pessimistic about the future do you then also think that american dream idea is is dying or
+
+0:10:48.7 --> 0:10:53.2
+is it like you said it's not about the outcome but more about the circumstances but i i do think
+
+0:10:53.2 --> 0:10:59.7
+that you know they're obviously obviously connected i think they're absolutely and i think so you go
+
+0:10:59.7 --> 0:11:03.3
+i think probably most people when they think about this idea of the american dream they would
+
+0:11:03.3 --> 0:11:12.2
+probably point to like you know post world war ii um era of economic expansion and people are saying
+
+0:11:12.2 --> 0:11:15.9
+you know that's that's when they look and obviously it wasn't great for everybody there's a lot of
+
+0:11:15.9 --> 0:11:22.7
+problems there but when you actually look at what was going on uh you had massive devastation out
+
+0:11:22.7 --> 0:11:32.7
+in europe and you had a huge influx of um uh of growth of new population with um you know gi's
+
+0:11:32.7 --> 0:11:37.9
+coming back home, those GIs were given things like the GI Bill, which was like, hey, education
+
+0:11:37.9 --> 0:11:43.3
+here, whatever you want, trade, you want to have a professional application at the same time when
+
+0:11:43.3 --> 0:11:48.2
+the American economy was booming. And here, here's the stipend to go buy your first home.
+
+0:11:49.2 --> 0:11:56.1
+Here are all of these services that never existed in the U.S. before. And it created this very real
+
+0:11:56.1 --> 0:12:02.9
+thing of coming back from a totally horrible experience in World War II, seeing what happens
+
+0:12:02.9 --> 0:12:07.9
+when opportunity for people is taken away, when their force of war is forced upon them in their
+
+0:12:07.9 --> 0:12:13.3
+home country, to them going home where that war wasn't there, and then being given essentially
+
+0:12:13.3 --> 0:12:19.3
+the fruits of all of that growth. America inherited a lot of that, and it went right
+
+0:12:19.3 --> 0:12:27.2
+into the people and so it gave this sense from people coming back i i can do anything i can
+
+0:12:27.2 --> 0:12:32.8
+choose this path or this path you know the old the old uh you know boomer meme of you know the
+
+0:12:32.8 --> 0:12:39.1
+guy showing up to the post office saying i want that job and the guy saying you can have your job
+
+0:12:39.1 --> 0:12:43.4
+and here's your three-bedroom home and here's your gold watch or your rolex and all this stuff
+
+0:12:43.4 --> 0:12:48.7
+and everyone's like what reality is that but really it wasn't the things being given it was
+
+0:12:48.7 --> 0:12:55.7
+this it was almost feeding this american sense of oh i i can go do it the wind is at my back and i
+
+0:12:55.7 --> 0:13:01.9
+with enough effort i can go and make this happen and the the uh subsidies and the government
+
+0:13:01.9 --> 0:13:07.8
+programs that were happening at that time made that feel broadly applicable to everybody because
+
+0:13:07.8 --> 0:13:14.9
+typically like you said it takes a certain type of person to really throw their uh you know hat
+
+0:13:14.9 --> 0:13:20.0
+into the ring of a, hey, you got to win on your effort and a lot of people are going to lose and
+
+0:13:20.0 --> 0:13:26.0
+some people are going to win. That normally can be a very brutal game. But at that point,
+
+0:13:26.0 --> 0:13:32.6
+there was a huge investment on a wide segment of the population. And that really came to define
+
+0:13:32.6 --> 0:13:37.8
+what the American dream was. And a lot of people defined it by the outcomes of that, the hones and
+
+0:13:37.8 --> 0:13:44.5
+all these other things. But it really wasn't ever that. It was almost a fanning of the flame of that
+
+0:13:44.5 --> 0:13:49.2
+kind of base American spirit and, you know, Americans born here and those that come here
+
+0:13:49.2 --> 0:13:55.4
+to seek that spirit and to own it, which was it. And now you have this moment where all those
+
+0:13:55.4 --> 0:14:01.5
+things that were kind of the vestiges of it, the fruits of that labor, all of it's like eroding,
+
+0:14:01.6 --> 0:14:05.5
+like we were talking about, you know, everyone's falling behind on loan payments. Homeownership
+
+0:14:05.5 --> 0:14:10.9
+is at all time low. People are stopping having families because they consider it an economic
+
+0:14:10.9 --> 0:14:17.7
+choice now, not necessarily one of, you know, building legacy. They're stopping creating new
+
+0:14:17.7 --> 0:14:24.2
+businesses. And it's almost like, OK, the the the the trophies are are kind of falling out of
+
+0:14:24.2 --> 0:14:30.0
+the wayside. But where the American spirit is most and more important than ever now is that
+
+0:14:30.0 --> 0:14:35.8
+is in these moments of, hey, the things aren't working. I now need to just go out on my own
+
+0:14:35.8 --> 0:14:54.6
+And I need to I need to chart my own way. I need to chart a new way with new tools, new thinking. And where Americans get really pissed off is when they go and do that. And then they're they're stopped artificially stopped, whether that's via regulation or today.
+
+0:14:54.6 --> 0:15:04.5
+One of the main things people looking at artificial intelligence, a huge segment of the of the population views that as I as AI as a threat to their life.
+
+0:15:04.5 --> 0:15:13.9
+And that's where you see it manifesting in, you know, deep opposition to data centers and their local areas.
+
+0:15:13.9 --> 0:15:15.7
+Like it has these ways of manifesting.
+
+0:15:15.9 --> 0:15:23.9
+And a lot of it is just a reflection of people saying, hey, AI is going to take my job is going to take away my future.
+
+0:15:23.9 --> 0:15:32.0
+And it's kind of speaking to the American spirit of, hey, I want to show my effort, but now the machine is going to do it and they're going to stop that American spirit.
+
+0:15:32.2 --> 0:15:33.5
+So I'm going to go after the machine.
+
+0:15:34.9 --> 0:15:40.0
+And it's one of these great moments where the trophies are gone.
+
+0:15:40.5 --> 0:15:45.7
+And right now is when the spirit that is needed is required more than ever.
+
+0:15:46.4 --> 0:15:50.0
+And a lot of this should be viewed as an opportunity, but it's not.
+
+0:15:50.0 --> 0:16:01.6
+It's like being viewed as the opposition to AI and data centers is one of the number one reasons politicians are winning elections across the country right now.
+
+0:16:01.8 --> 0:16:11.4
+It's a it's a huge anxiety on people's idea of what the American spirit is, what the what and a kind of almost a blocker for what the American dream could be.
+
+0:16:11.4 --> 0:16:24.5
+And the irony is, I personally believe it could be one of the actual things that propel people to achieving their new path, their new way to finding that American dream.
+
+0:16:26.5 --> 0:16:35.5
+Bitcoin in self-custody is the revolution, but as we've recently seen with the COLDCARD exploit, you could have done everything right and still fall victim to faulty software.
+
+0:16:35.5 --> 0:16:43.3
+When I realized I never had the proper setup, even though I thought I had, I knew I needed help and that's how I found The Bitcoin Way.
+
+0:16:43.8 --> 0:16:51.0
+Their security experts taught me how to self-custody my Bitcoin the right way with air-gapped wallets, backups, running a node, the full architecture.
+
+0:16:51.5 --> 0:16:56.4
+None of their customers were affected by the COLDCARD exploit because they had the proper setup.
+
+0:16:56.9 --> 0:17:00.1
+Bitcoin is way less stressful when it's not a solo mission.
+
+0:17:00.1 --> 0:17:09.2
+That's why I partner with The Bitcoin Way aiming to help 1,000 people get a 100% self-custody setup so they can enjoy the same sovereignty as I do.
+
+0:17:09.4 --> 0:17:15.2
+You can book a free intro call today with The Bitcoin Way team at thebitcoinway.com slash Bram.
+
+0:17:15.4 --> 0:17:20.1
+You'll end up with a bulletproof setup, more skills, and a lot more confidence.
+
+0:17:20.3 --> 0:17:23.0
+That's thebitcoinway.com slash Bram.
+
+0:17:23.0 --> 0:17:29.5
+If you're going to spend euros anyway, getting some of it back in Bitcoin makes a lot more sense
+
+0:17:29.5 --> 0:17:35.2
+to me than collecting points I'll probably never use. Invity is a European-based Bitcoin-only app
+
+0:17:35.2 --> 0:17:40.3
+that's launching its own Visa card in December. You can pay in euros or Bitcoin, earn cash back
+
+0:17:40.3 --> 0:17:45.5
+in Bitcoin, and even turn the spare change from everyday purchases into sats with their roundup
+
+0:17:45.5 --> 0:17:50.0
+feature. And there's a reason I'm telling you now. If you sign up for the card and have at least
+
+0:17:50.0 --> 0:17:55.5
+240 euros a month running through one of Invity's automated Bitcoin strategies by November 30
+
+0:17:55.5 --> 0:18:01.8
+you can lock in their 1.5% cashback tier for life you can download Invity through my link below and
+
+0:18:01.8 --> 0:18:08.0
+if you're new use code Bram that's B-R-A-M to earn up to 50 euros in Bitcoin if you're spending
+
+0:18:08.0 --> 0:18:17.3
+anyway you might as well stack sats i haven't really fleshed out uh this thought but i i do
+
+0:18:17.3 --> 0:18:24.0
+want to share it and and see what you think i i i i think there's like an inherent kind of like
+
+0:18:24.0 --> 0:18:29.2
+american spirit that we're talking about but like for example after world war ii right when you had
+
+0:18:29.2 --> 0:18:37.3
+breton woods and the dollar was connected to um to gold right uh and this idea of breton woods you
+
+0:18:37.3 --> 0:18:44.7
+know it started the whole the whole petrodollar reserve global reserve currency etc so i think
+
+0:18:44.7 --> 0:18:52.3
+that was also the beginning of the brilliant uh scam of of the u.s dollar as the global reserve
+
+0:18:52.3 --> 0:18:57.9
+currency right because you know this was the country that was not in shambles that could
+
+0:18:57.9 --> 0:19:03.6
+actually be productive right so they could take on more debt they they could create you know the
+
+0:19:03.6 --> 0:19:08.4
+demand for productivity out of nothing right if you can create the money and say like hey i want
+
+0:19:08.4 --> 0:19:13.1
+to build a railroad here who wants to earn money let's build a railroad right you know obviously a
+
+0:19:13.1 --> 0:19:25.7
+A lot of people want to do that, especially, for example, coming home from a war or getting all these subsidies to do other stuff obviously come from government money, right?
+
+0:19:25.7 --> 0:19:33.0
+So I think it was just a great opportunity for the U.S., but the other side of that is what we're seeing today.
+
+0:19:33.2 --> 0:19:37.6
+So this was my thought when I said, you know, whoa, there was so much built.
+
+0:19:37.7 --> 0:19:43.2
+This is from when I flew from Miami to New York and we were approaching New York and I was looking outside.
+
+0:19:43.2 --> 0:19:49.9
+And I was just thinking like, holy fuck, there's a lot of stuff that's been built in this short amount of time, basically, right?
+
+0:19:50.5 --> 0:19:58.8
+And then I realized that is the kind of like fake productivity that you can create in an earlier stage of fiat money.
+
+0:19:59.1 --> 0:20:14.2
+But the issue at the later stage of fiat money that we're in now is that, you know, if, so in the beginning you can create good fake incentives and now they're just logical bad incentives, basically.
+
+0:20:14.2 --> 0:20:21.6
+just because the money is degrading and that obviously kind of degrades this whether it's
+
+0:20:21.6 --> 0:20:28.3
+inherent motivation for you know a good reward or if the incentives go bad you know this motivation
+
+0:20:28.3 --> 0:20:34.8
+to do good and build something obviously also disappears right and I think that's what we're
+
+0:20:34.8 --> 0:20:41.2
+seeing today so it's partially that the things that people want to achieve or think they want
+
+0:20:41.2 --> 0:20:47.3
+to achieve are you know out of their reach but at the same time you know in the situation that
+
+0:20:47.3 --> 0:20:52.7
+people are in now not having reached that those goals they they on top of that they also have it
+
+0:20:52.7 --> 0:20:59.0
+really hard because you have you know this inflation and then ai and and you know the
+
+0:20:59.0 --> 0:21:04.6
+possible deflationary forces of of that that are obviously bad in a in a debt-based system and
+
+0:21:04.6 --> 0:21:10.2
+i'm wondering if because we started this conversation about this idea of you know can
+
+0:21:10.2 --> 0:21:17.1
+can that American idea spread globally do you think that could even work and maybe then also
+
+0:21:17.1 --> 0:21:21.1
+right obviously there's a Bitcoin conversation where does Bitcoin tie in because I do think
+
+0:21:21.1 --> 0:21:28.2
+you know that all the incentives that are broken because of fiat money Bitcoin can actually
+
+0:21:28.2 --> 0:21:36.8
+counteract I think Bitcoin can actually create the right incentive to work for your money and
+
+0:21:36.8 --> 0:21:43.4
+build positively right and contribute and all these positive things just because it is this
+
+0:21:43.4 --> 0:21:49.5
+idea and and this form of hard money compared to the soft money that might be good in the beginning
+
+0:21:49.5 --> 0:21:54.6
+but then over time obviously degrades and and messes up all the incentives so yeah i wonder
+
+0:21:54.6 --> 0:22:04.1
+i wonder what you think well i you know i i don't think you uh on this topic of where does the where
+
+0:22:04.1 --> 0:22:08.5
+does it go? Where, where can it go? Can, is it, is it still around? Is it going to just go to a
+
+0:22:08.5 --> 0:22:14.3
+different country? I don't think it's a, it's a, it exists in a place. And just like the American
+
+0:22:14.3 --> 0:22:18.9
+spirit in the American dream was constantly defined by here's one area of borders. And then
+
+0:22:18.9 --> 0:22:25.4
+those borders are extended out and extended out people in, in always part with the American spirit
+
+0:22:25.4 --> 0:22:31.4
+was moving beyond the actual geographic boundaries that defined America at the time. That is how we
+
+0:22:31.4 --> 0:22:36.1
+got, you know, the Louisiana purchase. That's how we, you know, you go to the moon. That's how
+
+0:22:36.1 --> 0:22:42.2
+manifest destiny constantly. And so the idea of this dream and this spirit is constantly pushing
+
+0:22:42.2 --> 0:22:50.6
+outside of geographic boundaries. And I think where it moves is more kind of the akin to the
+
+0:22:50.6 --> 0:22:56.7
+kind of Balaji's, you know, kind of network state, I think is where you probably will see that.
+
+0:22:56.7 --> 0:23:16.7
+And you do start to see a, you know, a group of people around the world who are discovering tools globally that they can use and change their entire trajectory of their entire family line because of that they realize they can reach different markets.
+
+0:23:16.7 --> 0:23:21.6
+They can reach different ideas and people outside of these geographic confines that they have.
+
+0:23:22.5 --> 0:23:34.6
+And, you know, just like America was this place where people would come to when they when if they if they felt a kinship with that spirit or they felt more aligned with it as the way that they're going to opportunity, they'd move here.
+
+0:23:34.8 --> 0:23:40.2
+But now there are ways to find like minded people and to do these things wherever you are.
+
+0:23:40.2 --> 0:23:45.2
+And in fact, there's a great argument to be made that there's probably a lot of other places in
+
+0:23:45.2 --> 0:23:49.1
+the world that are easier to do that with less of the kind of social pressure and negative
+
+0:23:49.1 --> 0:23:54.5
+externalities of living in the United States, which has gotten very heavy. And so I'd say
+
+0:23:54.5 --> 0:24:01.8
+that's probably where I'd look to see it go first. And Bitcoin obviously being the best example and
+
+0:24:01.8 --> 0:24:07.9
+required example of that because it needs to be simultaneously like, you know, you can have that
+
+0:24:07.9 --> 0:24:13.1
+spirit but be captured within a geographic boundary but if you're if you're you know the
+
+0:24:13.1 --> 0:24:18.0
+currency that you're forced to hold is constantly being devalued you won't ever see that progress
+
+0:24:18.0 --> 0:24:24.7
+and so bitcoin has this way of aligning a kind of life raft globally to all these pure people who
+
+0:24:24.7 --> 0:24:31.2
+are aligned with aligned with this spirit of kind of this effort and i'm going to change my my station
+
+0:24:31.2 --> 0:24:36.6
+regardless of where my parents came i'm going to i'm going to do something but i don't think it'll
+
+0:24:36.6 --> 0:24:41.0
+ever leave the U.S. in part because of this bubble thing you're talking about. You know,
+
+0:24:41.1 --> 0:24:46.5
+you said the you're talking about the railroads and the railroads were one of the most common
+
+0:24:46.5 --> 0:24:53.9
+ways of the U.S. expanding beyond its geographic boundaries many times. And the only way we got
+
+0:24:53.9 --> 0:25:02.6
+those railroads is from just rampant and mostly irresponsible, massive overinvestment. And most
+
+0:25:02.6 --> 0:25:08.3
+of the railroads that were uh building those original lines all went out of business like it
+
+0:25:08.3 --> 0:25:15.0
+was like it caused recessions and we're seeing the same almost a kind of a very similar thing
+
+0:25:15.0 --> 0:25:21.3
+with the uh ai and data center build out like this obviously railroads will change the world
+
+0:25:21.3 --> 0:25:28.3
+obviously artificial intelligence will change the world but on what timeline and on what return on
+
+0:25:28.3 --> 0:25:35.0
+that investment happens is not is no is not guaranteed at all and we may very much see this
+
+0:25:35.0 --> 0:25:41.6
+that this over this this massive sprint towards this build out is going to lead us to a position
+
+0:25:41.6 --> 0:25:48.7
+of oh no we're out over our skis and the whole thing will collapse but you know it will be that
+
+0:25:48.7 --> 0:25:55.0
+is where the um that spirit of the american spirit actually like accelerates it because you get so
+
+0:25:55.0 --> 0:26:00.5
+many people being like i can find my way in there and you get everyone rushing to the door it creates
+
+0:26:00.5 --> 0:26:08.8
+these almost kind of cultural and economic bubbles that happen together um the uh the the i read the
+
+0:26:08.8 --> 0:26:15.2
+mark twain biography like maybe a year ago and his his life is the literal perfect example of it
+
+0:26:15.2 --> 0:26:22.1
+he was just moving from one cultural and economic bubble to the next and it was just bodies being
+
+0:26:22.1 --> 0:26:30.6
+thrown at new frontiers and new economic markets way over invested people dying going broke and
+
+0:26:30.6 --> 0:26:35.1
+then it all collapses and then they move to the next and the next and the next and there's a
+
+0:26:35.1 --> 0:26:40.8
+really good argument to make is maybe that is more definitionally correct about what the you
+
+0:26:40.8 --> 0:26:47.8
+you know the the conditions for the american spirit are then you know pure pax americana
+
+0:26:47.8 --> 0:26:55.5
+of stability. No, everyone is on a solid ground because the majority of American history has been
+
+0:26:55.5 --> 0:27:01.7
+anything but solid. It has just been bubble after bubble after bubble. And the American spirit just
+
+0:27:01.7 --> 0:27:09.7
+seems to thrive in that environment. And we're in one right now with the proliferation of the
+
+0:27:09.7 --> 0:27:16.2
+data center build out energy. And it's amazing how history does tend to rhyme like that.
+
+0:27:16.2 --> 0:27:47.4
+Yeah. Yeah. I find it interesting, this idea of these bubbles, right? Like same as the dot com bubble. I think it's a very, I don't know if it's a capitalistic way of doing it. Maybe it's the crony capitalistic way of doing it. I'm not, I'm not sure. Right. Because, you know, with this AI build out, my view on this is that I really love or find it very interesting that the China versus US approach is extremely different.
+
+0:27:47.4 --> 0:27:54.5
+right like because with this technology it is it is of national interest geopolitical interest
+
+0:27:54.5 --> 0:28:01.3
+right like there is a country that is going to win in in a sense and the chinese approach really is
+
+0:28:01.3 --> 0:28:06.4
+just open source give to everyone and then just learn from all the data that these people give
+
+0:28:06.4 --> 0:28:12.1
+us from our cheap but very good models right and in america they have the issue that they need to
+
+0:28:12.1 --> 0:28:17.7
+prop up the stock market with some big IPOs. I mean, you know, if you were blindfolded or,
+
+0:28:18.0 --> 0:28:22.4
+you know, and someone were, you know, maybe 10 years, we're telling it 10 years ago is going to
+
+0:28:22.4 --> 0:28:28.3
+say, okay, we got two things happening. One country is committed to, you know, open source
+
+0:28:28.3 --> 0:28:33.9
+investment of these many models will live and die on their own. It's going to be very decentralized.
+
+0:28:34.3 --> 0:28:40.0
+Another will be state sponsored models, highly controlled and people asking for regulation.
+
+0:28:40.0 --> 0:28:46.8
+i think most people would have said the opposite is what yes of what country yeah and even today
+
+0:28:46.8 --> 0:28:52.3
+i saw elon musk saying like i'm going to give one share of spacex to every child in america right
+
+0:28:52.3 --> 0:28:58.8
+and there's this entropic uh they also started something today i saw that is you know about
+
+0:28:58.8 --> 0:29:05.7
+giving back etc i also you know the idea of entropic and open ai basically begging for
+
+0:29:05.7 --> 0:29:15.3
+regulations so they can you know kill all the other competition it it is all part of that kind
+
+0:29:15.3 --> 0:29:25.1
+of big bigger um battle that is going on i think in the this is not necessarily the capitalistic
+
+0:29:25.1 --> 0:29:29.9
+approaches i know i know this is definitely the crony capitalistic approach at least in my
+
+0:29:29.9 --> 0:29:39.0
+in my um in my view but the battlefield is probably bigger than or maybe similar even to
+
+0:29:39.0 --> 0:29:45.7
+consumer internet in the 2000s but i think the u.s had a huge advantage over any other
+
+0:29:45.7 --> 0:29:52.5
+geopolitical adversary or block in in that time but the same thing happened right i mean there
+
+0:29:52.5 --> 0:30:00.1
+were a lot of startups in the 90 in 1999 and the 2000s like that that everyone you like whose
+
+0:30:00.1 --> 0:30:05.2
+concepts you use today but they are a different company right like online groceries and stuff
+
+0:30:05.2 --> 0:30:10.4
+like that that is not new you know those ideas already existed in 1999 but a lot of these
+
+0:30:10.4 --> 0:30:15.8
+companies that attempted it failed and then you know there were some big currently now incumbents
+
+0:30:15.8 --> 0:30:21.8
+right that that came out of that um but maybe like you're saying that is just how it goes but
+
+0:30:21.8 --> 0:30:29.2
+then you know you mentioned Balaji I find it um he had a thing that's uh where he said you know
+
+0:30:29.2 --> 0:30:33.6
+it's left versus right versus the internet so it's not the left versus right event left versus
+
+0:30:33.6 --> 0:30:37.8
+right versus the internet and like the internet doesn't care about your skin color the internet
+
+0:30:37.8 --> 0:30:42.8
+doesn't care about your language right especially with ai like if if you can make stuff happen on
+
+0:30:42.8 --> 0:30:46.8
+the internet you can make money on the internet and doesn't really matter if you're in amsterdam
+
+0:30:46.8 --> 0:30:55.2
+new york or in kazakhstan or liberia you can actually you know make make stuff work and create
+
+0:30:55.2 --> 0:31:01.4
+value and and receive value and so that i that idea is very interesting when you put that in
+
+0:31:01.4 --> 0:31:07.0
+the perspective of of ai and this kind of like especially the u.s approach again right kind of
+
+0:31:07.0 --> 0:31:16.5
+like the the the world of closed uh approach there and so i really wonder how this is different from
+
+0:31:16.5 --> 0:31:22.3
+previous technological shifts for example you know also the impact on like you mentioned work
+
+0:31:22.3 --> 0:31:28.6
+and just money and ownership you know uh today i also saw an article you know people in the realms
+
+0:31:28.6 --> 0:31:34.8
+of central banks and whatnot talking about you know ai is going to make a better banking system
+
+0:31:34.8 --> 0:31:40.3
+you know and and i'm just thinking oh what are these what are these people on but yeah what do
+
+0:31:40.3 --> 0:31:46.1
+you what do you think do you think this is actually different than all that other stuff before i think
+
+0:31:46.1 --> 0:31:55.0
+It's just people have the I think I think the fundamental shift with where the Internet was with came was a fundamental shift.
+
+0:31:55.0 --> 0:32:03.4
+I think now what you're seeing is you're you're you you are now seeing another kind of phase shift on top of already having the Internet established.
+
+0:32:03.4 --> 0:32:06.7
+And so things are moving at Internet speeds and much faster.
+
+0:32:06.9 --> 0:32:10.4
+And so I don't think it's fundamentally different, but I think people learned.
+
+0:32:10.6 --> 0:32:15.0
+I think you saw I think you I think China learned more than anybody.
+
+0:32:15.0 --> 0:32:39.2
+They looked at the US of having this broad based investment, private investment into tech companies. And then once it was starting to get so concentrated, you created these massive bubbles and losers. And then ultimately, it took like 10 years after that for the real winners to really establish themselves in the market. And China was like, well, let's not even play that game. Let's from the start do it.
+
+0:32:39.2 --> 0:32:44.5
+And so I think people do learn, but the mechanics of these bubbles are are very similar.
+
+0:32:44.5 --> 0:33:00.0
+And where I think it's going to really hit the U.S. and particularly American people and this idea of the American dream is, you know, Musk and all these people saying, hey, give Anthropic shares to everybody or Musk saying, I'm going to give SpaceX shares to everyone.
+
+0:33:00.0 --> 0:33:17.8
+Really, what is actually happening there is they're trying to pander for the government to essentially regulate them and award winners, which is a very, very anti-American sentiment that the American spirit just will brush against.
+
+0:33:18.1 --> 0:33:21.1
+And it's a clear move.
+
+0:33:21.2 --> 0:33:27.3
+I mean, you're seeing even Donald Trump himself say, if we win the elections, you're going to get every American is going to get $5,000.
+
+0:33:27.3 --> 0:33:53.8
+I mean, we are crazy. We're in full mask off mode, kind of cronyism on every level that we are seeing. And I think a real test is going to be, you know, is to look at, you know, do the are the Americans the way that they've kind of been purported or built themselves up to be over the last time, because it wouldn't be kowtowing to that would be rejecting that.
+
+0:33:53.8 --> 0:34:15.7
+And I think that's why you see at one point the, hey, we're going to give away the shares and give away money. At the same time, at the local level, you're seeing, I don't want the data centers in here. And it's not saying anybody is politically right, but these are just the forces that are people responding to how the game play is laid out.
+
+0:34:15.7 --> 0:34:31.8
+And I would agree that the only place that it's going to happen is through the internet. I think that infrastructure is what is being created because we're going through the same kind of tumble cycle as we have before.
+
+0:34:31.8 --> 0:34:35.0
+I don't I think it's just happening at a much broader base.
+
+0:34:36.1 --> 0:34:49.2
+And at the same time, really, if I recall, like there was there was some stuff when the when, you know, the dot com bubble, it was like, yeah, it would affect some industries like maybe newspapers or something.
+
+0:34:49.6 --> 0:34:52.4
+Ultimately, yellow paper. Yeah, exactly. Yellow paper.
+
+0:34:52.8 --> 0:34:59.9
+There's like some corners we're going to get, you know, but I is basically saying like anyone's game at this point.
+
+0:34:59.9 --> 0:35:04.7
+We don't really know who it's going to be, and we don't really know on what timeline.
+
+0:35:05.2 --> 0:35:11.1
+And I think that is what is going to create a much more anxious environment.
+
+0:35:11.3 --> 0:35:17.6
+And that anxiety is going to pop out in many, many ways that I think we'll probably start
+
+0:35:17.6 --> 0:35:23.5
+to see over the next six months to a year and manifest and how people are dealing with
+
+0:35:23.5 --> 0:35:23.7
+that.
+
+0:35:24.3 --> 0:35:29.5
+Yeah, I think that ties back to what we talked about in the beginning, right?
+
+0:35:29.5 --> 0:35:43.4
+Like the fact that we are, imagine you were live, you were able to follow, you know, the invention of the book printing press and everything that came after it live, right?
+
+0:35:43.6 --> 0:35:51.4
+Even the internet and the dot-com bubble, the people that lived that, they were there, right?
+
+0:35:51.4 --> 0:36:05.4
+But now you can actually follow it from on the internet and we can talk about it like we're doing now, you know, across the world and sharing just thoughts and ideas and hypotheses, right?
+
+0:36:05.4 --> 0:36:18.6
+And I think that makes it the first real technological evolution, revolution that is televised in that sense, right?
+
+0:36:18.6 --> 0:36:43.4
+And I think it also compresses a lot of ideas and opinions and doomers and gloomers and positive people, you know, all into the same mix of information that, you know, if you're even remotely interested, that is the wall of stuff you need to go through to actually form your own opinion.
+
+0:36:43.4 --> 0:37:03.7
+So I find that very interesting because it's really, it's really hard, right? Like, you know, I, I'm overall very positive about AI. I recently had an episode with Eric Kasin and he, you know, shared his idea and then I was like, okay, there's, there's something to that as well.
+
+0:37:03.7 --> 0:37:07.7
+or even the idea of, you know, these $5,000 of Trump, you know,
+
+0:37:07.8 --> 0:37:13.1
+maybe you can only redeem them in your government-created digital wallet
+
+0:37:13.1 --> 0:37:18.1
+connected to your digital ID on, you know, a USD stable coin.
+
+0:37:18.4 --> 0:37:20.1
+Okay, you know, that, you know.
+
+0:37:20.8 --> 0:37:21.6
+I mean, it will.
+
+0:37:22.1 --> 0:37:23.7
+That's exactly how it will be.
+
+0:37:23.9 --> 0:37:24.6
+You know it is.
+
+0:37:24.7 --> 0:37:27.9
+But a lot of people will take it, you know, and that will, you know,
+
+0:37:28.0 --> 0:37:29.0
+and a lot of people will be.
+
+0:37:29.0 --> 0:37:33.5
+My kids were just, I got a notification probably an hour before this call
+
+0:37:33.5 --> 0:37:35.2
+that their Trump accounts were approved
+
+0:37:35.2 --> 0:37:38.6
+and they got $1,000 in investment
+
+0:37:38.6 --> 0:37:40.9
+in American companies now from it.
+
+0:37:41.0 --> 0:37:43.2
+So I'm in it.
+
+0:37:44.6 --> 0:37:45.3
+Yeah, but it's great.
+
+0:37:45.5 --> 0:37:47.5
+I mean, it's also fake, right?
+
+0:37:47.5 --> 0:37:51.7
+Yeah, it's fascinating.
+
+0:37:52.1 --> 0:37:53.8
+And sometimes I also think,
+
+0:37:54.2 --> 0:37:57.0
+I honestly think it's fake,
+
+0:37:57.5 --> 0:37:58.9
+but I also sometimes think,
+
+0:37:59.4 --> 0:38:02.8
+well, maybe this is how you get through
+
+0:38:02.8 --> 0:38:09.7
+a very rough time that is probably ahead in terms of you know when you look at history and the end
+
+0:38:09.7 --> 0:38:16.3
+of you know different world reserve currencies and how that how that went you know there is a lot of
+
+0:38:16.3 --> 0:38:24.8
+historical precedent that you can learn from and at least attempt to create a different strategy
+
+0:38:24.8 --> 0:38:33.2
+or approach to you know kind of make the inevitable less rough than it has been in in in the past
+
+0:38:33.2 --> 0:38:39.7
+and maybe this is it i'm not saying this is it but you know maybe maybe this is to to ease the pain
+
+0:38:39.7 --> 0:38:46.5
+you know and it's still you know cock box but you know yeah yeah what do you what do you think
+
+0:38:46.5 --> 0:38:54.7
+i i mean absolutely and there's many times um where you know i i'm actually i kind of go back
+
+0:38:54.7 --> 0:38:59.7
+and forth on you know we we know it's inevitability that fiat currencies come rise and go away that's
+
+0:38:59.7 --> 0:39:05.4
+the only reality that has historically been been true ever. And now we are talking about this new
+
+0:39:05.4 --> 0:39:12.7
+tool called Bitcoin that's here. And, you know, for many, I think the principle has always been,
+
+0:39:12.7 --> 0:39:18.5
+oh, Bitcoin is going to accelerate the downfall of fiat currencies. And sometimes I'm wondering,
+
+0:39:18.5 --> 0:39:25.5
+actually, does it prolong it in some ways as well? And the fact of, you know, a fiat currency
+
+0:39:25.5 --> 0:39:30.3
+has rarely ever, they go into these doom loop cycles that just accelerates and accelerates.
+
+0:39:30.4 --> 0:39:36.9
+And at some point, they've never really had an alternative that's been broadly accessible,
+
+0:39:37.3 --> 0:39:42.5
+globally accessible with as deep of a market alternative like Bitcoin that's there. And I
+
+0:39:42.5 --> 0:39:48.5
+wonder is like, is there ever a point where we're going to get bitten by it and we're going to see
+
+0:39:48.5 --> 0:39:54.7
+a little bit and it's going to cause at least a, hey, maybe we can't go as fast as we were going.
+
+0:39:54.7 --> 0:39:59.9
+yeah and i you know it does that there but then we see everyone talking and it's either
+
+0:39:59.9 --> 0:40:05.7
+side one i'll straight up give you five thousand dollars side two i'll tax someone else for five
+
+0:40:05.7 --> 0:40:10.3
+thousand dollars and give it to you yeah and it's like well maybe no maybe they all just
+
+0:40:10.3 --> 0:40:16.7
+are accelerated as as fast as possible and we're seeing the fruits of the the the you know a maybe
+
+0:40:16.7 --> 0:40:23.2
+the the final chapter i'm not sure yeah yeah this is interesting because i do think they're they are
+
+0:40:23.2 --> 0:40:28.1
+putting up walls right it becomes clearer and clearer that there's walls that prevent you from
+
+0:40:28.1 --> 0:40:35.0
+exiting the system but again because this is also televised the information goes goes way quicker
+
+0:40:35.0 --> 0:40:39.9
+but the people that are in control they are still on like old school time i always say right like
+
+0:40:39.9 --> 0:40:48.3
+like their their information gathering but also sharing is way way way way slower than when you
+
+0:40:48.3 --> 0:40:52.8
+are on the internet right so that's why left right versus the internet is very very interesting i
+
+0:40:52.8 --> 0:40:58.7
+think the people that are you know chronically on the internet acquiring information about the
+
+0:40:58.7 --> 0:41:05.8
+situation of the world that we're in in the direction that it's gonna go um do have a
+
+0:41:05.8 --> 0:41:11.7
+certain asymmetry right like the asymmetry around bitcoin i find staggering like all that information
+
+0:41:11.7 --> 0:41:17.4
+is publicly available not not just how bitcoin works but also you know why why you would need
+
+0:41:17.4 --> 0:41:22.7
+that and and the whole history of fiat money and the repeated cycles and you know all all that
+
+0:41:22.7 --> 0:41:27.1
+stuff and so again when i think about the beginning of our conversation when we think about you know
+
+0:41:27.1 --> 0:41:33.2
+these people become nihilistic and not optimistic about the future the one thing i see with bitcoin
+
+0:41:33.2 --> 0:41:39.3
+is that they're super optimistic about the future right and they're having you know um they are
+
+0:41:39.3 --> 0:41:46.5
+actually having children and you know like uh um it's i i what do you think that is like what
+
+0:41:46.5 --> 0:41:56.1
+Because for me, it's actually, it helped me to kind of stabilize amidst this, what I think
+
+0:41:56.1 --> 0:42:00.8
+is going on situation due to the fact that I can absorb this information from the internet.
+
+0:42:00.8 --> 0:42:09.9
+I think people really want to feel like they are on a foundation that they understand.
+
+0:42:10.7 --> 0:42:15.7
+And it doesn't need to be, that doesn't mean that that foundation needs to be really stable.
+
+0:42:15.7 --> 0:42:20.6
+It doesn't need to, you know, really doesn't need to guarantee, but they just want to have
+
+0:42:20.6 --> 0:42:23.8
+a coherent idea of the world.
+
+0:42:24.1 --> 0:42:29.7
+And I think Bitcoin is one of those things that is really rare and that actually like
+
+0:42:29.7 --> 0:42:34.4
+it's like, at least I can understand this and I can build a top this, you know, for
+
+0:42:34.4 --> 0:42:40.6
+me personally, you know, I, you know, choosing to go build a business and then raise a family.
+
+0:42:40.8 --> 0:42:45.2
+I did two things to really help with that because it's a it's almost path of, you know,
+
+0:42:45.2 --> 0:42:50.5
+maximum risk in many ways um where you're not you're not you don't have a steady job you're
+
+0:42:50.5 --> 0:42:54.9
+also an entrepreneur so it's like how you know who's going to hire you after you know any way
+
+0:42:54.9 --> 0:43:00.3
+if it goes awry all these things it's it's you know fairly fairly risky and so i did two things
+
+0:43:00.3 --> 0:43:05.7
+i'm like number one i want to move to a place that allows me to live comfortably with the lower
+
+0:43:05.7 --> 0:43:11.6
+overhead so that i can provide and and be happy and optimistic because i want to live an optimistic
+
+0:43:11.6 --> 0:43:16.8
+life. I want to be that is a healthier for me and everyone around me. And the second was,
+
+0:43:16.9 --> 0:43:23.6
+I want to build on a foundation that I at least understand. I'm not, I'd never been good at
+
+0:43:23.6 --> 0:43:28.8
+trading or investing or anything. I've never been good. I kind of like to just do my craft
+
+0:43:28.8 --> 0:43:34.5
+and then put as much away to just build that legacy. And Bitcoin was one of those things
+
+0:43:34.5 --> 0:43:38.7
+that I'm like, okay, I at least understand it. And if it ever changes, I'll understand why it
+
+0:43:38.7 --> 0:43:44.5
+changed and i can make a decision against that whereas everything else there was like if you're
+
+0:43:44.5 --> 0:43:49.2
+not the chronically online always there you're just going to lose your edge you're going to be
+
+0:43:49.2 --> 0:43:56.1
+like operating in the casino or 90 of you are just are going to be going backwards and so i i always
+
+0:43:56.1 --> 0:44:02.0
+look at it as providing a foundation that i can say i know what i'm standing on and it might be
+
+0:44:02.0 --> 0:44:10.1
+volatile but i at least understand it and i can make changes that i know are i don't have to rely
+
+0:44:10.1 --> 0:44:17.3
+on an external you know person or an advisor i can i can make my own changes and that does an
+
+0:44:17.3 --> 0:44:25.5
+enormous amount for people but when the whole bottom is liquid and moving people can't find
+
+0:44:25.5 --> 0:44:31.9
+how they kind of put their their uh their flag in the sand because and they that what that means
+
+0:44:31.9 --> 0:44:37.8
+they can't do is they can't plan forward and so building for bitcoiners and people accumulating
+
+0:44:37.8 --> 0:44:44.1
+bitcoin one of the things i always like to talk about is oftentimes i feel like i get to see a
+
+0:44:44.1 --> 0:44:50.5
+parallel reality because our our customers who have been uh you know um saving in bitcoin and
+
+0:44:50.5 --> 0:44:57.2
+earning in bitcoin they are optimistic they are having families that exceed the national average
+
+0:44:57.2 --> 0:45:02.8
+birth rate they are buying homes um regardless of interest rate they're buying homes they are
+
+0:45:02.8 --> 0:45:08.5
+they are doing things that are exactly the opposite of a lot of the uh the stats that you
+
+0:45:08.5 --> 0:45:13.6
+know you and i were kind of going off at the the beginning here and they're still having fun you
+
+0:45:13.6 --> 0:45:19.6
+know i know many bitcoiners who will participate in parlays and betting and all these things but
+
+0:45:19.6 --> 0:45:24.3
+it's because i think they have a vantage point that they can they can count on that they can
+
+0:45:24.3 --> 0:45:29.4
+stand on and confidently move forward. Whereas when you don't have that foundation, you just
+
+0:45:29.4 --> 0:45:35.0
+everything is such an anxiety producing. Well, I don't know what's going to happen next. And
+
+0:45:35.0 --> 0:45:41.7
+that way, because I cannot plan, I can't do that. And so it's been one of the best things and has
+
+0:45:41.7 --> 0:45:47.2
+helped me personally in my own life to be able to see this parallel reality and be even more
+
+0:45:47.2 --> 0:45:55.4
+bought into it because i see oh it actually does work um number doesn't need to constantly go up
+
+0:45:55.4 --> 0:46:00.9
+and it still is working culturally for a while now it ultimately does need to go up over a certain
+
+0:46:00.9 --> 0:46:09.0
+time for a frame for it to for it to continue but um i think that has been to me that's what i can
+
+0:46:09.0 --> 0:46:16.3
+see it as it's a people do look for a stability to build upon when that's gone that is when people
+
+0:46:16.3 --> 0:46:24.1
+all all the basic tenets of what we feel like is um building a life start to become
+
+0:46:24.1 --> 0:46:31.0
+looked as expenses and costs and anxieties versus opportunities challenges and all of those things
+
+0:46:31.0 --> 0:46:39.4
+so this this uh this convergence of ai then like how how do you look at that because on one side
+
+0:46:39.4 --> 0:46:44.9
+i think people are feeling you know there is something going on with the money or at least
+
+0:46:44.9 --> 0:46:50.9
+you know some some people are feeling that other people know well they're feeling that and trying
+
+0:46:50.9 --> 0:46:56.0
+to figure out why there's other people that are feeling that and are blaming you know whoever the
+
+0:46:56.0 --> 0:47:04.5
+tv says they should blame right um so it's very confusing right and and and like we talked about
+
+0:47:04.5 --> 0:47:10.2
+fiat money creates this anxiety this nihilism toward the future but now we have this this
+
+0:47:10.2 --> 0:47:16.5
+another wave this technological wave of of of ai and whether it's you know a data center in your
+
+0:47:16.5 --> 0:47:22.6
+area or or you know the computer is going to take your job and then the humanoid enabled by ai is
+
+0:47:22.6 --> 0:47:32.9
+also going to take your job right like that feeling within the feeling of you know the economy
+
+0:47:32.9 --> 0:47:42.3
+not being like it was before your financial path not being what it was before do you think it makes
+
+0:47:42.3 --> 0:47:51.4
+this harder for us to share you know if you pick another money that you could understand and
+
+0:47:51.4 --> 0:48:00.0
+obviously it takes some time to understand um you would feel better about it you know and i want to
+
+0:48:00.0 --> 0:48:07.7
+say feel better because eventually you know it's not about the amount i think i do you know i do
+
+0:48:07.7 --> 0:48:16.1
+think if you get it on time you there there's still an an upside um potential because we are
+
+0:48:16.1 --> 0:48:22.1
+in the in the monetization phase of this hard money so the earlier you figure it out the better
+
+0:48:22.1 --> 0:48:31.4
+but i honestly think that what you said uh is is the number one thing like if you feel more
+
+0:48:31.4 --> 0:48:37.1
+in control because you understand why and how you're saving and in what and how it works
+
+0:48:37.1 --> 0:48:44.2
+um i don't like this word but you're more empowered i don't i think it's dorky words
+
+0:48:44.2 --> 0:48:49.0
+but it's like definitely yeah i think it's definitely part of it i think the interesting
+
+0:48:49.0 --> 0:48:54.3
+thing we're going to find is that it's a another piece of bitcoin's history is going to press upon
+
+0:48:54.3 --> 0:49:00.5
+how we see the ai story play out you know one of the central things about bitcoin that satoshi
+
+0:49:00.5 --> 0:49:10.5
+learned was that um you have you cannot have a central party controlling the the the the money
+
+0:49:10.5 --> 0:49:16.0
+printer because if it is outside of government control and you just give it to another private
+
+0:49:16.6 --> 0:49:24.7
+entity that private entity will inevitably get crushed by the competing you know not only the
+
+0:49:24.7 --> 0:49:32.7
+by the incumbent money printers. And they will use force to come and do so. And so what he knew
+
+0:49:32.7 --> 0:49:40.5
+is it had to be anonymous. It had to be something that could be held in a self-custody manner by
+
+0:49:40.5 --> 0:49:46.2
+the person holding it. It had to be a bearer instrument. It couldn't reference a value on
+
+0:49:46.2 --> 0:49:50.2
+someone else's computer. It literally had to be something you could hold and take with you.
+
+0:49:50.2 --> 0:50:08.9
+And what we're about to see, I think, with the the labs and what we've already seen is that the the liability that these labs have is so enormous from, you know, these the you know, the models escaping and then hacking.
+
+0:50:08.9 --> 0:50:16.6
+all of that is is a liability to them in orders in a way that is so massive like if anything goes
+
+0:50:16.6 --> 0:50:23.4
+wrong if one of these things you know changes something about a water supply or goes and
+
+0:50:23.4 --> 0:50:30.4
+leaks medical records or the it is so great and it's uncapped because it just could happen
+
+0:50:30.4 --> 0:50:36.8
+anywhere that you're going to realize that you actually can't have a centralized entity who
+
+0:50:36.8 --> 0:50:42.0
+owns the intelligence because if you do that number one it is too much of a risk for that
+
+0:50:42.0 --> 0:50:47.9
+centralized entity unless the government is back is is protecting it that is the one thing and
+
+0:50:47.9 --> 0:50:52.5
+that's what they're trying to do with trying to get you know regulate me more regulate me more
+
+0:50:52.5 --> 0:50:58.0
+because they need that protection but if it goes the way where they they do not get that
+
+0:50:58.0 --> 0:51:04.0
+what we will see is that you know intelligence should not be owned just like practically it
+
+0:51:04.0 --> 0:51:09.7
+shouldn't be owned by a single private entity. In fact, it has to be owned and controlled by
+
+0:51:09.7 --> 0:51:16.0
+those that hold it and are using it. And they can elect to share. And so that reduces the
+
+0:51:16.0 --> 0:51:22.6
+liability pretty tremendously across the board. And actually, I think creates a business model
+
+0:51:22.6 --> 0:51:28.7
+that is durable against these types of things. And it's very much what Satoshi learned. And it's
+
+0:51:28.7 --> 0:51:34.8
+very much why the ai models from china are doing so well that anybody can run these private local
+
+0:51:34.8 --> 0:51:42.3
+models that are pretty damn good um and getting better all the time but it also comes with none
+
+0:51:42.3 --> 0:51:51.0
+of the liability that uh that is going to come to these um these uh the the the um the companies
+
+0:51:51.0 --> 0:51:56.2
+that have built these models like and that's what satoshi learned that he can't be out there saying
+
+0:51:56.2 --> 0:52:01.6
+Hey, I'm Satoshi. Here's my Bitcoin software. He's like, he knew that that would never work.
+
+0:52:01.6 --> 0:52:08.0
+You can't do it. He saw so many David Chom and so many others before that gets shut down. And
+
+0:52:08.0 --> 0:52:14.2
+I think as long as the AI students don't get captured, it's inevitable that it's going to
+
+0:52:14.2 --> 0:52:19.7
+go that way. And I think that way is a much brighter and better pitch to the American people
+
+0:52:19.7 --> 0:52:27.2
+and to the people of the world because it's no longer, hey, this AI, you know, Dario and Sam
+
+0:52:27.2 --> 0:52:34.1
+are going to create an AI to come take my job. It's, oh, I have my AI so I can take someone
+
+0:52:34.1 --> 0:52:40.2
+else's job, which is very American spirit. It is very much, oh, I get this superpower and I can go
+
+0:52:40.2 --> 0:52:49.8
+do that. And it's about you bettering that. And I think that is ultimately a far better world than
+
+0:52:49.8 --> 0:52:54.6
+what we're currently operating in in this highly centralized way where everyone is waiting with
+
+0:52:54.6 --> 0:52:59.6
+bated breath about the next model that's coming out and then secret government meetings happen
+
+0:52:59.6 --> 0:53:03.5
+because they're hacking things that they shouldn't have been and they're all throughout our systems
+
+0:53:03.5 --> 0:53:10.0
+and self-replicating that that world is just not great for most people that is not what it is and
+
+0:53:10.0 --> 0:53:15.8
+a lot of people are trying to make it go that direction but the only i think really optimistic
+
+0:53:15.8 --> 0:53:22.0
+bright future in a way that is empowering to individuals and people is the other path where
+
+0:53:22.0 --> 0:53:27.5
+it becomes much more about individuals holding their intelligence, building it, sharing their
+
+0:53:27.5 --> 0:53:34.4
+intelligence across with others in a way that is consensual opt in. And it also is a way that
+
+0:53:34.4 --> 0:53:39.6
+is the only path that I believe that doesn't just end up with government controlling regulated
+
+0:53:39.6 --> 0:53:45.6
+AIs while the rest of the world gets access to, you know, decentralized models on a daily
+
+0:53:45.6 --> 0:53:46.0
+basis.
+
+0:53:46.2 --> 0:53:47.9
+And ultimately, I think that puts us behind.
+
+0:53:48.5 --> 0:53:56.1
+Yeah, I think it makes a lot of sense that if you want, if you want, you know, a true
+
+0:53:56.1 --> 0:54:00.2
+meritocracy, that the tools should also be democratized, right?
+
+0:54:00.3 --> 0:54:06.5
+Obviously, we know that the access to Bitcoin in that sense is, is democratized.
+
+0:54:06.5 --> 0:54:11.0
+And if you go back to a more economic marketplace
+
+0:54:11.0 --> 0:54:13.7
+where the reward is a hard money
+
+0:54:13.7 --> 0:54:17.7
+and you have, you know, capital saved
+
+0:54:17.7 --> 0:54:21.4
+that buys you time and space to try something new,
+
+0:54:22.5 --> 0:54:25.7
+which I think is, you know,
+
+0:54:26.1 --> 0:54:29.4
+something you would want everyone to do, right?
+
+0:54:29.4 --> 0:54:31.9
+Like for everyone to have time and space
+
+0:54:31.9 --> 0:54:36.1
+to figure out like, hey, what is it that I would like to do
+
+0:54:36.1 --> 0:54:51.7
+And I'm actually good at that is delivering value to, you know, the broader marketplace slash society that can actually help me in my own economic prosperity and, you know, live my life, build my life, grow my life, et cetera.
+
+0:54:52.1 --> 0:54:59.2
+But that, you know, if you do that on a base of a hard money and yeah, I always use the example of a cookie store.
+
+0:54:59.3 --> 0:55:00.2
+We both have a cookie store.
+
+0:55:00.3 --> 0:55:01.1
+My cookies suck.
+
+0:55:01.2 --> 0:55:02.6
+Your cookies are better.
+
+0:55:03.2 --> 0:55:03.7
+Great.
+
+0:55:03.9 --> 0:55:05.6
+Great that I can figure that out.
+
+0:55:05.6 --> 0:55:05.8
+Right.
+
+0:55:05.8 --> 0:55:34.8
+And, and just, I think this is the most important part, at least for me is like, I am able to quit this cookie store that I'm not good at. I'm able to still have time and space to then do a new thing. Right. And I think the, the, the current state of a lot of companies, right. Or like S&P 500, et cetera. A lot of companies aren't really good companies. They, they, they aren't providing value. They aren't growing.
+
+0:55:34.8 --> 0:55:39.4
+but they're still kept alive.
+
+0:55:39.6 --> 0:55:42.8
+And I think that is also antithetical
+
+0:55:42.8 --> 0:55:50.0
+to any free market or capitalistic proponent
+
+0:55:50.0 --> 0:55:54.5
+because it's okay if your company dies.
+
+0:55:54.8 --> 0:55:58.1
+Like I don't think that's a bad thing, right?
+
+0:55:58.6 --> 0:56:00.2
+And again, to go back to the beginning,
+
+0:56:00.8 --> 0:56:02.0
+like we've said a few times,
+
+0:56:03.2 --> 0:56:04.1
+it's about the effort.
+
+0:56:04.5 --> 0:56:05.8
+You know, you're doing the effort,
+
+0:56:05.8 --> 0:56:10.3
+you're learning as you go if you fail you fail you take the learnings and you go into a next
+
+0:56:10.3 --> 0:56:15.7
+thing but also because this is this has become harder and harder for a lot of people on a on
+
+0:56:15.7 --> 0:56:22.8
+a fiat money standard um it is also just less less attempted and i also think the people that
+
+0:56:22.8 --> 0:56:29.1
+do make it are more vilified air quotes vilified to a degree it's like oh oh you you got rich and
+
+0:56:29.1 --> 0:56:35.2
+i'm you know a random random pleb that didn't yeah it's it's you know it's partially your own
+
+0:56:35.2 --> 0:56:40.1
+to your own doing but partially definitely not right because the circumstances also don't really
+
+0:56:40.1 --> 0:56:46.7
+invite you to step into that arena and attempt you know whatever you would you would want to attempt
+
+0:56:46.7 --> 0:56:57.3
+i think uh the the people ultimately want a system that they feel like they can they can
+
+0:56:57.3 --> 0:57:01.8
+understand and move through and whether they decide they want to go after something or not
+
+0:57:01.8 --> 0:57:06.4
+at least the system is not perverted against them and that's where those yes exactly zombie
+
+0:57:06.4 --> 0:57:12.1
+companies there why they're well they have some you know fiat printer that they're closer to that
+
+0:57:12.1 --> 0:57:17.5
+allows them to stay alive versus you know my company that's um you know at the mom and pop
+
+0:57:17.5 --> 0:57:24.5
+shop that's downstream from everything else and we're getting hit by gas prices no fault of my
+
+0:57:24.5 --> 0:57:30.7
+own uh now we're feeling we're feeling the hit and i don't have a special magic printer or magic
+
+0:57:30.7 --> 0:57:36.8
+connections that can help me out of this that's when you start to see the uh the anxieties really
+
+0:57:36.8 --> 0:57:44.2
+really come out and i don't you know i i don't know if there's a a way out of this besides
+
+0:57:44.2 --> 0:57:49.4
+these kind of great cleansing clearing moments where this happens and you know that's that is
+
+0:57:49.4 --> 0:57:55.6
+the benefit of crashes and unfortunately um you know we saw in the dot combo well there was a
+
+0:57:55.6 --> 0:58:00.1
+bunch of things that didn't need to be around that had a model that couldn't survive at any scale
+
+0:58:00.1 --> 0:58:05.5
+but we're being propped up and what it did ultimately was okay flush that out and then
+
+0:58:05.5 --> 0:58:13.0
+pointed the way of things how and then those things grow up so i just don't know if there's
+
+0:58:13.0 --> 0:58:19.4
+ever like there's never a hey we should we would be really stable if not for that one thing i think
+
+0:58:19.4 --> 0:58:25.1
+it is just an inevitability that we're especially with fiat money is that we are constantly in this
+
+0:58:25.1 --> 0:58:33.1
+crash cycle. And the idea of what technology offers us and where we should look to it is
+
+0:58:33.1 --> 0:58:40.3
+giving people a buoy that allows them to better opt out or at least survive those crash cycles.
+
+0:58:40.3 --> 0:58:48.1
+Most of those crash cycles in history hit hardest on the everyday person. But now with tools like,
+
+0:58:48.1 --> 0:58:57.6
+believe with bitcoin with uh locally hosted and run open source llms um with stronger community
+
+0:58:57.6 --> 0:59:04.3
+ties and family ties those are ballasts that help people sustain these crashes that even in a
+
+0:59:04.3 --> 0:59:12.5
+hyper growth hyper you know hyper cyclical fiat world is oak is at least more manageable and
+
+0:59:12.5 --> 0:59:18.1
+And that's why back to the, Hey, some people in this world are, um, you know, they seem
+
+0:59:18.1 --> 0:59:18.8
+to be optimistic.
+
+0:59:18.8 --> 0:59:22.2
+They think like, despite there's, everyone's living in the same world together.
+
+0:59:22.3 --> 0:59:22.9
+Yes, exactly.
+
+0:59:23.4 --> 0:59:23.6
+Right.
+
+0:59:23.8 --> 0:59:26.9
+People have this little buoy that that allows them to go.
+
+0:59:27.0 --> 0:59:33.4
+And that's tighter fan, tighter community and other technological tools that are specifically
+
+0:59:33.4 --> 0:59:40.1
+built to help them survive that and built to empower the individual over being so deeply
+
+0:59:40.1 --> 0:59:46.5
+tied into a system that they don't really get to decide in and we need to focus on those technologies
+
+0:59:46.5 --> 0:59:54.2
+and support those more than anything what we don't want is for that energy to be turned to hey burn
+
+0:59:54.2 --> 0:59:59.1
+the whole thing down because that is what we're seeing today we are seeing the hey no it should
+
+0:59:59.1 --> 1:00:03.4
+be this let's go this way instead they're saying no we need to just burn the whole thing down and
+
+1:00:03.4 --> 1:00:07.6
+And that's, that's, that's very well said.
+
+1:00:07.8 --> 1:00:11.0
+And I, this is fully how I feel having adopted Bitcoin.
+
+1:00:11.0 --> 1:00:15.9
+I also feel that this is, this is the left, right versus the internet, right?
+
+1:00:15.9 --> 1:00:17.6
+It's, you know, capitalism bad.
+
+1:00:17.7 --> 1:00:19.3
+Let's get communism in.
+
+1:00:19.4 --> 1:00:22.6
+And I'll, you know, a lot of young people are like, yeah, yeah, let's, let's do that.
+
+1:00:22.6 --> 1:00:28.6
+But it's like, no, it's just that these, you know, the capitalist versus communist
+
+1:00:28.6 --> 1:00:37.6
+pendulum swing is in a box that you can actually get out of i you know you can get out of the box
+
+1:00:37.6 --> 1:00:43.3
+yeah you can just you know say like hey you know i don't i want to i don't want to do that anymore
+
+1:00:43.3 --> 1:00:53.5
+and i think it's it's very hard that i think it's very hard to to show and tell people that it is
+
+1:00:53.5 --> 1:01:01.0
+the money um yeah yesterday i will look it up i had a i had a tweet obviously you know you have
+
+1:01:01.0 --> 1:01:05.7
+all these uh i'm not sure when this is going to come out but like you know you have all these
+
+1:01:05.7 --> 1:01:11.5
+these riots in france etc i saw a video of simon dixon that talked about uh you know power structure
+
+1:01:11.5 --> 1:01:16.7
+of the financial complex etc but i tweeted eventually it's all about who controls the
+
+1:01:16.7 --> 1:01:21.1
+money if your money is fake and controlled by a central entity your incentives are unconsciously
+
+1:01:21.1 --> 1:01:26.7
+influence so you can riot all you want but if you don't opt out of the money you're still stuck with
+
+1:01:26.7 --> 1:01:32.2
+whoever's words you like on tv right like oh yeah it's i'm gonna vote for that person like that
+
+1:01:32.2 --> 1:01:38.2
+person should be it's like no it's just it is literally the money i think this these old school
+
+1:01:38.2 --> 1:01:41.3
+bitcoin memes like you know everything is downstream from the money or everything is
+
+1:01:41.3 --> 1:01:45.7
+downstream from the quality of the money like all that all that stuff is just true but it's so deep
+
+1:01:45.7 --> 1:01:53.0
+It's so hard to, to understand and it's easier to just go for, you know, whoever comes along
+
+1:01:53.0 --> 1:01:55.0
+and says, uh, vote for me.
+
+1:01:55.0 --> 1:02:01.9
+Whereas I think with, with Bitcoin, um, the, the hope, you know, this is Bitcoin is hope
+
+1:02:01.9 --> 1:02:04.9
+is, is that it is a possible exit.
+
+1:02:04.9 --> 1:02:10.4
+And if you already take that exit today and you can look at this box where all these people
+
+1:02:10.4 --> 1:02:19.2
+are fighting that versus right um i i think that's the only moment where you can actually see it like
+
+1:02:19.2 --> 1:02:23.7
+that whereas if you're still in the box and someone says you know you can actually get out
+
+1:02:23.7 --> 1:02:30.1
+of this thing it is it is very hard it's very hard to visualize and project yeah it's uh it's
+
+1:02:30.1 --> 1:02:35.4
+play-doh play-doh in the cave and you know all these things are you know it's so good the money
+
+1:02:35.4 --> 1:02:43.5
+is so it's so not um in your face it's not tangible and it doesn't map with the very very
+
+1:02:43.5 --> 1:02:51.2
+human desire to have a villain and a hero and people get so dug into who's my villain and who's
+
+1:02:51.2 --> 1:02:56.3
+my hero based on where they grow up and who they grew up with and these stories we tell where
+
+1:02:56.3 --> 1:03:02.4
+humans are all about storytelling and it's so much based on that but what people what i think
+
+1:03:02.4 --> 1:03:08.7
+part of the piece of the when you talk about the money why it turns people off is because
+
+1:03:08.7 --> 1:03:14.8
+it actually doesn't matter your hero or your villain ultimately they both use the money to
+
+1:03:14.8 --> 1:03:21.5
+their own ends yes in a negative way and by accepting that is the money is accepting your
+
+1:03:21.5 --> 1:03:29.2
+heroes as also villainous and it it makes it your story of no just like we are the good ones and
+
+1:03:29.2 --> 1:03:35.9
+they are the bad ones it it makes that so much more complicated because we want to believe that
+
+1:03:35.9 --> 1:03:41.6
+are that we are righteous and that if we just had control it just if you just gave us control
+
+1:03:41.6 --> 1:03:48.7
+we would solve all the problems and it doesn't matter um you know how like we've we've proven
+
+1:03:48.7 --> 1:03:56.1
+this like you can go around and despite the extreme historical examples of both extreme far
+
+1:03:56.1 --> 1:04:03.7
+right and extreme far left you know controlling countries you know uh with an iron fist and both
+
+1:04:03.7 --> 1:04:11.5
+got their own time to say how it would be both of them end up very badly and um yet these we still
+
+1:04:11.5 --> 1:04:17.6
+it's like oh no it just wasn't quite right if we if i got it i would make it better and the money
+
+1:04:17.6 --> 1:04:24.6
+argument is what ultimately undoes them on undoes both sides and ultimately makes you not only have
+
+1:04:24.6 --> 1:04:32.8
+to um uh at least understand those that are on each side but it also makes you have to look at
+
+1:04:32.8 --> 1:04:37.7
+your own side very very critically and question a lot of things that you have and just people do
+
+1:04:37.7 --> 1:04:44.9
+not like to do that and it's so much easier not to do that yes yes i agree i also think this is why
+
+1:04:44.9 --> 1:04:52.5
+it's uh the road of bitcoin is probably longer than uh than you and i would would want it to
+
+1:04:52.5 --> 1:04:59.2
+to be um but in you know in the meantime you are you are building stuff right you are with Fold
+
+1:04:59.2 --> 1:05:06.7
+you're building a tool to help people earn and and and accumulate bitcoin with uh everyday spending
+
+1:05:06.7 --> 1:05:12.4
+and uh and and different tools that you have and so you know last time you know we've we've spoken
+
+1:05:12.4 --> 1:05:18.5
+before but you know i think every time there's like a year between so i would love to know what
+
+1:05:18.5 --> 1:05:20.4
+you have learned from people using
+
+1:05:20.4 --> 1:05:22.6
+Fold as a way
+
+1:05:22.6 --> 1:05:24.5
+to get into Bitcoin or
+
+1:05:24.5 --> 1:05:26.4
+I remember last time we talked
+
+1:05:26.4 --> 1:05:28.0
+about how with
+
+1:05:28.0 --> 1:05:30.4
+general credit cards you get these
+
+1:05:30.4 --> 1:05:32.2
+freaking flyer miles or whatever
+
+1:05:32.2 --> 1:05:34.5
+and that's kind of scammy and you never own
+
+1:05:34.5 --> 1:05:35.5
+the points and they're also
+
+1:05:35.5 --> 1:05:38.2
+when you have to use the points
+
+1:05:38.2 --> 1:05:40.2
+it's cumulative
+
+1:05:40.2 --> 1:05:42.8
+way more points
+
+1:05:42.8 --> 1:05:44.5
+than the actual value if you would
+
+1:05:44.5 --> 1:05:46.6
+outright buy a certain flight or whatever
+
+1:05:46.6 --> 1:05:48.7
+so yeah I'm just wondering
+
+1:05:48.7 --> 1:05:52.6
+what have you learned from customer behavior?
+
+1:05:52.9 --> 1:05:56.5
+Are you acquiring people that are using the card
+
+1:05:56.5 --> 1:06:00.1
+and then finding Bitcoin or are they already into Bitcoin
+
+1:06:00.1 --> 1:06:01.0
+and they want to stack more?
+
+1:06:01.0 --> 1:06:04.0
+I'm really wondering because I was looking at Fold
+
+1:06:04.0 --> 1:06:08.4
+and I was thinking like I feel but I'm not sure
+
+1:06:08.4 --> 1:06:12.4
+that you are reaching a different type
+
+1:06:12.4 --> 1:06:15.7
+of customer user segment
+
+1:06:15.7 --> 1:06:21.2
+than the general Bitcoin type product.
+
+1:06:22.2 --> 1:06:23.3
+Yes, 100%.
+
+1:06:23.3 --> 1:06:27.5
+And a part of it, it's been a very interesting journey.
+
+1:06:27.6 --> 1:06:31.3
+And I think what you just said about the Bitcoin journey
+
+1:06:31.3 --> 1:06:34.5
+being a Bitcoin project being much longer
+
+1:06:34.5 --> 1:06:36.6
+than probably any of us thought it would be.
+
+1:06:36.9 --> 1:06:38.9
+You were talking on a historical arc.
+
+1:06:40.1 --> 1:06:42.7
+And I've been thinking about, I totally believe that.
+
+1:06:42.9 --> 1:06:44.8
+And I also, more than anything,
+
+1:06:44.8 --> 1:06:52.2
+also have come to terms that it's a much longer project on a personal arc as well right i think
+
+1:06:52.2 --> 1:06:57.7
+the people that uh really have embraced it have been there's a reason why there's such a core
+
+1:06:57.7 --> 1:07:04.5
+culture around it and it's to that essentially accelerates the adoption curve but most people
+
+1:07:04.5 --> 1:07:12.4
+99.9 percent of people aren't in that that kind of uh culture where that adoption is accelerated
+
+1:07:12.4 --> 1:07:18.4
+and i've always you know used to think with the product hey the main thing is get people earning
+
+1:07:18.4 --> 1:07:22.7
+rewards and then they're going to want to convert their entire savings to it that's what we're going
+
+1:07:22.7 --> 1:07:29.8
+to do and we're going to do that arc and the more and more more customers we've gotten the more time
+
+1:07:29.8 --> 1:07:37.2
+we've seen those customers on the platform it's true some of them do that um but what i've really
+
+1:07:37.2 --> 1:07:42.6
+come to look at is saying hey okay forget that forget this end state that you want everyone to
+
+1:07:42.6 --> 1:07:48.2
+be on a Bitcoin standard and everyone's going to be better if they do that. Like, let's look at
+
+1:07:48.2 --> 1:07:53.0
+the actual data. What are we doing for people today or at least the next year or the next
+
+1:07:53.0 --> 1:07:59.1
+two years, something like that. And what I always thought rewards and earning Bitcoin
+
+1:07:59.1 --> 1:08:05.2
+more so than anything, I always thought that was just an acquisition tool to get them to buy it
+
+1:08:05.2 --> 1:08:10.7
+and go on the Bitcoin standard. But in fact, I've learned more and more in a world with
+
+1:08:10.7 --> 1:08:18.1
+um inflation you know running running rampant of purchasing power going down that there's
+
+1:08:18.1 --> 1:08:25.5
+something extremely powerful about small aspects of your life earning small amounts of bitcoin
+
+1:08:25.5 --> 1:08:32.6
+to counteract the effects of fiat on their lives and a good example is we just we launched a program
+
+1:08:32.6 --> 1:08:41.2
+with steak and shake which is a one of the oldest uh fast food chains in the country and they have
+
+1:08:41.2 --> 1:08:47.5
+a program where every hourly worker, every hour they make 21 cents in Bitcoin. And we started
+
+1:08:47.5 --> 1:08:54.3
+this program back in March. Bitcoin was about 60, 65,000 back then. But if you look at their
+
+1:08:54.3 --> 1:09:04.2
+dollar wages between now, then in March and today, that worker has roughly lost 20 cents in their
+
+1:09:04.2 --> 1:09:11.7
+wages because of inflation in that just that period of time. And Bitcoin is sitting there
+
+1:09:11.7 --> 1:09:15.3
+And they're earning 21 cents in Bitcoin at the same time.
+
+1:09:15.5 --> 1:09:19.8
+And not only has Bitcoin, Bitcoin is actually appreciated in value.
+
+1:09:19.9 --> 1:09:24.4
+It's about each 21 cents is roughly worth about 26 cents now.
+
+1:09:25.2 --> 1:09:32.3
+And so this worker was a frontline worker dealing at the very bottom rung of fiat downstream
+
+1:09:32.3 --> 1:09:38.1
+effects, losing purchasing power more than anybody has been given Bitcoin.
+
+1:09:38.1 --> 1:09:45.1
+And that has given almost an equilibrium to the loss in purchasing power and then gaining it back with Bitcoin.
+
+1:09:45.5 --> 1:09:57.4
+And that's not to say Bitcoin only goes up, but it's a good example of how having another asset that's outside of the fiat printing system can be extremely good for people on a very small level.
+
+1:09:57.4 --> 1:10:05.8
+Not, hey, you know, frontline cash register worker, convert your whole savings to Bitcoin.
+
+1:10:05.8 --> 1:10:30.8
+And that, you know, many Bitcoiners might say that to you. But really, when we talk about where people are, the life they need, the complications of raising families and just going about your daily life, the idea of earning Bitcoin as a counteraction, as a ballast against the forces of fiat around them is extremely powerful in a way that I think I've really underestimated it in many ways.
+
+1:10:30.8 --> 1:10:40.7
+I've always thought of it as, hey, this is pure an acquisition funnel into buying a lot of Bitcoin when maybe that's something true in the future or true for some people.
+
+1:10:40.9 --> 1:10:52.9
+But maybe our best our best use is meeting people where they are today in a way that doesn't make them take the whole leap of converting their savings, but just earning it on all their activities.
+
+1:10:52.9 --> 1:11:04.2
+So with today, you earn Bitcoin when you swipe your cards, when you pay your mortgage or your rent or your taxes, and you're earning small amounts of Bitcoin.
+
+1:11:04.2 --> 1:11:22.7
+And over that time, that is having in what the data shows is that actually has a true outcome on their financial position and their financial well-being far more than I think I ever really understood, even coming from the guy who basically invented the idea of Bitcoin rewards.
+
+1:11:22.9 --> 1:11:35.8
+I think I've always underestimated how powerful earning small slivers is for in or everyday people in a way that can combat inflation, can replace purchasing power that's been lost.
+
+1:11:36.4 --> 1:11:43.7
+And so for me, you know, I think we've been focusing a lot on the earning about, hey, how do we get a little bit of the paycheck going into Bitcoin?
+
+1:11:44.0 --> 1:11:45.8
+How do we get you getting bonused in Bitcoin?
+
+1:11:46.5 --> 1:11:51.8
+How do we get you earning it when you pay your mortgage or your your grocery bill?
+
+1:11:51.8 --> 1:12:12.3
+And the collective power of that small slivers of Bitcoin across those activities is extremely consequential in today's world where people are hanging, just hanging on. And it works whether you're making, you know, $50,000 a year or $500,000 a year. It scales with you.
+
+1:12:12.3 --> 1:12:28.6
+So it's a kind of broad based tool for everybody. And it doesn't require them to have already gone fully down the rabbit hole. Bitcoin maximalist. I only touch I don't ever touch fiat, which is really just not realistic for the majority of the world.
+
+1:12:28.6 --> 1:12:47.2
+So to your question of who is Fold's customer, it is very different than those that are just focused on buying. It's really reaching this group who at least has the curiosity, but is not ready to do necessarily much more beyond that.
+
+1:12:47.2 --> 1:12:55.7
+Though we have those customers, the big bulk of people and the ones who I think need the most saving are the ones that we find are our new customers coming in.
+
+1:12:55.7 --> 1:13:13.0
+Yeah, very interesting. There's two things I'm thinking about. One is I've been paying my barber, although I haven't gone in a long time, but I've been paying him in Bitcoin, I think, you know, last six, seven times or something.
+
+1:13:13.0 --> 1:13:14.5
+and the next time I'm going to go
+
+1:13:14.5 --> 1:13:16.4
+I'm going to see where the total is at
+
+1:13:16.4 --> 1:13:19.4
+but every time that he pulls up his wallet
+
+1:13:19.4 --> 1:13:21.2
+it's only the Bitcoin that I sent him
+
+1:13:21.2 --> 1:13:22.5
+that's in there
+
+1:13:22.5 --> 1:13:26.6
+I got him a sticker to put on the window
+
+1:13:26.6 --> 1:13:30.3
+but over time it obviously went up
+
+1:13:30.3 --> 1:13:33.2
+and so I told him
+
+1:13:33.2 --> 1:13:36.1
+a way for you to accumulate more Bitcoin
+
+1:13:36.1 --> 1:13:40.2
+is that you just give a 10 or 20% discount
+
+1:13:40.2 --> 1:13:42.6
+you take the haircut today
+
+1:13:42.6 --> 1:13:51.1
+But if you, you know, if it's like one in, I don't know, 20, 30 people that do that, this will accumulate over time.
+
+1:13:51.3 --> 1:14:07.7
+And similar thing, well, another thing I'm thinking about that's tied to this is this example of in this Canadian-American border region where Canadian stores take American dollars, but you get the change in Canadian dollars, right?
+
+1:14:07.7 --> 1:14:10.2
+It's like an exchange moment.
+
+1:14:10.4 --> 1:14:14.2
+Like these people are doing what you are just describing
+
+1:14:14.2 --> 1:14:16.6
+with what you're facilitating, right?
+
+1:14:16.8 --> 1:14:20.7
+I don't know how consciously they're doing that,
+
+1:14:20.8 --> 1:14:22.6
+but it's kind of like that same mechanism
+
+1:14:22.6 --> 1:14:27.6
+where either you know and you can take advantage of it, right?
+
+1:14:27.6 --> 1:14:32.0
+Like the border or, you know, like paying the barber.
+
+1:14:32.2 --> 1:14:33.6
+If he gives a little discount
+
+1:14:33.6 --> 1:14:36.6
+and more people are incentivized to give him Bitcoin
+
+1:14:36.6 --> 1:14:47.8
+And he just, you know, views that in a different way than the fiat customers, right, that he uses to, you know, pay the rent and all that stuff.
+
+1:14:48.4 --> 1:14:57.6
+I really like that there's an opportunity, I'd say, to help people with that behavior.
+
+1:14:57.9 --> 1:15:06.9
+But do you think that people already need to understand, you know, Bitcoin is better money, we're choosing better money, I'm changing one money for another money?
+
+1:15:06.9 --> 1:15:12.5
+Or is it more positioning as like, it's an investment still that goes up over time?
+
+1:15:12.5 --> 1:15:14.8
+Like, well, like, why would anyone do this?
+
+1:15:15.3 --> 1:15:25.9
+I think number one is that it's a very different ask and behavior to ask someone to have their life savings in Bitcoin than it is to, hey, stop.
+
+1:15:26.6 --> 1:15:33.3
+You already hate your air miles card and they make you wait in the line for a lounge anyway, even though it says it's premium.
+
+1:15:34.0 --> 1:15:34.1
+Yeah.
+
+1:15:34.6 --> 1:15:36.3
+And hey, maybe you should just earn Bitcoin.
+
+1:15:36.3 --> 1:15:58.0
+And then there's the upside, the potential upside there. It's very much simpler proposition than something that is, hey, take your hard earned savings and go in on Bitcoin. That's it. That's it's reflects such a long arc of education and understanding with the right people around you to do that.
+
+1:15:58.0 --> 1:16:07.9
+um and so it is i think is not a it's not um it's still difficult but it is orders of magnitude
+
+1:16:07.9 --> 1:16:14.4
+easier to get that started there and a lot of the discourse around bitcoin that the rest of the
+
+1:16:14.4 --> 1:16:20.8
+world hears is either it's a get poor quick machine or a get rich quick machine depending
+
+1:16:20.8 --> 1:16:25.4
+on where we're in the the market like they only say it's one or the other right and they're happy
+
+1:16:25.4 --> 1:16:29.9
+being on the other side of each one or that if it's get rich quick it's like oh they got lucky
+
+1:16:29.9 --> 1:16:37.3
+if it's down they say oh it's get poor quick and i'm smart because i didn't do it um but the this
+
+1:16:37.3 --> 1:16:43.4
+idea of just kind of earning it in small pieces and just having kind of it ambiently being collected
+
+1:16:43.4 --> 1:16:50.5
+by all your activities is is you know it's never going to make you rich that won't make you rich
+
+1:16:50.5 --> 1:16:56.9
+earning, you know, 3% back on your mortgage is probably just going to help you maintain
+
+1:16:56.9 --> 1:16:57.8
+purchasing power.
+
+1:16:57.9 --> 1:16:58.9
+It doesn't necessarily.
+
+1:16:59.2 --> 1:17:05.0
+So it's very true to Bitcoin's kind of promise that many people talk about is like, hey,
+
+1:17:05.0 --> 1:17:08.4
+it's not a it's not wealth generation, it's wealth preservation.
+
+1:17:09.0 --> 1:17:12.3
+And that is a simpler thing.
+
+1:17:12.6 --> 1:17:18.4
+And the more we can make these tools simpler to use and feel just like the tools that other
+
+1:17:18.4 --> 1:17:24.0
+people that people are used to it on a daily basis, the more people we can get involved in this.
+
+1:17:24.5 --> 1:17:29.8
+And so I think it is just about these are different parts of the journey. And Fold is
+
+1:17:29.8 --> 1:17:38.5
+always focused on this first one of, hey, let's do the ambient Bitcoin earning across all your
+
+1:17:38.5 --> 1:17:45.6
+activities. And that is going to have an effect that blunts a lot of the hardship that living in
+
+1:17:45.6 --> 1:17:50.7
+fiat world has now will it get you rich no you that you do need to treat it like an investment
+
+1:17:50.7 --> 1:17:57.8
+or a savings account to have enough um you know capital that relative capital in there to to make
+
+1:17:57.8 --> 1:18:05.2
+a big impact on your life but you can also use it just as a way to blunt inflation to blunt rising
+
+1:18:05.2 --> 1:18:11.8
+prices and all these things which today is faced by everybody not everybody even really you know
+
+1:18:11.8 --> 1:18:14.9
+they'd say conceptually, I want to be rich. Um,
+
+1:18:15.8 --> 1:18:19.2
+but I think a lot of people would just opt to be like, I just need a break.
+
+1:18:19.2 --> 1:18:24.4
+I just need to get ahead of it. Yeah. Right. Yeah. I agree. So, um,
+
+1:18:26.2 --> 1:18:29.0
+I do want to ask this question because I'm just, I'm just wondering, right?
+
+1:18:29.0 --> 1:18:33.7
+Like, so, so you, you took the, uh, company public,
+
+1:18:33.7 --> 1:18:38.4
+the stock I think has been on a bump. It's a bumpy road, right? What,
+
+1:18:38.4 --> 1:18:40.2
+what do you like having done that?
+
+1:18:40.2 --> 1:18:45.6
+what do you think about the upsides and also downsides of doing something like participating
+
+1:18:45.6 --> 1:18:57.2
+in a public market with a Bitcoin company? Is it too difficult, too seductive, too early? I don't
+
+1:18:57.2 --> 1:19:07.1
+know. What have been your biggest learnings about doing that? Well, you notice that public markets,
+
+1:19:07.1 --> 1:19:12.3
+right and most of the investors of public markets are you know are it's the it's the it's the world
+
+1:19:12.3 --> 1:19:19.5
+it's the wider world and your i think what you'll see with essentially every single one of the
+
+1:19:19.5 --> 1:19:27.2
+bitcoin um related uh public companies or even crypto related companies like you are in that
+
+1:19:27.2 --> 1:19:33.3
+same it's a get rich quick or a get rich get poor quick scheme like the the market puts a lot of
+
+1:19:33.3 --> 1:19:38.0
+that on you so you get just tremendous volatility which to your point is there when bitcoin is not
+
+1:19:38.0 --> 1:19:43.5
+performing when it's down or when it's sideways like it is today you know people ascribe value
+
+1:19:43.5 --> 1:19:49.9
+to that and a lot of it is driven by bitcoin's um by by bitcoin's value we're down almost
+
+1:19:49.9 --> 1:19:53.9
+downstream from that and so when you have a business that's all about getting people excited
+
+1:19:53.9 --> 1:20:01.9
+and into bitcoin and using it uh bitcoins where what bitcoin's price is is is a leading indicator
+
+1:20:01.9 --> 1:20:07.8
+many people use to judge that, what the, you know, what it is. And the truth is much of the
+
+1:20:07.8 --> 1:20:14.4
+world is still, you know, uh, in question whether, uh, Bitcoin will be here for the long haul or not,
+
+1:20:14.5 --> 1:20:21.3
+you know? And so I think it is, uh, probably more volatile than I expected. Although probably
+
+1:20:21.3 --> 1:20:27.8
+looking back, it could have been clear because the world's opinion about Bitcoin is so, uh,
+
+1:20:27.8 --> 1:20:32.8
+It's a it's a lightning rod. Right. And so that's reflected in public investment as well.
+
+1:20:33.8 --> 1:20:54.8
+At the same time, operating a public company and having to have transparent filings, all of that has opened up partnerships and venues and made us be reputable, respectable in ways that have allowed us to bring Bitcoin to places that it normally would have been closed door to.
+
+1:20:54.8 --> 1:21:03.3
+This is why the largest grocery train in the U.S. has Bitcoin on their on their aisles because of Fold.
+
+1:21:03.6 --> 1:21:09.2
+That is why the largest social network has Bitcoin for sale in their shop because of Fold.
+
+1:21:09.5 --> 1:21:14.4
+That's why we're putting it into bonus programs of national chain.
+
+1:21:14.5 --> 1:21:21.6
+That's why we're partnered with some of the best traditional banks and tech partners in the country.
+
+1:21:21.6 --> 1:21:27.5
+And a lot of that, there is a halo effect that is brought on by being public.
+
+1:21:27.7 --> 1:21:32.2
+And so I think it's one of those things is you're going to, it's going to be, it's always
+
+1:21:32.2 --> 1:21:39.3
+challenging when markets are down or sideways, but the benefits will be reaped exactly in
+
+1:21:39.3 --> 1:21:43.4
+proportion the other way once, you know, we see a recovery from Bitcoin.
+
+1:21:43.6 --> 1:21:51.2
+And I think we'll see it pretty much broadly across the, you know, entire space when we
+
+1:21:51.2 --> 1:22:01.2
+see Bitcoin kind of reclaim where it was basically this time last year. And that is what truth is
+
+1:22:01.2 --> 1:22:05.6
+going to lead. And what that means is it's pretty much the same as when we were a public private
+
+1:22:05.6 --> 1:22:12.9
+company. Available investment would go away when Bitcoin was in a bear market. It would come in
+
+1:22:12.9 --> 1:22:19.3
+force when it was in a bull market. And that's a game that we truly understand. It also is a game
+
+1:22:19.3 --> 1:22:24.7
+where we know that we need to build harder than ever during the bear markets, get as much
+
+1:22:24.7 --> 1:22:30.3
+distribution out there so that when it returns, we emerge even stronger than we were before.
+
+1:22:31.0 --> 1:22:37.7
+And so it's a bigger stage, which always makes things more difficult and unwieldy in some ways,
+
+1:22:37.9 --> 1:22:47.3
+but the opportunity is far bigger as well. And so that's what I've held on. And I think
+
+1:22:47.3 --> 1:22:53.9
+i have an incredible team that has allowed us to just continue going forward despite the volatility
+
+1:22:53.9 --> 1:23:03.8
+so to um to wrap up right like if we if we look at this american dream and the fading or the coming
+
+1:23:03.8 --> 1:23:10.3
+back you know however you look at it the ai shift you know practical tools like the one you're
+
+1:23:10.3 --> 1:23:16.6
+building what is it is there like one thing that you think is very clear to you of where this is
+
+1:23:16.6 --> 1:23:22.2
+going that we might have not talked about, but maybe also that, you know, some, some people or
+
+1:23:22.2 --> 1:23:28.3
+a lot of people would not agree with, like, what, what do you think is your, your unique view on
+
+1:23:28.3 --> 1:23:35.8
+this and, and, uh, something that helps you move forward? I think, uh, like we've talked about
+
+1:23:35.8 --> 1:23:42.3
+and established how we, how many people and how the idea of the American dream has been come to
+
+1:23:42.3 --> 1:23:48.7
+define is really not defining the American dream. It's defining the outcomes of it. And those
+
+1:23:48.7 --> 1:23:56.3
+change throughout history. What we did define was, hey, it is actually a spirit that
+
+1:23:56.3 --> 1:24:03.6
+says that I want to believe in something and I can make it real regardless of my station in life.
+
+1:24:03.8 --> 1:24:12.0
+I can overcome and I won't be unfairly stopped or perverse incentives won't hinder my progress.
+
+1:24:12.0 --> 1:24:24.6
+I will be able to lose or succeed on my own merit and it will be nothing but me that I, at the end of the day, I can say, you know, that was what I did and the outcome was the outcome.
+
+1:24:24.8 --> 1:24:26.5
+That's what people yearn for.
+
+1:24:26.5 --> 1:24:46.6
+And I think the part that is missing and so complicated today is that the world is changing so fast, but the tools that we've had to manage those changes have really disappeared or are no longer viable to help us on that path.
+
+1:24:46.6 --> 1:25:01.0
+And I think Bitcoin represents one of these tools to come back to be a tool to reinstate an individual's ability to move forward in this exceptionally volatile, connected world.
+
+1:25:01.4 --> 1:25:12.3
+I think intelligence ran locally, owned by you, is another one that is coming that's not widely understood today, that's not widely distributed, but I think will become that.
+
+1:25:12.3 --> 1:25:28.4
+And as these tools start to develop, I think we will see a massive resurgence in what we'd call the American dream and those fruits of what that what comes to bear from that, which used to be a home, a family, the picket fence or whatever.
+
+1:25:28.4 --> 1:25:50.8
+Those will look different, but the spirit will have connected to a set of tools that can actually feasibly allow the individual to act on it in a way that is protected in many ways from unfair or imbalanced things that are there to thwart them.
+
+1:25:50.8 --> 1:26:12.0
+And whether that's the cronyism that we see on both sides or unfair regulatory capture or not being close enough to the fiat money printer or being defined by your family's legacy and living in some other far-flung part of the world, those will all be able to be overcome with the right tools.
+
+1:26:12.2 --> 1:26:16.7
+And I think right now we're developing the new toolkit for that world.
+
+1:26:17.2 --> 1:26:19.8
+It's not there yet, but it's coming together.
+
+1:26:19.8 --> 1:26:41.2
+And so I think we're in a very interesting period of time where that toolkit's being assembled and we will ideally, my son's generation, would love for those tools to be well established, well polished and well tested for him to confront the insane world that he is about to.
+
+1:26:41.2 --> 1:26:49.0
+Thanks for sharing. I share that message. I hope the same and I applaud you for trying.
+
+1:26:49.8 --> 1:26:53.8
+And also, thank you so much for coming on and sharing your time. Thank you.
+
+1:26:53.8 --> 1:26:58.4
+I hope you enjoyed this episode. If you did, you can click here to find more just like it,
+
+1:26:58.4 --> 1:27:03.9
+and click here to find all Bitcoin for Millennials podcast episodes. Also, if you want to help me
+
+1:27:03.9 --> 1:27:09.8
+shine a light on the message of Bitcoin, please like this video and subscribe to stay connected.
+
+1:27:09.8 --> 1:27:12.3
+I hope to see you for the next episode. Bye.
