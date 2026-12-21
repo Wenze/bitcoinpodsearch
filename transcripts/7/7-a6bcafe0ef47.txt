@@ -1,0 +1,1055 @@
+0:00:01.5 --> 0:00:30.7
+Everything that exists digitally can be copied. Think about that for a second. A photo, a song, a book, a piece of code, a voice. Copy and paste to share it anywhere. Then nobody can tell you which one was the original. That's not a bug of the digital world that is fundamental to the digital world. And we're walking into the age of machines. AI agents that write, design, code, trade 24 hours a day and never get tired.
+
+0:00:30.7 --> 0:00:36.8
+Roughly half of the new English language articles that hit the web in 2025 were written by AI,
+
+0:00:37.0 --> 0:00:38.8
+and it's stayed there ever since.
+
+0:00:39.3 --> 0:00:41.6
+So here's the question I cannot put down.
+
+0:00:41.9 --> 0:00:48.0
+What has value in a world where everything can be copied infinitely at an ever-accelerating rate?
+
+0:00:48.2 --> 0:00:52.9
+Is everything that exists digitally just worth nothing in the future?
+
+0:00:53.2 --> 0:00:55.5
+And you can feel that today already, right?
+
+0:00:55.5 --> 0:00:58.0
+Sometimes you can't tell what's real anymore.
+
+0:00:58.0 --> 0:01:02.3
+You can't tell what was made by a person and what was made by AI.
+
+0:01:02.5 --> 0:01:07.1
+And you definitely can't tell what anything digitally is actually worth.
+
+0:01:07.3 --> 0:01:11.1
+I think there's one thing in the digital world that cannot be copied.
+
+0:01:11.3 --> 0:01:16.5
+And I think it's about to become the ruler the entire machine economy measures itself against.
+
+0:01:16.6 --> 0:01:21.1
+Not a product in the digital world, but a property of the digital world.
+
+0:01:21.2 --> 0:01:23.7
+I'm going to walk you through eight reasons why.
+
+0:01:23.7 --> 0:01:29.7
+But first, we need to go to a vault near Paris and talk about an eyelash.
+
+0:01:30.1 --> 0:01:33.1
+So here's what most people get wrong about money.
+
+0:01:33.5 --> 0:01:35.7
+They think money's job is to be valuable.
+
+0:01:36.1 --> 0:01:36.6
+It's not.
+
+0:01:37.0 --> 0:01:40.0
+Money's job is to be a ruler, a measuring stick.
+
+0:01:40.4 --> 0:01:43.9
+And here's the thing about a ruler that took me way too long to understand.
+
+0:01:44.3 --> 0:01:47.5
+A ruler's job is not to match the thing it measures.
+
+0:01:47.9 --> 0:01:50.6
+A ruler's job is to not move at all.
+
+0:01:50.9 --> 0:01:52.4
+Let me show you what I mean.
+
+0:01:52.4 --> 0:01:59.4
+Until 2019, the kilogram was an object, a real physical object, a little cylinder of platinum
+
+0:01:59.4 --> 0:02:05.7
+and iridium sitting under three glass bell jars in a vault in France. They called it Le Grand K.
+
+0:02:06.2 --> 0:02:12.1
+If you wanted to know what a kilogram was, that was it. By definition, every skill on earth,
+
+0:02:12.1 --> 0:02:17.9
+every drug dose, every rocket traced back to that lump of metal. Over about 100 years,
+
+0:02:17.9 --> 0:02:21.4
+they kept comparing Le Grand K to its official copies.
+
+0:02:21.7 --> 0:02:24.9
+And the copies drifted apart from it by about 50 micrograms.
+
+0:02:25.5 --> 0:02:27.5
+That's roughly the weight of an eyelash.
+
+0:02:27.8 --> 0:02:30.7
+Now, 50 micrograms doesn't sound like much.
+
+0:02:30.9 --> 0:02:32.5
+But here's the part that got me.
+
+0:02:32.8 --> 0:02:35.3
+Nobody could say which one had changed.
+
+0:02:35.6 --> 0:02:37.3
+Was the original losing mass?
+
+0:02:37.5 --> 0:02:39.1
+Were the copies gaining it?
+
+0:02:39.3 --> 0:02:41.4
+When your standard is a physical object,
+
+0:02:41.5 --> 0:02:44.6
+the standard itself can move and you have no way to notice
+
+0:02:44.6 --> 0:02:47.1
+because what would you measure it against?
+
+0:02:47.1 --> 0:02:52.1
+So on May the 20th, 2019, the whole world redefined the kilogram.
+
+0:02:52.4 --> 0:02:56.2
+They threw out the object and tied the kilogram to the Planck constant,
+
+0:02:56.5 --> 0:02:58.8
+a number baked into the laws of physics.
+
+0:02:59.1 --> 0:03:01.2
+Same everywhere, same forever.
+
+0:03:01.4 --> 0:03:04.3
+The artifact got replaced by a constant.
+
+0:03:04.7 --> 0:03:08.6
+I find that interesting because money never got a moment like that one.
+
+0:03:08.9 --> 0:03:11.2
+Think about what money actually is today.
+
+0:03:11.2 --> 0:03:16.6
+The dollar has lost more than 95% of its purchasing power since 1913.
+
+0:03:16.6 --> 0:03:20.2
+Each currency unit buys you less over time perpetually.
+
+0:03:20.5 --> 0:03:25.1
+That's the drifting kilogram, like a ruler that shrinks while you're still measuring
+
+0:03:25.1 --> 0:03:28.9
+not only things you want to buy, but also your time and energy with it.
+
+0:03:29.2 --> 0:03:31.1
+I'm going to call that the drifting kilogram.
+
+0:03:31.4 --> 0:03:35.6
+And we're going to use that phrase a lot in this video because it turns out almost everything
+
+0:03:35.6 --> 0:03:37.3
+we use as money is one.
+
+0:03:37.7 --> 0:03:39.6
+And the thing is, it used to be worse.
+
+0:03:40.0 --> 0:03:42.7
+Money has been drifting for a very long time.
+
+0:03:42.7 --> 0:03:44.3
+Gold was the source.
+
+0:03:44.6 --> 0:03:46.5
+Then came paper receipts for gold.
+
+0:03:46.6 --> 0:03:49.3
+Then paper money defined as a weight of gold.
+
+0:03:49.7 --> 0:03:54.3
+Then Bretton Woods where only the dollar was tied to gold and everybody else was tied to
+
+0:03:54.3 --> 0:03:54.7
+the dollar.
+
+0:03:55.0 --> 0:03:59.9
+Then 1971 when Nixon closed the gold window and the dollar became a pure promise.
+
+0:04:00.2 --> 0:04:06.3
+Then your electronic bank balance which is a record of a claim on a record of a claim.
+
+0:04:06.8 --> 0:04:09.1
+Every layer is a copy of the layer before it.
+
+0:04:09.3 --> 0:04:11.6
+A little fainter, a little further from the source.
+
+0:04:12.0 --> 0:04:14.9
+And the weird moment in that story is 1971.
+
+0:04:15.4 --> 0:04:21.1
+That's the year the copy declared itself the original and we all just went along with it.
+
+0:04:21.3 --> 0:04:24.2
+Now, here's why this matters for the machine age specifically.
+
+0:04:24.2 --> 0:04:29.6
+When productivity is finite, like human productivity, a drifting ruler is annoying.
+
+0:04:29.9 --> 0:04:31.5
+You lose a few percent a year.
+
+0:04:31.6 --> 0:04:39.3
+But when productivity goes vertical, when agents produce infinitely, a drifting ruler makes these productivity gains invisible.
+
+0:04:39.8 --> 0:04:43.1
+Infinite output measured in an infinite unit is just noise.
+
+0:04:43.1 --> 0:04:47.9
+Infinite output measured in a fixed unit shows up as prices falling toward zero,
+
+0:04:48.2 --> 0:04:53.1
+which is what abundance of resources and civilizational progression is supposed to look like.
+
+0:04:53.4 --> 0:04:56.5
+So the machine economy doesn't just want a fixed ruler,
+
+0:04:56.7 --> 0:05:00.0
+it needs one more than productive humans ever did.
+
+0:05:00.4 --> 0:05:03.6
+What would it take for something digital to be that ruler?
+
+0:05:03.9 --> 0:05:05.3
+I count eight properties.
+
+0:05:05.9 --> 0:05:09.8
+My name is Bram Kanstein, this is episode 300 of Bitcoin for Millennials,
+
+0:05:09.8 --> 0:05:12.0
+And I'm about to go through all eight.
+
+0:05:12.2 --> 0:05:15.1
+And the last one is the one almost everybody skips.
+
+0:05:15.3 --> 0:05:19.0
+It's also the one that ends the entire stablecoin argument.
+
+0:05:19.4 --> 0:05:20.0
+We'll get there.
+
+0:05:20.4 --> 0:05:23.0
+Property one, giving the digital world a clock.
+
+0:05:23.3 --> 0:05:25.5
+Here's what's broken about the internet.
+
+0:05:25.6 --> 0:05:27.1
+And nobody talks about this.
+
+0:05:27.4 --> 0:05:30.0
+The internet has no native sense of time.
+
+0:05:30.4 --> 0:05:33.5
+A timestamp is just a number somebody typed into a server.
+
+0:05:33.9 --> 0:05:35.3
+And servers can be edited.
+
+0:05:35.3 --> 0:05:39.7
+So digitally, you can never really prove that something happened before something else.
+
+0:05:39.8 --> 0:05:42.7
+Bitcoin solved this by inventing its own time.
+
+0:05:43.1 --> 0:05:46.7
+Every 10 minutes or so, a new block in its time chain arrives.
+
+0:05:46.9 --> 0:05:50.0
+And the only way to make a block is to burn real energy,
+
+0:05:50.4 --> 0:05:53.3
+electric energy that is used by Bitcoin mining hardware.
+
+0:05:53.7 --> 0:05:58.6
+The difficulty to find a block, which is guessing a random number by doing lots of calculations,
+
+0:05:59.1 --> 0:06:04.3
+adjusts every two weeks so that rhythm holds whether a million machines are mining or 10.
+
+0:06:04.7 --> 0:06:08.8
+When a winter storm knocked a huge chunk of American mining offline in early 2026,
+
+0:06:08.8 --> 0:06:14.1
+blocks slowed down for a while, then difficulty dropped about 11% and the rhythm was back to 10
+
+0:06:14.1 --> 0:06:19.7
+minutes. OG Bitcoin philosopher Gigi has this line in his Bitcoin is Time article that I love.
+
+0:06:20.0 --> 0:06:26.7
+It says, Bitcoin says no to seconds and yes to blocks. And because every block sits on top of
+
+0:06:26.7 --> 0:06:33.2
+every block before it, the clock also has memory. You cannot go back and edit block 500,000 without
+
+0:06:33.2 --> 0:06:39.3
+redoing every single block since. That would cost more energy than the whole time chain has ever
+
+0:06:39.3 --> 0:06:45.9
+used. So the past of this time chain is sealed and immutable. Why does that matter for value?
+
+0:06:46.4 --> 0:06:52.2
+Walter Benjamin in 1935 wrote about what happens when art gets mechanically reproduced. He said a
+
+0:06:52.2 --> 0:06:58.4
+copy lacks exactly one thing, the original's presence in time and space. That's what copying
+
+0:06:58.4 --> 0:07:04.1
+destroyed. Bitcoin's presence is manufactured once and immutable. And the proof lives inside
+
+0:07:04.1 --> 0:07:10.6
+Bitcoin itself. The map is the territory, not an abstraction of it. And you don't have to trust
+
+0:07:10.6 --> 0:07:17.0
+anyone to verify it. Property 2. Its creation is tethered to physical energy. This is the one that
+
+0:07:17.0 --> 0:07:22.8
+makes everything else work. You cannot make more Bitcoin by typing. Satoshi Nakamoto wrote it right
+
+0:07:22.8 --> 0:07:27.9
+in the white paper. In Bitcoin's case, it's CPU time and electricity that gets expended.
+
+0:07:28.4 --> 0:07:33.7
+Nick Szabo had this concept years before that. He said precious metals have unforgeable scarcity
+
+0:07:33.7 --> 0:07:39.8
+because of the cost of creating them. Bitcoin is that idea finally running in the digital world.
+
+0:07:40.2 --> 0:07:46.3
+And the numbers aren't small. The Bitcoin network is hashing around 970 exahashes per second right
+
+0:07:46.3 --> 0:07:54.2
+now. Cambridge put the annual energy use around 138 terawatt hours in 2025 and about 52% of that
+
+0:07:54.2 --> 0:08:00.7
+is sustainable. People love to call that waste. I call it the entire point. The energy is the
+
+0:08:00.7 --> 0:08:06.7
+security. The energy is what makes the next coin unforgeable. But here's where it gets wild and
+
+0:08:06.7 --> 0:08:13.7
+this is new. Data centers used about 450 terawatt hours in 2024 and the IEA expects that to more
+
+0:08:13.7 --> 0:08:20.4
+than double by 2030 because of AI. And Bitcoin miners are turning into AI hosts. IREN signed a
+
+0:08:20.4 --> 0:08:26.4
+9.7 billion GPU deal with Microsoft. Core Scientific is going full high-performance compute,
+
+0:08:26.6 --> 0:08:31.3
+which means the same megawatt can either mint Bitcoin or run inference. The machines and the
+
+0:08:31.3 --> 0:08:36.9
+money are competing for the same electrons. So think about what that does. Bitcoin becomes the
+
+0:08:36.9 --> 0:08:43.0
+price of a machine world kilowatt hour. The ruler is denominated in the one thing the agents actually
+
+0:08:43.0 --> 0:08:49.8
+consume. An AI can copy a book. It can copy a song, a code base, a face, a voice. It cannot
+
+0:08:49.8 --> 0:08:56.6
+copy a joule. It cannot copy 10 minutes. Energy and time. I'm going to call those the uncopyable
+
+0:08:56.6 --> 0:09:04.2
+two. The uncopyable two are the answer to the question I opened with. Bitcoin in self-custody
+
+0:09:04.2 --> 0:09:08.6
+is the revolution, but as we've recently seen with the COLDCARD exploit, you could have done
+
+0:09:08.6 --> 0:09:14.4
+everything right and still fall victim to faulty software. When I realized I never had the proper
+
+0:09:14.4 --> 0:09:19.4
+setup, even though I thought I had, I knew I needed help and that's how I found the Bitcoin
+
+0:09:19.4 --> 0:09:23.9
+Way. Their security experts taught me how to self-custody my Bitcoin the right way with
+
+0:09:23.9 --> 0:09:29.2
+air-gapped wallets, backups, running a node, the full architecture. None of their customers were
+
+0:09:29.2 --> 0:09:34.9
+affected by the COLDCARD exploit because they had the proper setup. Bitcoin is way less stressful
+
+0:09:34.9 --> 0:09:40.3
+when it's not a solo mission. That's why I partner with The Bitcoin Way aiming to help 1,000 people
+
+0:09:40.3 --> 0:09:46.8
+get a 100% self-custody setup so they can enjoy the same sovereignty as I do. You can book a free
+
+0:09:46.8 --> 0:09:52.8
+intro call today with The Bitcoin Way team at thebitcoinway.com slash Bram. You'll end up with
+
+0:09:52.8 --> 0:09:59.4
+a bulletproof setup, more skills, and a lot more confidence. That's thebitcoinway.com slash Bram.
+
+0:10:01.4 --> 0:10:05.9
+If you're going to spend euros anyway, getting some of it back in Bitcoin makes a lot more sense
+
+0:10:05.9 --> 0:10:11.7
+to me than collecting points I'll probably never use. Invity is a European-based Bitcoin-only app
+
+0:10:11.7 --> 0:10:14.1
+that's launching its own Visa card in December.
+
+0:10:14.4 --> 0:10:15.9
+You can pay in euros or Bitcoin,
+
+0:10:16.1 --> 0:10:17.2
+earn cashback in Bitcoin,
+
+0:10:17.2 --> 0:10:20.0
+and even turn the spare change from everyday purchases
+
+0:10:20.0 --> 0:10:22.2
+into sats with their Roundup feature.
+
+0:10:22.4 --> 0:10:24.4
+And there's a reason I'm telling you now.
+
+0:10:24.4 --> 0:10:25.7
+If you sign up for the card
+
+0:10:25.7 --> 0:10:28.0
+and have at least 240 euros a month
+
+0:10:28.0 --> 0:10:29.5
+running through one of Invity's
+
+0:10:29.5 --> 0:10:31.9
+automated Bitcoin strategies by November 30,
+
+0:10:32.3 --> 0:10:35.7
+you can lock in their 1.5% cashback tier for life.
+
+0:10:36.0 --> 0:10:38.0
+You can download Invity through my link below.
+
+0:10:38.2 --> 0:10:40.1
+And if you're new, use code BRAM,
+
+0:10:40.1 --> 0:10:43.4
+that's B-R-A-M, to earn up to 50 euros in Bitcoin.
+
+0:10:43.8 --> 0:10:46.8
+If you're spending anyway, you might as well stack sats.
+
+0:10:49.1 --> 0:10:49.7
+Property 3.
+
+0:10:50.0 --> 0:10:54.4
+It's the first digital thing that ever exists that can be uniquely yours.
+
+0:10:54.7 --> 0:10:57.8
+Here's what's wrong with everything you own online.
+
+0:10:57.9 --> 0:10:59.1
+It is a permission.
+
+0:10:59.5 --> 0:11:01.4
+Your photos live on somebody's server.
+
+0:11:01.6 --> 0:11:04.0
+Your money in the bank is a number in their database.
+
+0:11:04.4 --> 0:11:08.3
+That sword in your game exists at the pleasure of the publishing company.
+
+0:11:08.3 --> 0:11:12.4
+If they flip a switch, it's gone and you never really owned it.
+
+0:11:12.7 --> 0:11:15.5
+None of that was actually your property ever.
+
+0:11:16.2 --> 0:11:17.6
+Now, Bitcoin flips this.
+
+0:11:17.8 --> 0:11:20.2
+Whoever holds the private key controls the coins.
+
+0:11:20.6 --> 0:11:21.2
+Nobody else.
+
+0:11:21.4 --> 0:11:24.1
+Not the developers, not the miners, not a government.
+
+0:11:24.5 --> 0:11:27.6
+It's as if something digital were actually physical.
+
+0:11:27.8 --> 0:11:33.2
+You hold it the way you'd hold a gold coin in your pocket, except the pocket is 12 words
+
+0:11:33.2 --> 0:11:35.7
+in cyberspace or in your head.
+
+0:11:35.7 --> 0:11:38.3
+And the law is catching up to the physics.
+
+0:11:38.7 --> 0:11:43.7
+On December 2nd, 2025, the UK passed the Property Digital Assets Act.
+
+0:11:44.1 --> 0:11:49.2
+It says a thing that's digital in nature can be the object of personal property rights.
+
+0:11:49.6 --> 0:11:53.1
+They literally created a third category of property to hold it.
+
+0:11:53.4 --> 0:12:02.4
+In the US, 37 jurisdictions, DC included, have adopted Article 12 of the Uniform Commercial Code on controllable electronic records.
+
+0:12:02.4 --> 0:12:07.0
+Lawyers are writing down what the keys actually already made true.
+
+0:12:07.6 --> 0:12:08.2
+Property 4.
+
+0:12:08.5 --> 0:12:13.3
+It moves anywhere in any amount for anyone or anything with a key.
+
+0:12:13.8 --> 0:12:16.3
+Satoshi had this thought experiment in 2010.
+
+0:12:16.7 --> 0:12:21.3
+Imagine a base metal as scarce as gold with one special magical property.
+
+0:12:21.7 --> 0:12:24.6
+It can be transported over a communications channel.
+
+0:12:25.1 --> 0:12:25.6
+That's it.
+
+0:12:26.0 --> 0:12:27.2
+That is property 4.
+
+0:12:27.2 --> 0:12:31.6
+On the base layer, any amount moves anywhere on earth in about an hour
+
+0:12:31.6 --> 0:12:35.4
+and the fee doesn't care whether you're sending $10 or $10 billion.
+
+0:12:35.7 --> 0:12:38.0
+Compare that with the physical world's money.
+
+0:12:38.4 --> 0:12:44.2
+The World Bank says sending $200 across the border costs 6.36% on average.
+
+0:12:44.6 --> 0:12:47.2
+Almost 15% if you go through a bank.
+
+0:12:47.6 --> 0:12:51.9
+Bitcoin moves in the physical realm and in the digital realm at the same time.
+
+0:12:52.1 --> 0:12:55.4
+20 years ago, that sentence would have sounded insane.
+
+0:12:55.7 --> 0:12:57.1
+Now add two things to that.
+
+0:12:57.2 --> 0:12:58.2
+First, it divides.
+
+0:12:58.2 --> 0:13:03.2
+One Bitcoin is a hundred million sats, and on Lightning, the unit is a thousandth of a sat.
+
+0:13:03.7 --> 0:13:06.7
+Machines don't pay in dollars, but they can pay in Bitcoin.
+
+0:13:07.1 --> 0:13:08.5
+Second, it's programmable.
+
+0:13:08.7 --> 0:13:09.7
+And this one's important.
+
+0:13:09.9 --> 0:13:12.0
+An AI agent cannot open a bank account.
+
+0:13:12.1 --> 0:13:16.4
+There's no country on earth where a piece of software can pass KYC in its own name.
+
+0:13:16.6 --> 0:13:18.5
+But an agent can hold a private key.
+
+0:13:18.7 --> 0:13:19.7
+An agent can sign.
+
+0:13:20.1 --> 0:13:25.3
+Lightning Labs shipped open source agent tools in February 2026 so agents can run nodes and
+
+0:13:25.3 --> 0:13:31.8
+pay without requiring identity, API keys, or sign-up flows. Money with an API and no accounts
+
+0:13:31.8 --> 0:13:38.3
+required. Physical gold could never do this. Digital gold does it by default. Property 5.
+
+0:13:38.5 --> 0:13:44.7
+It cannot be banned because it's an idea. You can ban a company. You can ban a service. You can
+
+0:13:44.7 --> 0:13:50.7
+revoke a license, seize a server, arrest a founder. And every digital cash project before Bitcoin died
+
+0:13:50.7 --> 0:13:57.2
+exactly like that. DigiCash went bankrupt, e-gold got indicted, Liberty Reserve got shut down.
+
+0:13:57.5 --> 0:14:04.3
+They all had a center, and the center is where a ban lands. Bitcoin has no center. It exists as a
+
+0:14:04.3 --> 0:14:11.4
+manifested idea that people choose to run. China has banned it over and over. 2013, 2017, and a
+
+0:14:11.4 --> 0:14:18.4
+total mining ban in 2021. By late 2025, China was still hosting about 14% of the world's hash rate,
+
+0:14:18.4 --> 0:14:23.8
+the third biggest share on the planet. Nigeria banned banks from touching Bitcoin in 2021,
+
+0:14:24.0 --> 0:14:28.5
+then became one of the biggest peer-to-peer Bitcoin markets on earth and reversed the ban
+
+0:14:28.5 --> 0:14:34.2
+in December 2023. India's central bank banned it in 2018 and the Supreme Court threw that out
+
+0:14:34.2 --> 0:14:40.6
+in 2020. Do you see the pattern? The ban hits the on-ramps, but the idea and the protocol and
+
+0:14:40.6 --> 0:14:47.5
+its manifestation just keep running. You cannot unknow a protocol. Property 6, the map is the
+
+0:14:47.5 --> 0:14:52.3
+territory so anyone can audit it. I mentioned this before and I want to deal with the smartest
+
+0:14:52.3 --> 0:14:58.1
+pushback I get on all of this, tokenized gold. Somebody always says, Bram, why not just put gold
+
+0:14:58.1 --> 0:15:03.4
+on a blockchain? It's digital, it divides, it moves over the internet, so job done, right?
+
+0:15:03.6 --> 0:15:10.2
+Here's what nobody tells you about that, apparently. The token is a map. It is a map of something
+
+0:15:10.2 --> 0:15:16.3
+sitting in a vault somewhere. And auditing that vault is impossible at worst and wildly impractical
+
+0:15:16.3 --> 0:15:21.8
+at best you're trusting the custodian you're trusting the auditor the custodian hired you're
+
+0:15:21.8 --> 0:15:27.5
+trusting the country the vault sits in the same three types of trust gold has always needed but
+
+0:15:27.5 --> 0:15:33.5
+now with a blockchain wrapper on a centrally organized crypto chain bitcoin has no vault
+
+0:15:33.5 --> 0:15:39.8
+the ledger isn't a record of the asset the information on the immutable ledger is the asset
+
+0:15:39.8 --> 0:15:46.3
+the map is the territory there's nothing to audit except the data itself and the data is public the
+
+0:15:46.3 --> 0:15:52.4
+code is open. The rules are identical for every participant. And anyone running a node can verify
+
+0:15:52.4 --> 0:15:57.8
+the entire supply with one command in a few seconds. Every coin accounted for under the 21
+
+0:15:57.8 --> 0:16:03.1
+million cap without exceptions. Now, not everyone is going to run a node, but enough people do.
+
+0:16:03.3 --> 0:16:09.2
+Around 20,000 reachable nodes make sure the whole thing gets audited continuously in real time by
+
+0:16:09.2 --> 0:16:15.0
+strangers who do not trust each other. Bitcoin can be verified by you. It is not reported to you.
+
+0:16:15.0 --> 0:16:18.2
+And here's the part that matters most for where we're going.
+
+0:16:18.3 --> 0:16:21.9
+It's not just the supply you can verify, it is also your own holdings.
+
+0:16:22.3 --> 0:16:23.8
+You do not need a bank statement.
+
+0:16:24.1 --> 0:16:26.3
+You don't need a custodian to attest.
+
+0:16:26.4 --> 0:16:28.4
+You don't need an auditor's signature.
+
+0:16:28.8 --> 0:16:32.1
+You run a node, you check your keys against the chain, and you know.
+
+0:16:32.4 --> 0:16:35.3
+No third party needed to audit your own money ever.
+
+0:16:35.7 --> 0:16:37.0
+It's your own property.
+
+0:16:37.4 --> 0:16:39.5
+Now put that into the agentic world.
+
+0:16:39.5 --> 0:16:42.9
+When a machine pays a machine, there is nobody to call.
+
+0:16:42.9 --> 0:16:45.5
+No bank to confirm the funds landed.
+
+0:16:45.6 --> 0:16:48.2
+No compliance desk to vouch for the other side.
+
+0:16:48.4 --> 0:16:50.0
+No human to read a statement.
+
+0:16:50.5 --> 0:16:54.4
+The receiving agent has to verify on its own in real time that the payment is real
+
+0:16:54.4 --> 0:16:57.4
+and that what it holds is what it thinks it holds.
+
+0:16:57.7 --> 0:17:02.0
+Bitcoin is the only money where that is a one-line check against a public ledger.
+
+0:17:02.3 --> 0:17:03.5
+No permission required.
+
+0:17:03.8 --> 0:17:07.4
+With a stablecoin, an agent can verify it has the token,
+
+0:17:07.6 --> 0:17:10.0
+but it cannot verify the treasury bills behind it.
+
+0:17:10.0 --> 0:17:13.5
+and it cannot know whether the issuer froze that address an hour ago.
+
+0:17:13.5 --> 0:17:16.3
+In a world where machines transact with machines,
+
+0:17:16.6 --> 0:17:20.2
+self-verifying money isn't a feature, it is the entry ticket.
+
+0:17:20.6 --> 0:17:24.4
+And watch what that does to everyone holding Bitcoin on your behalf.
+
+0:17:24.8 --> 0:17:28.0
+An exchange can't hide a hole in its books for long
+
+0:17:28.0 --> 0:17:32.1
+because any customer can demand proof of reserves and check it against the chain.
+
+0:17:32.4 --> 0:17:36.9
+The asset is transparent, so the custodians have to compete on transparency.
+
+0:17:36.9 --> 0:17:41.6
+The biggest ETF in the world and a kid with a Raspberry Pi follow the same rules.
+
+0:17:41.7 --> 0:17:43.2
+There is no VIP lane.
+
+0:17:43.5 --> 0:17:46.0
+Now, does radical transparency have a cost?
+
+0:17:46.4 --> 0:17:50.4
+Sure, the base layer is public, so privacy gets built on top.
+
+0:17:50.7 --> 0:17:54.9
+But I'd rather start with a system where the rules are visible and add privacy than
+
+0:17:54.9 --> 0:17:57.6
+start with a black box and beg for disclosure.
+
+0:17:58.1 --> 0:17:59.8
+The map is the territory.
+
+0:18:00.1 --> 0:18:04.2
+Hold on to that one, because in a few minutes I'm going to show you that a stablecoin is
+
+0:18:04.2 --> 0:18:05.1
+a map too.
+
+0:18:05.5 --> 0:18:06.2
+Property 7.
+
+0:18:06.2 --> 0:18:09.3
+No center, no closing hours, no bouncer.
+
+0:18:09.9 --> 0:18:12.2
+Those 20,000 nodes are on every continent.
+
+0:18:12.5 --> 0:18:15.1
+About 47% of them are running over Tor.
+
+0:18:15.3 --> 0:18:20.9
+The network has been up about 99.98% of the time since January 2009.
+
+0:18:21.2 --> 0:18:24.4
+The last real incident was a six-hour hiccup in 2014.
+
+0:18:25.1 --> 0:18:29.9
+Meanwhile, Fedwire, the backbone of the US dollar, closes on weekends and federal holidays.
+
+0:18:30.1 --> 0:18:32.9
+Your bank app goes down for scheduled maintenance.
+
+0:18:33.3 --> 0:18:36.5
+Bitcoin has never had a bank holiday, not once.
+
+0:18:36.8 --> 0:18:38.9
+It's decentralized, but always current.
+
+0:18:39.2 --> 0:18:41.5
+Every node has all the data all the time.
+
+0:18:41.8 --> 0:18:44.5
+And because there's no center, there is no bouncer.
+
+0:18:44.9 --> 0:18:47.3
+No one can kick you off this monetary network.
+
+0:18:47.3 --> 0:18:51.6
+The World Bank counts 1.3 billion adults with no bank accounts.
+
+0:18:51.7 --> 0:18:54.0
+About 900 million of them own a phone.
+
+0:18:54.4 --> 0:18:55.0
+Think about that.
+
+0:18:55.2 --> 0:18:59.1
+The protocol doesn't know your race, your gender, your passport, your credit score,
+
+0:18:59.2 --> 0:18:59.9
+your location.
+
+0:18:59.9 --> 0:19:04.5
+it only knows whether the signature you use is valid, and that's enough.
+
+0:19:05.0 --> 0:19:10.3
+Race or whatever doesn't exist on the internet, and Bitcoin is the first money that takes that seriously.
+
+0:19:10.7 --> 0:19:16.2
+The exchanges still check your passport, by the way, which is exactly why you should hold your own keys.
+
+0:19:16.6 --> 0:19:20.2
+Another great aspect of Bitcoin is that holders cannot change the rules.
+
+0:19:20.6 --> 0:19:25.6
+Nobody, however big you are, whether you are a US Bitcoin ETF or Michael Saylor's Strategy,
+
+0:19:25.6 --> 0:19:29.9
+can move the 21 million cap without coming to consensus with the nodes.
+
+0:19:30.2 --> 0:19:30.8
+And they won't.
+
+0:19:31.1 --> 0:19:34.4
+Concentration at the ownership layer is possible to a degree.
+
+0:19:34.6 --> 0:19:37.0
+I mean, anyone can adopt Bitcoin at any time.
+
+0:19:37.0 --> 0:19:41.8
+But neutrality at the rule layer is set and the ruler stays put.
+
+0:19:42.4 --> 0:19:43.0
+Property 8.
+
+0:19:43.2 --> 0:19:45.0
+It is nobody's promise.
+
+0:19:45.4 --> 0:19:46.7
+This is the capstone.
+
+0:19:47.0 --> 0:19:49.6
+Every unit of fiat money is somebody's liability.
+
+0:19:50.0 --> 0:19:51.8
+Cash is the central bank's liability.
+
+0:19:52.3 --> 0:19:54.5
+Your deposit is your bank's liability.
+
+0:19:54.5 --> 0:19:59.1
+A dollar stablecoin is the issuer's liability and the issuer can freeze it.
+
+0:19:59.2 --> 0:20:00.8
+All of this is a promise.
+
+0:20:01.3 --> 0:20:06.2
+And a promise has a counterparty and a counterparty can fail or drift or change his mind.
+
+0:20:06.5 --> 0:20:08.8
+That is the drifting kilogram all over again.
+
+0:20:09.0 --> 0:20:12.9
+You cannot define a standard with something that can be revised.
+
+0:20:13.2 --> 0:20:16.1
+Bitcoin is an asset with no liability attached.
+
+0:20:16.3 --> 0:20:18.4
+Like gold, it is nobody's promise.
+
+0:20:18.8 --> 0:20:23.5
+But unlike gold, it doesn't need a vault, a custodian or a shipping company to move.
+
+0:20:23.5 --> 0:20:27.8
+For the first time ever, the digital world has something that is nobody's debt.
+
+0:20:28.2 --> 0:20:30.0
+And that's not a financial detail.
+
+0:20:30.1 --> 0:20:32.0
+That's the definition of a standard.
+
+0:20:32.5 --> 0:20:36.2
+Now, some people might say, Bram, the machines are paying in dollars.
+
+0:20:36.7 --> 0:20:37.2
+And you're right.
+
+0:20:37.5 --> 0:20:40.7
+Stablecoin supply is sitting at around $290 billion.
+
+0:20:41.3 --> 0:20:44.7
+The GENIUS Act became US law in July 2025.
+
+0:20:45.3 --> 0:20:49.7
+X402, the protocol most agents use to pay for things, runs mostly on USDC.
+
+0:20:49.7 --> 0:20:55.2
+and it's now got a foundation behind it with Visa, Mastercard, Stripe, Google, AWS, and Cloudflare.
+
+0:20:55.4 --> 0:21:01.6
+If you look at what AI agents actually spend today, it is dollars. Fine, dollars are the medium.
+
+0:21:01.8 --> 0:21:07.3
+However, they are not and cannot be the measure. A stablecoin is a political currency with a
+
+0:21:07.3 --> 0:21:12.6
+crypto wrapper. It is a map of a vault, an abstraction. Same thing as tokenized gold,
+
+0:21:12.6 --> 0:21:18.7
+except this vault holds treasury bills. The data isn't the asset. The data is a claim on an asset
+
+0:21:18.7 --> 0:21:24.8
+that's somewhere else behind a door you can't open or verify. It carries every property of the
+
+0:21:24.8 --> 0:21:30.2
+dollar, including the drift and the counterparty, and dresses it up in Bitcoin's clothes. It's
+
+0:21:30.2 --> 0:21:35.4
+somebody's promise with a better user interface. It's a drifting kilogram that moves faster.
+
+0:21:35.9 --> 0:21:40.2
+And here's the history lesson. Under Bretton Woods, the whole world settled in dollars.
+
+0:21:40.5 --> 0:21:45.5
+The dollar was the medium, but underneath the dollar there was gold. Gold was the measure.
+
+0:21:45.5 --> 0:21:56.4
+The dollar was convenient, gold was fixed, and the system worked right until 1971 when they pulled the measure out from under the medium and the drift began that day.
+
+0:21:56.8 --> 0:22:05.2
+The agentic economy needs its gold layer, something underneath the stablecoins that doesn't drift, that nobody issues, that every machine can verify.
+
+0:22:05.2 --> 0:22:10.7
+And infinite productivity needs a fixed ruler more than finite productivity ever did.
+
+0:22:10.8 --> 0:22:16.0
+Because when output goes to infinity, a moving measure unit hides everything.
+
+0:22:16.4 --> 0:22:18.8
+Yes, Bitcoin's price is volatile right now.
+
+0:22:19.1 --> 0:22:23.0
+The world is still figuring out what this thing is and what it is worth.
+
+0:22:23.3 --> 0:22:25.0
+That is the monetization phase.
+
+0:22:25.1 --> 0:22:28.3
+And it doesn't change the eight properties for a single second.
+
+0:22:28.7 --> 0:22:30.1
+Bitcoin doesn't inflate.
+
+0:22:30.3 --> 0:22:32.4
+Everything else is losing value.
+
+0:22:32.4 --> 0:22:35.3
+Now, let's go back to the question I opened with.
+
+0:22:35.6 --> 0:22:38.8
+What has value in a world where everything can be copied?
+
+0:22:39.2 --> 0:22:42.1
+The answer is whatever can't be copied.
+
+0:22:42.5 --> 0:22:47.3
+Kevin Kelly saw this in 2008, way before anybody was talking about AI agents.
+
+0:22:47.6 --> 0:22:52.4
+When copies are super abundant, the stuff that can't be copied becomes scarce and valuable.
+
+0:22:52.7 --> 0:22:58.1
+AI agents can copy text images, code, voices, strategies, entire companies can be reverse
+
+0:22:58.1 --> 0:22:58.5
+engineered.
+
+0:22:58.8 --> 0:23:01.9
+They cannot copy energy and they cannot copy time.
+
+0:23:01.9 --> 0:23:12.8
+Bitcoin is the uncopyable, too, locked into a unit that can be owned by one key, moved anywhere, used and audited by anyone, banned by no one, and owed by nobody.
+
+0:23:13.1 --> 0:23:16.2
+That is not a product that lives in the digital world.
+
+0:23:16.3 --> 0:23:18.6
+That's a property of the digital world.
+
+0:23:19.0 --> 0:23:22.9
+The machines are about to produce more than any civilization in history.
+
+0:23:23.2 --> 0:23:24.7
+Someone has to hold the ruler.
+
+0:23:25.0 --> 0:23:27.6
+It should be the ruler that doesn't change.
+
+0:23:28.0 --> 0:23:29.8
+Now go on, study Bitcoin.
+
+0:23:30.0 --> 0:23:31.6
+I hope you enjoyed this episode.
+
+0:23:31.6 --> 0:23:33.9
+If you did, you can click here to find more.
+
+0:23:34.1 --> 0:23:38.5
+Just like it and click here to find all Bitcoin for Millennials podcast episodes.
+
+0:23:39.0 --> 0:23:43.6
+Also, if you want to help me shine a light on the message of Bitcoin, please like this
+
+0:23:43.6 --> 0:23:46.0
+video and subscribe to stay connected.
+
+0:23:46.4 --> 0:23:48.0
+I hope to see you for a next episode.
+
+0:23:48.4 --> 0:23:48.6
+Bye.
