@@ -1,0 +1,2867 @@
+0:00:00.0 --> 0:00:30.0
+Many of us got into Bitcoin to escape Wall Street. Now Wall Street is starting to build on Bitcoin. Jeff Walton is back on Bitcoin for Millennials. At Strive, they're turning Bitcoin into financial products that pay daily income, attracting capital that would otherwise never buy Bitcoin. And Jeff believes these Bitcoin balance sheets could eventually become the shock absorbers of the entire financial system. But if Bitcoin ends up powering the very system we wanted to escape, did we actually win or did we get acquired?
+
+0:00:30.0 --> 0:00:30.8
+Let's talk about it.
+
+0:00:31.1 --> 0:00:34.1
+If you're enjoying my content, it would mean a lot to me if you could subscribe to the
+
+0:00:34.1 --> 0:00:36.7
+channel and like my video to support my journey.
+
+0:00:36.9 --> 0:00:37.3
+Thanks a lot.
+
+0:00:37.6 --> 0:00:39.9
+Now let's dive in to this episode.
+
+0:00:41.8 --> 0:00:44.4
+All right, Jeff Walton, welcome back to Bitcoin for Millennials.
+
+0:00:45.2 --> 0:00:45.7
+Thank you.
+
+0:00:45.8 --> 0:00:46.4
+Thanks for having me.
+
+0:00:46.8 --> 0:00:47.5
+Excited to be back.
+
+0:00:48.0 --> 0:00:49.9
+I like hanging out and chatting with you, man.
+
+0:00:50.0 --> 0:00:50.4
+This is good.
+
+0:00:51.2 --> 0:00:52.0
+Me too, for sure.
+
+0:00:52.0 --> 0:00:57.6
+I mean, the last time we recorded, I think, is a masterclass on the overall Bitcoin thesis
+
+0:00:57.6 --> 0:01:00.9
+and specifically what Strive is doing, but also your backstory.
+
+0:01:00.9 --> 0:01:05.1
+And especially interesting for people that don't really have a financial background.
+
+0:01:05.3 --> 0:01:08.8
+I think everything we laid out there is playing out.
+
+0:01:09.0 --> 0:01:11.1
+The underlying Bitcoin thesis is still the same.
+
+0:01:11.3 --> 0:01:16.9
+This is what I'm trying to tell people when, you know, they're talking about companies acquiring Bitcoin, etc.
+
+0:01:17.0 --> 0:01:22.9
+I'm just saying like, yeah, it's the same thesis, but they're doing it in a different way.
+
+0:01:23.0 --> 0:01:27.3
+And so I'll link to that episode in the description so people can watch it.
+
+0:01:27.3 --> 0:01:31.4
+But in this conversation, I kind of want to explore more, you know, some philosophical topics a bit deeper.
+
+0:01:31.4 --> 0:01:35.4
+and understand, obviously, why the bewilderment will intensify.
+
+0:01:35.6 --> 0:01:37.2
+This is something you've been talking about.
+
+0:01:37.4 --> 0:01:37.8
+It will happen.
+
+0:01:38.1 --> 0:01:39.5
+Yeah, it's happening right now.
+
+0:01:40.0 --> 0:01:40.6
+Yeah, for sure.
+
+0:01:40.7 --> 0:01:43.0
+Maybe just to start, what I really enjoyed
+
+0:01:43.0 --> 0:01:45.0
+and something you've been doing for a longer time is
+
+0:01:45.0 --> 0:01:49.5
+you're not only tracking, you know, Strives market cap
+
+0:01:49.5 --> 0:01:53.1
+among other public companies that are stacking Bitcoin.
+
+0:01:54.2 --> 0:01:57.1
+As of mid-October, Strives is at number four
+
+0:01:57.1 --> 0:01:59.8
+with about 36,000 Bitcoin.
+
+0:01:59.8 --> 0:02:06.8
+But you've also been tracking, you know, it jumping, you know, dozens or hundreds of spots in a broader market cap leaderboard.
+
+0:02:07.0 --> 0:02:08.2
+And I kind of wanted to start there.
+
+0:02:08.3 --> 0:02:12.8
+Like, why, what does that ranking movement actually mean?
+
+0:02:12.8 --> 0:02:15.4
+And why do you spend time watching it?
+
+0:02:15.5 --> 0:02:21.0
+And maybe we can, you also have some examples of the comparisons you've made from the companies.
+
+0:02:21.0 --> 0:02:29.4
+Yeah. So we are paying very close attention to how our company is trading relative to other
+
+0:02:29.4 --> 0:02:34.7
+companies that exist in public capital markets. What we're interested in, and we've got one of
+
+0:02:34.7 --> 0:02:39.9
+our analysts, Jackson Fairbanks, he's been posting this nearly every single day, how our company has
+
+0:02:39.9 --> 0:02:44.7
+been moving on a ranking basis and also the daily liquidity. And one thing that we're tracking is
+
+0:02:44.7 --> 0:02:50.6
+on a ranking basis, where do we rank relative to other publicly traded companies, but also where
+
+0:02:50.6 --> 0:02:56.7
+does our volume rank relative to other publicly traded companies? And I think that's the biggest
+
+0:02:56.7 --> 0:03:03.3
+signal in that analysis that we're showing is that the volume of our common stock is trading
+
+0:03:03.3 --> 0:03:10.4
+significantly higher on a ranking basis relative to our market cap. So I think that's a pretty
+
+0:03:10.4 --> 0:03:20.2
+good indication of just a broad market interest in trading around our common stock or our equity.
+
+0:03:20.2 --> 0:03:25.8
+And I think that's an interesting component. Another interesting component is the fact that
+
+0:03:25.8 --> 0:03:35.0
+we have been issuing equity and every time we issue equity, if the price of the equity were
+
+0:03:35.0 --> 0:03:40.2
+to stay the same week over week, our market cap, when we launch it or when we announce an 8K the
+
+0:03:40.2 --> 0:03:45.1
+next week, the following week, our market cap is theoretically higher, right? It's larger.
+
+0:03:45.4 --> 0:03:50.5
+And it could be just a little bit larger. And one of the things that we're interested in tracking
+
+0:03:50.5 --> 0:04:00.5
+or trying to follow is how that relationship plays into ETFs, specifically market cap weighted
+
+0:04:00.5 --> 0:04:08.8
+passively managed ETFs. So as a company grows in market cap in a passively managed ETF,
+
+0:04:09.5 --> 0:04:16.0
+its weight in that ETF gets larger. So it's relative cash flow that comes into that passively
+
+0:04:16.0 --> 0:04:24.4
+managed ETF, theoretically, the dollars associated with that would come in the door to buy the ETF
+
+0:04:24.4 --> 0:04:29.6
+would be weighted, our company would theoretically be weighted higher if our market cap is growing.
+
+0:04:30.6 --> 0:04:38.1
+So I think that has a pretty fundamental impact on our growth potential into the future. This is a
+
+0:04:38.1 --> 0:04:43.8
+relatively novel type structure. Many companies historically have been really focused on buybacks,
+
+0:04:43.8 --> 0:04:48.8
+like buying back equity, which I think does the reverse pressure in the other direction
+
+0:04:48.8 --> 0:04:55.9
+from an ETF perspective, despite, you know, change in share price and market cap. So it's
+
+0:04:55.9 --> 0:04:59.5
+just one thing that we're watching and we're watching very closely and then watching the
+
+0:04:59.5 --> 0:05:07.5
+trading volume too. On average, I think the spread between our volume rank and our market cap rank
+
+0:05:07.5 --> 0:05:13.2
+over the last month has been around, I want to say around 700 to 900 companies. Basically,
+
+0:05:13.8 --> 0:05:20.2
+our volume is outkicking or outpacing the relative market cap.
+
+0:05:20.7 --> 0:05:24.7
+So, yeah, I think what we've created and what we've designed
+
+0:05:24.7 --> 0:05:30.8
+is a very interesting security that the market likes to trade.
+
+0:05:31.6 --> 0:05:34.8
+And whether that be retail investors or institutional investors,
+
+0:05:34.8 --> 0:05:38.9
+and they're able to take a directional position on Bitcoin
+
+0:05:38.9 --> 0:05:43.0
+or leverage or take a leveraged hedge position directionally,
+
+0:05:43.0 --> 0:05:47.8
+one direction on a common equity and not necessarily Bitcoin.
+
+0:05:48.0 --> 0:05:49.5
+And we found this over time.
+
+0:05:50.1 --> 0:05:56.6
+We've seen the options market has grown significantly on our common stock and the trading volumes
+
+0:05:56.6 --> 0:05:58.6
+have continued to grow as we are scaling.
+
+0:06:01.0 --> 0:06:05.4
+Bitcoin in self-custody is the revolution, but as we've recently seen with the COLDCARD
+
+0:06:05.4 --> 0:06:09.9
+exploit, you could have done everything right and still fall victim to faulty software.
+
+0:06:09.9 --> 0:06:15.3
+When I realized I never had the proper setup, even though I thought I had, I knew I
+
+0:06:15.3 --> 0:06:19.8
+needed help and that's how I found The Bitcoin Way. Their security experts taught me how to
+
+0:06:19.8 --> 0:06:23.9
+self-custody my Bitcoin the right way with air-gapped wallets, backups, running a node,
+
+0:06:24.2 --> 0:06:29.2
+the full architecture. None of their customers were affected by the COLDCARD exploit because
+
+0:06:29.2 --> 0:06:35.1
+they had the proper setup. Bitcoin is way less stressful when it's not a solo mission. That's
+
+0:06:35.1 --> 0:06:40.7
+why I partner with The Bitcoin Way aiming to help 1,000 people get a 100% self-custody setup
+
+0:06:40.7 --> 0:06:43.6
+so they can enjoy the same sovereignty as I do.
+
+0:06:44.0 --> 0:06:49.6
+You can book a free intro call today with The Bitcoin Way team at thebitcoinway.com slash Bram.
+
+0:06:49.8 --> 0:06:54.6
+You'll end up with a bulletproof setup, more skills, and a lot more confidence.
+
+0:06:54.7 --> 0:06:57.4
+That's thebitcoinway.com slash Bram.
+
+0:06:59.4 --> 0:07:03.2
+Most people think buying Bitcoin with a DCA strategy means one thing.
+
+0:07:03.6 --> 0:07:05.6
+Same amount, same interval, forever.
+
+0:07:06.2 --> 0:07:07.8
+Invity takes a different approach.
+
+0:07:07.8 --> 0:07:17.0
+They have four automated Bitcoin strategies, ranging from simple set-and-forget DCA to strategies that adjust how much you buy depending on longer-term market conditions.
+
+0:07:17.2 --> 0:07:23.8
+And if you want to be more aggressive, their Turbo Buy feature adds 60% extra buying power to every recurring purchase.
+
+0:07:24.2 --> 0:07:32.9
+Their flagship strategy, Turbo Buy+, combines that extra buying power with dynamic buying, buying more when Bitcoin is cheaper and less when it's overheated.
+
+0:07:32.9 --> 0:07:38.6
+so instead of forcing everyone into the same dca strategy you can choose how you want to stack if
+
+0:07:38.6 --> 0:07:44.0
+you're new to Invity download it through my link below use code Bram that's B-R-A-M and earn up to
+
+0:07:44.0 --> 0:07:51.9
+50 euros in bitcoin across your first 10 recurring buys now have fun stacking those sats yeah great
+
+0:07:51.9 --> 0:07:57.3
+answer because this is what i really want to talk about in this conversation like uncover a bit more
+
+0:07:57.3 --> 0:08:02.3
+like what is the function of a company like Strive and obviously also Strategy and there's other
+
+0:08:02.3 --> 0:08:08.7
+Bitcoin treasury companies, although I think some of them are in a different category than
+
+0:08:08.7 --> 0:08:15.2
+what you are doing. But for me, you know, the simplified non-financial background summary
+
+0:08:15.2 --> 0:08:22.2
+is that, yeah, you have the same thesis as any individual has, right? Like Bitcoin is the best
+
+0:08:22.2 --> 0:08:32.0
+monetary asset to ever exist. It's a once in a lifetime discovery. And if you understand that,
+
+0:08:32.0 --> 0:08:37.6
+you would want to own as much of it as possible so what are all the different ways that you can
+
+0:08:37.6 --> 0:08:43.8
+acquire bitcoin but i think in the role of how you guys are doing it and also why you're comparing
+
+0:08:43.8 --> 0:08:49.8
+right i think you're kind of showing a few different things not only um so for example one
+
+0:08:49.8 --> 0:08:55.5
+i think recently you shared like you know you increased your bitcoin like eight percent in a
+
+0:08:55.5 --> 0:09:00.7
+week uh recently i think it was even higher right and i tweeted out like which other company uh
+
+0:09:00.7 --> 0:09:03.5
+increases their liquid assets
+
+0:09:03.5 --> 0:09:06.2
+between 8% and 12% a week.
+
+0:09:06.6 --> 0:09:08.2
+And I think something like that, for example,
+
+0:09:08.3 --> 0:09:11.7
+is something that people don't necessarily understand.
+
+0:09:12.8 --> 0:09:16.7
+That is why you are comparing it to other companies,
+
+0:09:17.0 --> 0:09:19.1
+I think, but let me know if I'm wrong.
+
+0:09:19.1 --> 0:09:22.6
+And then compare to the actual interest in the company.
+
+0:09:22.9 --> 0:09:26.0
+So there's a lot of companies that are in index funds
+
+0:09:26.0 --> 0:09:28.0
+that get passively invested into.
+
+0:09:28.0 --> 0:09:35.3
+So, you know, there's flow of money into their equity, but it doesn't really say anything about their actual performance, right?
+
+0:09:35.4 --> 0:09:43.6
+So I think there's a few things converging there where you're not only showing like Bitcoin is obviously a liquid financial asset, right?
+
+0:09:43.9 --> 0:09:48.6
+But on the other side, you're also kind of exposing like what is the value of these other companies?
+
+0:09:48.6 --> 0:09:58.8
+Like what are they doing to deserve a certain inflow of funds into their stock?
+
+0:09:58.8 --> 0:10:05.0
+So I think this is what the asymmetric opportunity of Bitcoin is in general.
+
+0:10:05.5 --> 0:10:11.0
+But also, you know, if you want to invest next to saving in Bitcoin, which I always need
+
+0:10:11.0 --> 0:10:15.3
+and want to explicitly say, Strive is the only company I'm actually invested in.
+
+0:10:15.5 --> 0:10:19.3
+It's a very small percentage of everything I have, you know, no financial advice and
+
+0:10:19.3 --> 0:10:21.6
+all of this stuff, you know, not a sponsored video.
+
+0:10:21.7 --> 0:10:23.5
+You know, I think it's so stupid.
+
+0:10:23.7 --> 0:10:24.7
+We have to say all of these things.
+
+0:10:24.7 --> 0:10:30.0
+But I'm just really interested in what you guys are doing.
+
+0:10:30.2 --> 0:10:38.8
+And again, like how it is comparing and kind of exposing also why other companies are worth what they are worth.
+
+0:10:39.1 --> 0:10:46.9
+Right. And are they actually performing compared to the market cap and flows of money?
+
+0:10:47.6 --> 0:10:51.2
+So I want to hit on just a couple of things real quick and liquidity being one of them.
+
+0:10:51.2 --> 0:10:55.9
+Like why is liquidity important? And think about like why liquidity exists.
+
+0:10:55.9 --> 0:10:59.3
+and maybe dive into a little bit of the history of like the equity market, because it's pretty
+
+0:10:59.3 --> 0:11:04.7
+fascinating. Um, that, and I talked about this on True North last week or, or one of the last
+
+0:11:04.7 --> 0:11:10.1
+podcasts I was on, there's this really fascinating book, uh, called flash boys. That was called
+
+0:11:10.1 --> 0:11:17.8
+flash boys on, uh, it was written by Michael Lewis and it talks about, um, the advancement
+
+0:11:17.8 --> 0:11:24.7
+of high frequency trading in the equity market. And so the equity market, it used, and I love the,
+
+0:11:24.7 --> 0:11:30.6
+I love the history of equities. Like they started in Amsterdam in the 1600s and it was literally
+
+0:11:30.6 --> 0:11:34.2
+just a place where like some of the rich people got together and they traded pieces of paper
+
+0:11:34.2 --> 0:11:39.6
+and that was it. And as computers hit the scene, everything started to move faster,
+
+0:11:40.0 --> 0:11:47.0
+like a lot, a lot faster. And so we saw volume start to pick up. And the equity market,
+
+0:11:47.3 --> 0:11:53.2
+as computers got faster and faster, we started to see certain names picked up a lot of liquidity
+
+0:11:53.2 --> 0:12:00.3
+and volume started to grow. And then there became a battle and a fight to be as close as possible to
+
+0:12:00.3 --> 0:12:06.8
+the New York Stock Exchange because how the internet worked, if you got information a split
+
+0:12:06.8 --> 0:12:11.8
+second sooner than somebody else, you can make a trading decision. You can basically, you should,
+
+0:12:12.0 --> 0:12:18.0
+you could catch the fact that a bid is coming in for a certain stock on fiber and you could go buy
+
+0:12:18.0 --> 0:12:23.0
+the stock before that bid actually got to the New York Stock Exchange. And then you can deliver it
+
+0:12:23.0 --> 0:12:28.5
+to them for a fraction of a penny. And you could do that hundreds of thousands of times a day.
+
+0:12:28.8 --> 0:12:33.1
+And businesses were literally designed and built to do that. So like there are some companies out
+
+0:12:33.1 --> 0:12:40.1
+there, you can look them up. I mean, Jane Street, Susquehanna, HRT, Hudson River Trading. And those
+
+0:12:40.1 --> 0:12:44.8
+companies were designed to effectively be market makers and facilitate liquidity in the market.
+
+0:12:44.8 --> 0:12:53.6
+Okay, so that exists. And now enter Bitcoin 2009, you've got a, and the development of this,
+
+0:12:53.7 --> 0:12:59.0
+you've got an instrument that now trades 24-7, 365, and it's got size, it's got scale,
+
+0:12:59.2 --> 0:13:03.9
+it's got liquidity, and it could be used as a really deep capital pool. And so that's provided
+
+0:13:03.9 --> 0:13:08.6
+something that traditionally the equity markets has never had, like an instrument that has traded
+
+0:13:08.6 --> 0:13:15.0
+deep liquidity over the weekend because different jurisdictions like China, Asia, Europe,
+
+0:13:15.4 --> 0:13:21.5
+anybody could buy this asset on any day. And that's created a new interaction between the
+
+0:13:21.5 --> 0:13:26.2
+equity market and effectively like the crypto market. And Bitcoin has been the leader in that
+
+0:13:26.2 --> 0:13:31.5
+being the biggest, the largest, the deepest liquidity. And now that we've got a publicly
+
+0:13:31.5 --> 0:13:37.4
+traded equity, we got a publicly traded equity that's balance sheet is designed around Bitcoin.
+
+0:13:37.4 --> 0:13:41.0
+and we've created perpetual leverage against that underlying Bitcoin,
+
+0:13:42.1 --> 0:13:47.3
+you've now created a perpetually levered instrument, right?
+
+0:13:47.4 --> 0:13:49.0
+It's levered forever.
+
+0:13:49.8 --> 0:13:53.9
+There is no duration on it and being our common stock.
+
+0:13:53.9 --> 0:13:57.3
+And that now becomes something interesting to trade
+
+0:13:57.3 --> 0:13:58.8
+relative to all the other markets.
+
+0:13:59.1 --> 0:14:01.1
+You can trade it relative to other equities.
+
+0:14:01.5 --> 0:14:03.9
+And we've seen this happen in the derivatives market.
+
+0:14:03.9 --> 0:14:14.9
+Like that liquidity, we've effectively transformed additional new liquidity pool surrounding Bitcoin that trades around Bitcoin.
+
+0:14:15.4 --> 0:14:16.3
+And that's hedging.
+
+0:14:17.0 --> 0:14:18.3
+It goes in both directions.
+
+0:14:19.3 --> 0:14:21.6
+One question, is this similar for Seda?
+
+0:14:21.8 --> 0:14:30.0
+So I don't know if it was you or Matt who I heard say something and then it kind of clicked for me.
+
+0:14:30.0 --> 0:14:37.6
+it's kind of like this peg around 100 is again this is a simpleton explainer right it's like
+
+0:14:37.6 --> 0:14:44.8
+the invention of a new of a game for traders that want to trade the you know the liquidity or like
+
+0:14:44.8 --> 0:14:50.4
+the volatility around that 100 right so you're basically saying like hey there's a new game in
+
+0:14:50.4 --> 0:14:57.0
+town and you can play this and you as Strive are facilitating this game and every time it is above
+
+0:14:57.0 --> 0:15:02.0
+a hundred right you may you know you make sure you you issue new shares you make sure it goes
+
+0:15:02.0 --> 0:15:07.1
+down back to a hundred so this game is being played and these people don't really care about
+
+0:15:07.1 --> 0:15:14.4
+bitcoin or the return or you know the yield that you're offering you're just providing a liquidity
+
+0:15:14.4 --> 0:15:22.8
+game a new one yes um with also i would call it a venue oh that's bad yeah okay i mean it's like a
+
+0:15:22.8 --> 0:15:29.9
+playing a game. It's like, it's a, it's a venue. And the, so where I was going with this is like
+
+0:15:29.9 --> 0:15:34.9
+the equity market evolved like super fast because like equities are all perpetuals, right? They're
+
+0:15:34.9 --> 0:15:42.2
+companies, the company exposure into the future. And really a corporation is, or a publicly traded
+
+0:15:42.2 --> 0:15:49.2
+equity is a call option on the assets of the company. And whether that be cashflow assets or
+
+0:15:49.2 --> 0:15:54.6
+actual assets, real estate assets, whatever. Now, what becomes really interesting and
+
+0:15:54.6 --> 0:15:59.1
+the really big innovation with what we've done with Perpetual Preferred Equity,
+
+0:15:59.7 --> 0:16:06.4
+yes, it's equity, but it's designed to be very similar to debt. Perpetual Preferred Equity can
+
+0:16:06.4 --> 0:16:11.8
+be designed in many different ways. It can be designed to be basically equity. It's got a
+
+0:16:11.8 --> 0:16:17.9
+spectrum, right? It could be basically equity or as close to debt as possible without actually
+
+0:16:17.9 --> 0:16:21.3
+being debt. You can have a lot of covenants and investor protections that make it look very
+
+0:16:21.3 --> 0:16:28.7
+similar to debt. And what we've seen just recently, especially since we've launched
+
+0:16:28.7 --> 0:16:38.0
+the daily dividend, it's fundamentally changed and compressed credit underwriting length.
+
+0:16:39.4 --> 0:16:44.1
+So historically, if you were a credit underwriter, you would have to under, like if I were to go
+
+0:16:44.1 --> 0:16:51.1
+underwrite Ford bonds or Boeing bonds. I would have to go look, I would go look at their financials.
+
+0:16:51.2 --> 0:16:54.6
+So they would come out to market and they would say, Hey, I want to issue a hundred million
+
+0:16:54.6 --> 0:16:59.4
+dollars of bonds for Boeing. And they would come out with their financials and they would say,
+
+0:16:59.4 --> 0:17:03.9
+here's our financials at the end of the quarter. And the financials at the end of the quarter are
+
+0:17:03.9 --> 0:17:10.6
+already six months stale or not. There's six weeks stale. So you get a snapshot of the company
+
+0:17:10.6 --> 0:17:17.1
+six weeks late. And the business is like, you have no idea what's happening in between every
+
+0:17:17.1 --> 0:17:23.1
+quarter. Like each quarter's like other stuff can happen, right? Like I think Boeing got in a huge
+
+0:17:23.1 --> 0:17:30.5
+lawsuit and somebody got murdered and it was like a whole, it was a whole thing. What I'm getting
+
+0:17:30.5 --> 0:17:39.0
+at is by having a single daily dividend, you take the underwriting timeline and you compress it from
+
+0:17:39.0 --> 0:17:44.2
+instead of it being a quarter or a month or a year, you compress it to a single day.
+
+0:17:45.8 --> 0:17:55.1
+So like imagine getting your newspaper once a quarter versus X. Like what's more efficient,
+
+0:17:55.7 --> 0:18:05.1
+getting your news daily on a stream or getting your news once a quarter? And that changes
+
+0:18:05.1 --> 0:18:11.8
+and attracts trading algorithms, trading computers, things that are interested in
+
+0:18:11.8 --> 0:18:17.7
+operating, it provides a new venue for trading around this ecosystem. And it's a different
+
+0:18:17.7 --> 0:18:23.0
+structure, right? Like it's a different risk profile. Our common stock is a perpetually
+
+0:18:23.0 --> 0:18:28.7
+leveraged exposure of the underlying Bitcoin. And then the credit, SATA and SATS are credit
+
+0:18:28.7 --> 0:18:36.7
+versions of the underlying Bitcoin. It's got lower volatility, but it's a different risk return
+
+0:18:36.7 --> 0:18:44.9
+profile. So we've seen significant liquidity in these credit instruments. Strategies seen it
+
+0:18:44.9 --> 0:18:50.0
+across their ecosystem as well. And I think as they all move to daily dividends, right? Strategies
+
+0:18:50.0 --> 0:18:54.2
+trying to move to daily dividends with their entire ecosystem. As they move those instruments
+
+0:18:54.2 --> 0:18:59.7
+to daily, I think they will see an explosion of volume because it provides a new trading venue
+
+0:18:59.7 --> 0:19:07.2
+for things to trade in between each other. Like you will see people go from SATA to Bitcoin to
+
+0:19:07.2 --> 0:19:14.9
+ASST to MSTR to like this whole, you know, dynamic ecosystem of like equilibrium of like,
+
+0:19:15.0 --> 0:19:19.1
+what is the market saying that the yield should be relative to each other? And they'll all be
+
+0:19:19.1 --> 0:19:23.4
+trading back and forth between each other. I think that's a huge innovation because you think about
+
+0:19:23.4 --> 0:19:29.3
+like your access to the capital markets or your ability to issue new stock is a function of how
+
+0:19:29.3 --> 0:19:34.7
+much these instruments trade. That's why we're hyper laser focused on building liquidity in this
+
+0:19:34.7 --> 0:19:40.3
+environment because our ability to raise capital is a function of you know how much much trading
+
+0:19:40.3 --> 0:19:44.8
+happens on the security how much trading happens on the perpetual preferred equity how much trading
+
+0:19:44.8 --> 0:19:51.0
+happens on the equity and that's why we're hyper laser focused on that yeah also here i think a
+
+0:19:51.0 --> 0:19:56.5
+few things come together i also feel like this there are you know there we'll talk about this
+
+0:19:56.5 --> 0:20:01.0
+but some people are like you know institutions getting into bitcoin paper bitcoin blah blah but
+
+0:20:01.0 --> 0:20:10.0
+eventually i think what you are describing is is like a function or a product uh of the fact that
+
+0:20:10.0 --> 0:20:19.5
+the underlying asset is bitcoin right the fact that you can prove daily and along the way share
+
+0:20:19.5 --> 0:20:26.4
+your strategy of how you're going to prove daily that you're still liquid enough to pay the daily
+
+0:20:26.4 --> 0:20:32.5
+dividend is actually only possible because of bitcoin exactly because you can see it it's
+
+0:20:32.5 --> 0:20:36.8
+transparent right exactly you can see our balance sheet yes on our website we're probably one of the
+
+0:20:36.8 --> 0:20:40.5
+most transparent companies on the planet yes and that's the whole point that's the whole point
+
+0:20:40.5 --> 0:20:49.5
+right and i think the boeing example is is really really great um and and also i mean we can go
+
+0:20:49.5 --> 0:20:53.6
+really deep with this i don't know if we want to do that right now but like even like bitcoin is
+
+0:20:53.6 --> 0:21:01.9
+global 24-7 365 right so even if there is a jurisdiction like i don't know like boeing
+
+0:21:01.9 --> 0:21:06.4
+cannot land in thailand anymore or whatever like we don't we don't you know the risk is too high
+
+0:21:06.4 --> 0:21:11.8
+of a boeing crash in thailand i'm just you know saying a random thing like what is the impact on
+
+0:21:11.8 --> 0:21:19.6
+a boeing bond because of that right right but when you look at the properties of of of bitcoin
+
+0:21:19.6 --> 0:21:25.2
+something like that is just highly highly unlikely it is already the most transparent
+
+0:21:25.2 --> 0:21:32.5
+most liquid and most traded financial asset in the world right so the fact that you're
+
+0:21:32.5 --> 0:21:41.1
+building on on top of that i think permeates true to the the products that you that you offer and i
+
+0:21:41.1 --> 0:21:48.0
+think that actually goes to show or that actually also will show when you know there will be a
+
+0:21:48.0 --> 0:21:53.6
+company that has bitcoin on its balance sheet and you know plays fiat games or you know 2008 gfc
+
+0:21:53.6 --> 0:22:00.0
+type games they will blow up like you either have the coins or or you don't right yeah and i think
+
+0:22:00.0 --> 0:22:04.4
+that is something that is kind of like under discussed in this general discussion around you
+
+0:22:04.4 --> 0:22:10.4
+know companies buying bitcoin paper bitcoin etc like try to play the gfc games on top of bitcoin
+
+0:22:10.4 --> 0:22:16.8
+you know if you think about all the um what was it like cdo's and or like um what's called like
+
+0:22:16.8 --> 0:22:24.9
+the mortgage backed uh stuff like you cannot even abstract that far away with bitcoin because you
+
+0:22:24.9 --> 0:22:32.4
+will be called way earlier at least that's that's my idea there's uh so a core bitcoiner philosophy
+
+0:22:32.4 --> 0:22:41.4
+is don't trust verify right and and and this is something we've been kind of leaning into here is
+
+0:22:41.4 --> 0:22:48.0
+that there is there's trust everywhere in the world right like uh you know for example if you're
+
+0:22:48.0 --> 0:22:52.8
+riding your bike on the street, you trust that somebody is going to stop at the stop sign,
+
+0:22:52.8 --> 0:22:58.9
+right? You trust, you like trust it. That's a, that's a protocol of society. Like,
+
+0:22:59.0 --> 0:23:03.6
+and this exists in financial markets and it's actually very big in financial markets.
+
+0:23:05.8 --> 0:23:11.4
+Many, like many people that are buying credit are trusting a lot of, a lot of a company,
+
+0:23:11.7 --> 0:23:15.0
+right? If they come out with their financials once a quarter and in the U S they're actually
+
+0:23:15.0 --> 0:23:20.6
+looking to shrink that and only make it two times a year. There's a lot of trust that you're putting
+
+0:23:20.6 --> 0:23:24.6
+into a company that they're, they're truthful and saying exactly what they're saying. And
+
+0:23:24.6 --> 0:23:31.1
+nothing's happening in between like every quarter. So what we've done by coming out with our balance
+
+0:23:31.1 --> 0:23:36.6
+sheet updates very frequently, we're making the cost of trust. Trust has a cost associated with
+
+0:23:36.6 --> 0:23:44.2
+it. We're making it a lot cheaper. We're compressing the cost of trust to, to effectively
+
+0:23:44.2 --> 0:23:51.0
+like what, uh, like a week as opposed to a quarter. Yeah. And if you were, if you're thinking
+
+0:23:51.0 --> 0:23:56.9
+about like, if I had to trust something in the financial ecosystem, like I would want to trust
+
+0:23:56.9 --> 0:24:03.6
+the thing that has the cheapest, the cheapest trust, what is the easiest to trust? And it's
+
+0:24:03.6 --> 0:24:09.9
+something that's transparent frequently. Um, so I think that's something that the, the broad
+
+0:24:09.9 --> 0:24:14.2
+Bitcoin ecosystem kind of misses is that like a lot of the existing financial markets exist on
+
+0:24:14.2 --> 0:24:20.3
+trust and then trust is everywhere yes but also trust that's very hard to verify right it's just
+
+0:24:20.3 --> 0:24:26.6
+like you know this is how it's been since you know since the stock trading was invented in
+
+0:24:26.6 --> 0:24:31.3
+amsterdam like this i can imagine there are certain stuff going on in the stock market that
+
+0:24:31.3 --> 0:24:36.1
+just goes back very long it's just like this is this is how this is the way this is the way it's
+
+0:24:36.1 --> 0:24:39.7
+done it's the way it's always been done this is the way that my parents did it this way my
+
+0:24:39.7 --> 0:24:45.7
+grandparents did it exactly and this is the cool thing about bitcoin i think is that wherever you
+
+0:24:45.7 --> 0:24:51.9
+place bitcoin right i've talked about uh bitcoin mortgages on the on this podcast like same thing
+
+0:24:51.9 --> 0:24:58.7
+like bitcoin is pristine collateral it is when you mix it in with a mortgage the dual collateral
+
+0:24:58.7 --> 0:25:04.7
+for a mortgage is better than uh than you know just a single collateral therefore the risk goes
+
+0:25:04.7 --> 0:25:12.2
+down therefore your interest can go down therefore it is more competitive in the current mortgage
+
+0:25:12.2 --> 0:25:17.4
+market like it's shaking up the mortgage market just like you're shaking up um this part of the
+
+0:25:17.4 --> 0:25:23.8
+financial market and so i think this is really underappreciated um in general by what you were
+
+0:25:23.8 --> 0:25:27.7
+doing or what cj constantinos is doing with people's reserve with the bitcoin back mortgage
+
+0:25:27.7 --> 0:25:34.0
+like it is actually showcasing the functions of bitcoin and i think there's a there's a great
+
+0:25:34.0 --> 0:25:39.4
+example that you recently gave where uh you you i think it was a clip of you you were putting
+
+0:25:39.4 --> 0:25:45.4
+strategies balance sheet next to lloyd's of london right and so lloyd's of london is a 300 year old
+
+0:25:45.4 --> 0:25:50.1
+insurance company you have background in the insurance world right insurance is all about
+
+0:25:50.1 --> 0:25:58.0
+risk taking and mitigating and etc right so this was 300 years yeah and opaque yeah and opaque
+
+0:25:58.5 --> 0:25:59.0
+Yeah, exactly.
+
+0:26:00.3 --> 0:26:03.8
+Yeah, we talked about insurances in the previous conversations.
+
+0:26:04.7 --> 0:26:06.6
+That's a very wild industry, actually,
+
+0:26:06.7 --> 0:26:10.6
+because when you want to get the actual value proposition,
+
+0:26:10.9 --> 0:26:13.2
+when you have a problem, right, and you want it to be fixed,
+
+0:26:14.1 --> 0:26:15.8
+it's still not always fixed, right?
+
+0:26:15.8 --> 0:26:18.5
+But, you know, the insurer already made a ton of money
+
+0:26:18.5 --> 0:26:20.8
+on the premiums and stuff like that.
+
+0:26:20.8 --> 0:26:25.7
+But my point is, like, it was comparing this 300 years
+
+0:26:25.7 --> 0:26:28.6
+of risk-taking versus six years.
+
+0:26:29.3 --> 0:26:33.1
+I will try to put up the sheet if I can find it,
+
+0:26:33.1 --> 0:26:34.8
+or maybe if you have it, you can share it with me.
+
+0:26:34.9 --> 0:26:35.7
+I can put it on the screen.
+
+0:26:35.7 --> 0:26:38.0
+But can you kind of share, you know,
+
+0:26:38.1 --> 0:26:40.5
+as an extension to what we were just talking about,
+
+0:26:41.5 --> 0:26:43.9
+what are you guys actually coming for, right?
+
+0:26:43.9 --> 0:26:47.1
+Because insurance and that risk-taking, you know,
+
+0:26:47.2 --> 0:26:51.1
+it is, I would say, low risk-taking, right?
+
+0:26:51.1 --> 0:26:54.3
+If you are an insurance company, it's somewhat low risk-taking,
+
+0:26:54.4 --> 0:26:56.4
+but you have a product that you offer to the world.
+
+0:26:56.5 --> 0:26:58.5
+People think they need insurance, they give you money,
+
+0:26:58.5 --> 0:27:04.2
+you make money on a pool of money and so on that's basically the business model so yeah what is the
+
+0:27:04.2 --> 0:27:09.8
+significance of what you guys are doing pooling capital eventually from all of these different
+
+0:27:09.8 --> 0:27:15.3
+places with different offerings to then buy bitcoin versus what uh something as traditional
+
+0:27:15.3 --> 0:27:21.2
+Lloyd's of London is is doing yeah I it's a good question really we're a balance sheet company
+
+0:27:21.2 --> 0:27:29.0
+and we have a balance sheet capital asset and that capital asset can be used to take risk.
+
+0:27:29.5 --> 0:27:36.7
+And a majority of the broad financial ecosystem is all about risk taking. I mean, anybody that's
+
+0:27:36.7 --> 0:27:41.2
+investing equity capital in a company, like you're taking risk, you're effectively giving that money
+
+0:27:41.2 --> 0:27:46.4
+to a company and that company is taking that money and going to take risk to build rocket
+
+0:27:46.4 --> 0:27:53.2
+ships and to build data centers and AI or to, um, start a new toothpaste brand or, you know,
+
+0:27:53.2 --> 0:27:58.2
+whatever it, whatever it is, it's all, it's all risk-taking that capital can be used in
+
+0:27:58.2 --> 0:27:59.4
+many different ways.
+
+0:28:00.0 --> 0:28:01.3
+Fomalitesis, I would say.
+
+0:28:01.8 --> 0:28:02.9
+Yeah, yeah, exactly.
+
+0:28:03.2 --> 0:28:09.2
+And, and, um, in, in other, so you've got the equity market, that's a venue.
+
+0:28:09.4 --> 0:28:10.2
+You've got the credit market.
+
+0:28:10.2 --> 0:28:11.0
+That's another venue.
+
+0:28:11.2 --> 0:28:12.5
+You've got the insurance market.
+
+0:28:12.6 --> 0:28:13.2
+That's another venue.
+
+0:28:13.2 --> 0:28:14.1
+We've got the reinsurance market.
+
+0:28:14.2 --> 0:28:14.9
+That's another venue.
+
+0:28:14.9 --> 0:28:20.4
+And in different marketplaces, you use different types of capital. So the equity market, if you're
+
+0:28:20.4 --> 0:28:24.8
+deploying dollars, you're effectively giving dollars to a company and they're transforming
+
+0:28:24.8 --> 0:28:31.0
+it. They're spending it. They're doing something. In the insurance industry, you actually take and
+
+0:28:31.0 --> 0:28:35.6
+you hold those dollars and you're taking risk in the market. They're selling a product, being like
+
+0:28:35.6 --> 0:28:44.0
+a home insurance policy or an auto policy with intentions to indemnify you in the event of a
+
+0:28:44.0 --> 0:28:49.2
+loss and they pool a bunch of capital and they have the mathematics associated with how many
+
+0:28:49.2 --> 0:28:53.3
+people they estimate to burn their house down or to get in a car accident every year. And they
+
+0:28:53.3 --> 0:28:57.3
+estimate that I'm going to pay out a certain amount of losses and I want to make a little
+
+0:28:57.3 --> 0:29:03.2
+bit of margin based on how much loss I anticipate paying off. And that premium, those premium
+
+0:29:03.2 --> 0:29:08.3
+dollars that I get in the door at the beginning, I'm going to earn a float on, or I'm going to earn
+
+0:29:08.3 --> 0:29:14.2
+interest on those assets while I'm waiting for the liabilities to come due. So that's all of
+
+0:29:14.2 --> 0:29:23.7
+these different kind of venues. And then thinking about where we fit in this space is right now we
+
+0:29:23.7 --> 0:29:29.1
+are issuing credit, right? We are issuing credit against our Bitcoin balance sheet. One of the
+
+0:29:29.1 --> 0:29:33.4
+reasons that we're issuing credit against our Bitcoin balance sheet is because it is one of
+
+0:29:33.4 --> 0:29:40.6
+the most efficient ways at the moment to deploy our balance sheet capital and to take risk in
+
+0:29:40.6 --> 0:29:46.6
+the market. We've effectively created a security that's got a perpetual cashflow. That's interesting
+
+0:29:46.6 --> 0:29:51.5
+to credit investors that want to buy and hold that cashflow. Meanwhile, we're taking that capital.
+
+0:29:51.7 --> 0:29:55.6
+Those investors are providing us capital. We are taking that capital and we're deploying it in
+
+0:29:55.6 --> 0:30:03.2
+Bitcoin and dollar reserves to pay that perpetual cashflow stream. And really this is tip of the
+
+0:30:03.2 --> 0:30:09.2
+iceberg of capital management into the future. I think there's several things that can happen
+
+0:30:09.2 --> 0:30:16.7
+on top of this capital base, but there are some hurdles still remaining for companies that are
+
+0:30:16.7 --> 0:30:20.5
+operating on the market. And I think many people are just unaware that these things, I guess,
+
+0:30:20.7 --> 0:30:28.2
+maybe. But for example, in the United States, an insurance company cannot hold Bitcoin on their
+
+0:30:28.2 --> 0:30:33.1
+balance sheet. They don't get any credit for it. So they don't have any ability to leverage against
+
+0:30:33.1 --> 0:30:39.7
+it. So they can't take leverage against it. Banks also can't hold it because the risk
+
+0:30:39.7 --> 0:30:46.2
+requirements for holding Bitcoin as capital are very punitive. They get effectively zero capital
+
+0:30:46.2 --> 0:30:52.8
+credit for it. It's inefficient for a bank to hold Bitcoin because they can't leverage their
+
+0:30:52.8 --> 0:30:57.9
+balance sheet against it. And I think some of these things can change. This was the result of
+
+0:30:57.9 --> 0:31:04.3
+the Basel Accords after the great financial crisis in 07 and 08, they established these
+
+0:31:04.3 --> 0:31:11.3
+requirements, risk weightings for certain assets and certain assets have different risk weightings
+
+0:31:11.3 --> 0:31:17.0
+like equities, for example, have a 300% risk weighting. Mortgages have a 500% risk weighting.
+
+0:31:17.9 --> 0:31:25.7
+Bitcoin has a 1,250% risk weighting. So it's like more than double the risk weighting of the thing
+
+0:31:25.7 --> 0:31:33.0
+that took down the global financial world in 2008, which is a bit odd. We think that's
+
+0:31:33.0 --> 0:31:41.0
+inefficient and we think that can change in the future. But that being said, even with all of
+
+0:31:41.0 --> 0:31:48.9
+those hurdles, I think there's ways to interface with the market given that we have a balance sheet
+
+0:31:48.9 --> 0:31:54.9
+of capital. So that requires building trust, that requires going to New York and knocking on doors
+
+0:31:54.9 --> 0:31:59.8
+of all these financial institutions and talking to people about our balance sheet, our construction,
+
+0:32:00.0 --> 0:32:03.6
+building the track record, talking about our securities, looking at how this entire world
+
+0:32:03.6 --> 0:32:10.4
+kind of works together. And on top of that, we've transformed the underlying Bitcoin into a new
+
+0:32:10.4 --> 0:32:15.2
+instrument, right? So we've got Bitcoin and cash that we hold on our balance sheet. And by creating
+
+0:32:15.2 --> 0:32:19.3
+two securities or three securities now at this point, we've got SATA, SATS, and ASST,
+
+0:32:19.3 --> 0:32:27.5
+those we've transformed the under the underlying asset into different types of exposure and those
+
+0:32:27.5 --> 0:32:32.9
+different types of exposure can also be used as collateral or that could be a different form of
+
+0:32:32.9 --> 0:32:36.5
+collateral or you can build on top of these instruments this is something Saylor has talked
+
+0:32:36.5 --> 0:32:45.4
+about a lot how do you reduce the volatility of Stretch or SATA well you can take that instrument
+
+0:32:45.4 --> 0:32:51.6
+and you can structure it again like you can boil it down like what we've done is you've taken our
+
+0:32:51.6 --> 0:32:56.5
+balance sheet and we've boiled it down into three different things theoretically you can take those
+
+0:32:56.5 --> 0:33:00.0
+other instruments and you could boil them down even further and you can boil them down into
+
+0:33:00.0 --> 0:33:06.0
+different tranches and those tranches can be utilized and they can interface with the traditional
+
+0:33:06.0 --> 0:33:15.7
+capital markets yeah yeah we'll start yeah i mean i i have a few in new insights or at least one big
+
+0:33:15.7 --> 0:33:20.4
+one and i want to check that with you but there's there again there's so many things you know i think
+
+0:33:20.4 --> 0:33:25.3
+in general we are early with bitcoin but i'm just realizing that what you guys are doing is also
+
+0:33:25.3 --> 0:33:30.8
+extremely early i'm also just realizing that what you just how you just described an insurance
+
+0:33:30.8 --> 0:33:37.0
+company is no different than the model that you are employing but it's with different assets
+
+0:33:37.0 --> 0:33:43.6
+correct and the last thing that you said is also very interesting and i had a question on that
+
+0:33:43.6 --> 0:33:49.0
+later right like what is the goal in the future right like when does this when does this stop like
+
+0:33:49.0 --> 0:33:52.0
+when are you going to do something with the bitcoin when Saylor is going to do something
+
+0:33:52.0 --> 0:33:57.6
+with bitcoin my answer to people is always like in due time because bitcoin is the most pristine
+
+0:33:57.6 --> 0:34:07.9
+collateral that can ever exist right yeah and so now is the land grab it's the picks and shovels
+
+0:34:07.9 --> 0:34:13.1
+it's the it's the gold route like this is this is what we're doing now until like 2030 or something
+
+0:34:13.1 --> 0:34:21.0
+2033 right and after that when you have gained all this capital you can start putting it to work
+
+0:34:21.0 --> 0:34:29.2
+like you like you just explained to actually strengthen the products that are now already
+
+0:34:29.2 --> 0:34:35.2
+in the market right it's to even lower the risk because then the bitcoin becomes productive i'm
+
+0:34:35.2 --> 0:34:42.7
+doing air quotes productive right but now it is all about how how can you enter the market have
+
+0:34:42.7 --> 0:34:51.3
+a similar model like for example an insurance company cannot put their customers and premiums
+
+0:34:51.3 --> 0:34:58.5
+to work in another way right yeah as compared to to bitcoin for example but also when you look at
+
+0:34:58.5 --> 0:35:05.2
+Lloyd's of London uh share stock price right or any insurer stock price people should think about
+
+0:35:05.2 --> 0:35:12.4
+like what what is this company actually being judged upon is it the quality of the product
+
+0:35:12.4 --> 0:35:18.7
+right yeah is it the calculations like you said by all the econometrists right on you know how
+
+0:35:18.7 --> 0:35:23.8
+how do we do the premium is it is it like the shady business of like how much premium don't
+
+0:35:23.8 --> 0:35:30.8
+we do right and so tied to what we said before by using bitcoin you make the entire business model
+
+0:35:30.8 --> 0:35:37.6
+way less opaque you're tapping into what people in the financial markets are already doing
+
+0:35:37.6 --> 0:35:39.8
+and the only thing that you are doing with it
+
+0:35:39.8 --> 0:35:41.6
+is buying Bitcoin,
+
+0:35:41.8 --> 0:35:44.2
+which goes back to the underlying
+
+0:35:44.2 --> 0:35:46.2
+of the value proposition in this market.
+
+0:35:46.2 --> 0:35:48.8
+It's like, this is our thesis for Bitcoin,
+
+0:35:49.1 --> 0:35:50.1
+just like anyone listening.
+
+0:35:50.2 --> 0:35:51.2
+It's the same thesis, right?
+
+0:35:51.2 --> 0:35:52.1
+It's going to grow over time
+
+0:35:52.1 --> 0:35:53.6
+because X, Y, Z, blah, blah, blah.
+
+0:35:54.6 --> 0:35:54.7
+Yeah.
+
+0:35:55.0 --> 0:35:56.5
+And so this is the flywheel.
+
+0:35:56.6 --> 0:35:57.9
+This is the thing that we're employing.
+
+0:35:58.2 --> 0:36:01.7
+So yeah, the comparison with an insurance company,
+
+0:36:01.7 --> 0:36:03.8
+I think is very, very interesting
+
+0:36:03.8 --> 0:36:05.2
+because it is similar.
+
+0:36:05.4 --> 0:36:07.5
+It's just pooling of capital, putting it to work.
+
+0:36:08.0 --> 0:36:12.2
+And the stock price represents however good you are doing that.
+
+0:36:12.6 --> 0:36:15.2
+So I want to pull in the thread just a little bit.
+
+0:36:17.3 --> 0:36:22.0
+So insurance in the United States is super heavily regulated, right?
+
+0:36:22.0 --> 0:36:30.0
+So it's heavily regulated in that if an insurance company wants to raise their rates, it's got
+
+0:36:30.0 --> 0:36:33.2
+to go through a commissioner and the commissioner has got to approve the rates.
+
+0:36:33.4 --> 0:36:37.4
+And it's heavily regulated from that side, but it's also heavily regulated from the capital
+
+0:36:37.4 --> 0:36:37.8
+side.
+
+0:36:38.6 --> 0:36:45.0
+So an insurance company can only deploy their money into certain types of capital instruments.
+
+0:36:45.8 --> 0:36:51.2
+Most insurance companies deploy about 80% of their assets into bonds and 20% of their assets
+
+0:36:51.2 --> 0:36:57.7
+into equities. And actually, surprisingly, a lot of the claims that insurance companies
+
+0:36:57.7 --> 0:37:02.9
+are paying is actually just new premiums that are coming in the door from new policies that are
+
+0:37:02.9 --> 0:37:08.2
+sold. They're not actually selling the assets that are sitting on the balance sheet. They're
+
+0:37:08.2 --> 0:37:13.8
+just like taking in new premiums and they're using those new fresh premiums as cash to pay
+
+0:37:13.8 --> 0:37:20.9
+the claims as they're coming in the door. So that like premium flow is really their liquidity
+
+0:37:20.9 --> 0:37:28.9
+to pay for claims. Now think about that structure for a moment. 80% of your portfolio is in bonds
+
+0:37:28.9 --> 0:37:34.3
+and 20% is in equities. Why is it regulated like that? It's regulated like that because
+
+0:37:34.3 --> 0:37:40.9
+bonds are stable and they provide like a stream of income. And you know that I'm going to have
+
+0:37:40.9 --> 0:37:45.9
+that income over a certain horizon so I could pay out the claims in the future. And then that extra
+
+0:37:45.9 --> 0:37:50.5
+20% is like, it's super deep in the balance sheet. They don't intend to sell the equities. They're
+
+0:37:50.5 --> 0:37:57.1
+like their high performance assets that are like giving them extra alpha. Now, many insurance
+
+0:37:57.1 --> 0:38:05.6
+companies, actually almost all of them, buy reinsurance to protect and reduce volatility
+
+0:38:05.6 --> 0:38:15.1
+of the insurance results. So if they had a shock on their balance sheet, they don't want to have
+
+0:38:15.1 --> 0:38:21.1
+to sell a bunch of their assets at a distressed time or sell a bunch of their illiquid assets.
+
+0:38:21.8 --> 0:38:27.0
+So 80% of an insurance company's assets are bonds, which as we just talked about earlier,
+
+0:38:27.0 --> 0:38:34.1
+are very illiquid they're they're um they're only you can underwrite it like one time a quarter and
+
+0:38:34.1 --> 0:38:41.3
+so who's buying the next like if i need to go out and liquidate the ford 2050 bond like who's the
+
+0:38:41.3 --> 0:38:46.5
+buyer right like and i would have to drop the price of it to get somebody to give me money for
+
+0:38:46.5 --> 0:38:52.9
+it yes yes especially if you have to sell it like at an inopportune time yeah which ford wouldn't
+
+0:38:52.9 --> 0:38:57.7
+want for the next round of bonds. So the crazy thing about this whole concept is like, just take
+
+0:38:57.7 --> 0:39:06.0
+a step back. Like this, this is all put in place that the, the regulatory, uh, capital requirements
+
+0:39:06.0 --> 0:39:11.6
+are all put in place because of liquidity constraints. Yes. They tell you, these are
+
+0:39:11.6 --> 0:39:16.5
+the assets that you have to hold because of liquidity. Well, now what do we know? We have
+
+0:39:16.5 --> 0:39:21.6
+this like crazy hyper liquid asset. That's also high performance and an insurance company came
+
+0:39:21.6 --> 0:39:27.0
+even hold it. It would actually be, it would be great for an insurance company to hold because
+
+0:39:27.0 --> 0:39:32.4
+they could put it like near their equity bucket. But surprisingly, it could actually fit, you know,
+
+0:39:32.4 --> 0:39:36.6
+in several places because it is actually liquid. If they had a shock on their balance sheet,
+
+0:39:37.6 --> 0:39:43.1
+you could, you could liquidate 50, a hundred, $200 million of Bitcoin in a day and the market
+
+0:39:43.1 --> 0:39:51.3
+wouldn't flinch. And I think that's something that like surprisingly, Bram, like most of the
+
+0:39:51.3 --> 0:39:57.7
+conversations that we have in, in like just establishing contact with a lot of these
+
+0:39:57.7 --> 0:40:04.3
+financial institutions is just explaining how liquid Bitcoin is. Like people don't even know
+
+0:40:04.3 --> 0:40:09.1
+that it's super liquid. They don't even, they don't even recognize that liquidity is an asset
+
+0:40:09.1 --> 0:40:14.6
+because they, again, as we mentioned previously, they all are like, this is how we've done things
+
+0:40:14.6 --> 0:40:18.2
+forever. Like that is the entire insurance industry. There's trillions of dollars of
+
+0:40:18.2 --> 0:40:23.6
+capital that's sitting in that type of that type of structure but i'm also thinking like this kind
+
+0:40:23.6 --> 0:40:29.9
+of like part of the fiat disease maybe right it's all also kind of like designed to not like on one
+
+0:40:29.9 --> 0:40:35.6
+side to not blow up you know they're layering stuff on top so it doesn't blow up which is funny
+
+0:40:35.6 --> 0:40:41.6
+but on the other side i think it's also because the capital that they have already working and
+
+0:40:41.6 --> 0:40:46.1
+generating yields for them obviously they don't want to tap into that right so we should make a
+
+0:40:46.1 --> 0:40:50.2
+reinsurance market and then we can you know get my and then there's like a next sucker in line
+
+0:40:50.2 --> 0:40:59.0
+etc that is providing um that liquidity right but yeah and this is fun i mean um you know i always
+
+0:40:59.0 --> 0:41:03.2
+say like i don't have any finance background i don't i did work in transfer but i worked at the
+
+0:41:03.2 --> 0:41:07.9
+biggest insurer in my country so i know a little bit and i worked at a risk department in at the
+
+0:41:07.9 --> 0:41:14.8
+biggest bank so i have a little background but it is just what i like about what you guys are doing
+
+0:41:14.8 --> 0:41:16.9
+is that you are totally spot on
+
+0:41:16.9 --> 0:41:18.0
+when you say like,
+
+0:41:18.1 --> 0:41:19.8
+this is how we've always done it.
+
+0:41:20.1 --> 0:41:21.5
+Many people were, you know,
+
+0:41:21.5 --> 0:41:23.4
+great people, whatever, cool people,
+
+0:41:23.5 --> 0:41:25.8
+they have no clue how all of this works.
+
+0:41:26.2 --> 0:41:29.4
+And they work in the middle of this machine.
+
+0:41:30.0 --> 0:41:31.4
+But the essence of an insurer
+
+0:41:31.4 --> 0:41:34.6
+is just like the insurance as a product
+
+0:41:34.6 --> 0:41:40.4
+is just a way to have a product.
+
+0:41:40.8 --> 0:41:41.3
+That is just basically,
+
+0:41:41.5 --> 0:41:42.6
+it doesn't really, you know,
+
+0:41:42.6 --> 0:41:43.6
+it's a reverse mortgage.
+
+0:41:43.7 --> 0:41:44.5
+We talked about it last time.
+
+0:41:44.5 --> 0:41:46.9
+Like, it's just a different type of financial product.
+
+0:41:47.4 --> 0:41:49.8
+It's all about just pooling capital, investing debt,
+
+0:41:50.1 --> 0:41:51.9
+having a bigger return than the cost.
+
+0:41:52.2 --> 0:41:54.6
+And that is basically it, right?
+
+0:41:54.6 --> 0:42:00.3
+But even like all the stuff in your insurance contract, right?
+
+0:42:00.4 --> 0:42:03.6
+Like force majeure and all these things that could still happen, you know,
+
+0:42:03.7 --> 0:42:08.4
+if you live on some earthquake line and yeah, tough luck or whatever.
+
+0:42:08.4 --> 0:42:21.0
+like this is all non-existent in models that use bitcoin to play the same type of same game game but
+
+0:42:21.0 --> 0:42:27.5
+like you know to to do the same thing so in essence like half of what you're doing is extremely new
+
+0:42:27.5 --> 0:42:32.2
+because it's based on bitcoin half of what you're doing is just tapping into the flows that are
+
+0:42:32.2 --> 0:42:37.3
+already there and i assume you're also comparing it to all these other different places where people
+
+0:42:37.3 --> 0:42:43.2
+people can park capital yeah so where where i was kind of going with um with that story is
+
+0:42:43.2 --> 0:42:49.6
+bitcoin's super liquid right we've got about we've got a balance sheet of bitcoin we've got
+
+0:42:49.6 --> 0:42:58.1
+a balance sheet of cash and um we like in in order for us to like interface with that market like
+
+0:42:58.1 --> 0:43:03.0
+it's it's difficult right there's a bunch of regulatory um you know constraints like we can't
+
+0:43:03.0 --> 0:43:07.1
+go set up an insurance company because most of our capital is bitcoin it would just be super
+
+0:43:07.1 --> 0:43:15.2
+inefficient, uh, would take a lot of people. Um, and what, what we've seen in, um, in capital
+
+0:43:15.2 --> 0:43:21.4
+markets and, and some of these trust agreements that happened within the ecosystem, like the,
+
+0:43:21.4 --> 0:43:27.8
+the reinsurance ecosystem, uh, they can exist with like a piece of paper and a handshake.
+
+0:43:28.8 --> 0:43:36.1
+And so like really the, the solution or the thing that we need to solve is, uh, is really
+
+0:43:36.1 --> 0:43:41.7
+emphasizing the liquidity of our balance sheet. If somebody came to us, if we took risk in a
+
+0:43:41.7 --> 0:43:46.5
+different marketplace, a different venue, so we're taking risk right now in the credit venue. If we
+
+0:43:46.5 --> 0:43:53.0
+were to take risk in a different venue, like the reinsurance venue, I need somebody to know that
+
+0:43:53.0 --> 0:44:00.1
+I'm good for the money. And that's kind of it. Crazy enough, that's how a lot of the reinsurance
+
+0:44:00.1 --> 0:44:07.7
+market really used to exist is they're like literally guys at the bar would write a contract
+
+0:44:07.7 --> 0:44:14.4
+on a nap like a napkin under their beer and that was like that was it so prior to 1992 a majority
+
+0:44:14.4 --> 0:44:18.7
+of reinsurance transactions were really just like trust agreements between people with a bunch of
+
+0:44:18.7 --> 0:44:27.6
+money and that that like legacy still exists within the market and in fact like many of the
+
+0:44:27.6 --> 0:44:31.8
+reinsurance deals, you think about some of the larger reinsurance institutions out there,
+
+0:44:32.0 --> 0:44:39.8
+Munich Re, Swiss Re, whoever, Hanover Re, name your company. When they take on a transaction,
+
+0:44:40.0 --> 0:44:45.0
+when they take on risk in the reinsurance market, they will have what's called like an interest and
+
+0:44:45.0 --> 0:44:51.3
+liability agreement. And it's just saying like, I am taking on 10% of this risk in this structure
+
+0:44:51.3 --> 0:44:59.2
+and they sign it and that's it. Like there's no movement of collateral. There's no movement of
+
+0:44:59.2 --> 0:45:04.5
+money. It's just this agreement from institution to another institution. And surprisingly,
+
+0:45:05.2 --> 0:45:10.7
+the rating agencies and the capital regulators in the insurance market accept that signature
+
+0:45:10.7 --> 0:45:17.1
+from that large institution that's existed and proves their balance sheet. They accept that as
+
+0:45:17.1 --> 0:45:22.4
+credit for reinsurance in the insurance market. So that insurance company can get credit for
+
+0:45:22.4 --> 0:45:27.2
+that piece of paper that signs that that company is good for the money. And there you have to
+
+0:45:27.2 --> 0:45:35.1
+qualify to be a certain tier capital provider. And it's pretty crazy how loose some of that
+
+0:45:35.1 --> 0:45:43.2
+risk-taking market is when you are a highly trusted institution, because everybody knows
+
+0:45:43.2 --> 0:45:47.1
+that Hanover Re is good for the money. Everybody knows that Swiss Re is good for the money.
+
+0:45:47.7 --> 0:45:51.8
+If they're unable to pay, they're never going to get a deal done ever again. You're like,
+
+0:45:51.8 --> 0:45:56.9
+I'm just severing that relationship. I'm never working with that company ever again.
+
+0:45:57.3 --> 0:46:10.3
+So like some of like when we're thinking about talking and informing people about the liquidity of Bitcoin, it's informing the market that like we have money and we're good for money.
+
+0:46:11.4 --> 0:46:13.4
+The money is good.
+
+0:46:13.4 --> 0:46:30.1
+Yeah. Yeah. I think this is another great example of what I would love to get across in this conversation to people that are, you know, less interested in the, how did Saylor call it, the Bitcoin capitalist and the financialization, et cetera.
+
+0:46:30.4 --> 0:46:37.7
+For me, again, this is a point where, you know, I always say like fiat money is all talk, no walk, right?
+
+0:46:37.8 --> 0:46:41.9
+And Bitcoin is walk your talk. Like you got to do it, like you either have the coins or you don't, right?
+
+0:46:41.9 --> 0:47:08.8
+And I think with what you're explaining is that there is, well, I think it's important in the proliferation of Bitcoin that there is more capital that is not only transformed into Bitcoin, right, from fiat into Bitcoin, because that eventually legitimizes also Bitcoin as a monetary asset even more, right?
+
+0:47:08.8 --> 0:47:16.4
+we have to grow this but with what you guys are doing for example is you i i think by using bitcoin
+
+0:47:16.4 --> 0:47:23.3
+as an underlying asset instead of saying you know i don't know all my processes are ai like all my
+
+0:47:23.3 --> 0:47:27.6
+claims handling is like i have claims handling in 10 seconds and what you know like you know
+
+0:47:27.6 --> 0:47:35.2
+whatever they are pitching as an as an insurance company i think by using bitcoin you're poking
+
+0:47:35.2 --> 0:47:40.7
+through all that talk right it's like do you understand this or not do you understand this
+
+0:47:40.7 --> 0:47:47.3
+right we are using this asset it has x amount of liquidity spritin collateral 24 7 365 tradable
+
+0:47:47.3 --> 0:47:52.6
+like you you either get it or you don't which is funny right it's the same at the pleb level as it
+
+0:47:52.6 --> 0:47:59.7
+is at the institutional level and i think what is underrated is that yeah again you're showcasing
+
+0:47:59.7 --> 0:48:03.4
+that it's Bitcoin that is making this special
+
+0:48:03.4 --> 0:48:05.1
+because the game you're playing
+
+0:48:05.1 --> 0:48:07.0
+has existed for a very long time, right?
+
+0:48:07.0 --> 0:48:10.3
+Like insurance has existed for a very long time.
+
+0:48:10.3 --> 0:48:14.6
+And so, yeah, I just wanted to highlight that again
+
+0:48:14.6 --> 0:48:17.1
+because this is kind of what pulled me more
+
+0:48:17.1 --> 0:48:21.2
+toward this side of Bitcoin I'll share, right?
+
+0:48:21.2 --> 0:48:22.8
+Like just it poked my interest where it's like,
+
+0:48:22.9 --> 0:48:25.3
+hey, you're already actually putting it to work,
+
+0:48:25.3 --> 0:48:27.1
+not as the capital asset,
+
+0:48:27.2 --> 0:48:28.9
+but you're putting the properties to work
+
+0:48:28.9 --> 0:48:31.9
+and showcasing that anything that came before this
+
+0:48:31.9 --> 0:48:34.6
+is actually inferior if you get it.
+
+0:48:35.2 --> 0:48:37.2
+And yeah, I really like that.
+
+0:48:37.5 --> 0:48:40.4
+And so recently you also had the launch of SATS.
+
+0:48:40.5 --> 0:48:41.6
+You had a video presentation,
+
+0:48:41.6 --> 0:48:43.1
+which I thought was really great.
+
+0:48:43.7 --> 0:48:45.3
+And there was a chart there
+
+0:48:45.3 --> 0:48:46.9
+that showed the volatility of Bitcoin.
+
+0:48:47.5 --> 0:48:48.8
+On top of that, it showed the volatility
+
+0:48:48.8 --> 0:48:50.5
+of the Strive stock,
+
+0:48:50.7 --> 0:48:53.2
+which is, as you call it, amplified Bitcoin, right?
+
+0:48:53.2 --> 0:48:55.5
+So that is more volatile than Bitcoin itself.
+
+0:48:55.7 --> 0:48:57.5
+And below that, it was SATA
+
+0:48:57.5 --> 0:48:59.8
+that kind of like stripped the volatility away
+
+0:48:59.8 --> 0:49:04.7
+is also what Saylor is calling that.
+
+0:49:05.4 --> 0:49:08.8
+Maybe to kind of like wrap this part up,
+
+0:49:08.8 --> 0:49:12.5
+you can kind of explain the differences in these three.
+
+0:49:12.6 --> 0:49:15.0
+Like why is it actually so important?
+
+0:49:15.7 --> 0:49:18.6
+Not only because some entities cannot buy Bitcoin directly,
+
+0:49:18.6 --> 0:49:21.4
+maybe they think volatility is risk, blah, blah.
+
+0:49:22.0 --> 0:49:25.0
+Other people see what you're doing with the company
+
+0:49:25.0 --> 0:49:27.0
+and therefore they want to stock as an investment
+
+0:49:27.0 --> 0:49:29.4
+rather than, you know, a part in Bitcoin as saving.
+
+0:49:29.6 --> 0:49:35.9
+But like, what is the function of stripping that risk?
+
+0:49:36.5 --> 0:49:43.2
+Why is that appealing to whatever party, basically?
+
+0:49:43.3 --> 0:49:45.4
+I think this is also something that people discuss, right?
+
+0:49:45.4 --> 0:49:47.8
+Like, who is this type of product for?
+
+0:49:48.2 --> 0:49:51.3
+And they think you're marketing to, you know, general consumers, et cetera.
+
+0:49:51.3 --> 0:49:55.1
+But to my understanding, that's not necessarily the case.
+
+0:49:55.2 --> 0:49:57.5
+So why is that important?
+
+0:49:57.5 --> 0:50:05.2
+Yeah. So I'm just pulling up a little piece of information here because, so let's start with
+
+0:50:05.2 --> 0:50:11.2
+several people just are unable to buy Bitcoin. Like institutions can't buy Bitcoin. Okay. So
+
+0:50:11.2 --> 0:50:16.3
+if they want Bitcoin exposure, they've got to go buy it through whether that be corporations,
+
+0:50:16.6 --> 0:50:21.2
+like they can't buy commodities. Some companies literally cannot buy a commodity. One, like I'm
+
+0:50:21.2 --> 0:50:25.8
+not going to move my money to an exchange that I've never heard of or to a Coinbase that is like
+
+0:50:25.8 --> 0:50:30.4
+a new financial institution i'm not on boarded with like i want to get exposure through which
+
+0:50:30.4 --> 0:50:35.7
+blackrock has helped they've transformed the ability for many of these institutions to get
+
+0:50:35.7 --> 0:50:42.0
+bitcoin exposure through an etf i think that's really big corporations getting exposure or
+
+0:50:42.0 --> 0:50:48.9
+companies or institutions getting exposure to bitcoin via perpetually levered uh exposure
+
+0:50:48.9 --> 0:50:54.2
+via corporations that are issuing credit like us um so that's that's one view you can think of like
+
+0:50:54.2 --> 0:51:00.3
+the equity side. Now, the other side is the credit or the income investor. And this is somebody that
+
+0:51:00.3 --> 0:51:06.1
+wants income. We've had institutions that are interested in our product. We had two large
+
+0:51:06.1 --> 0:51:12.3
+institutions that were the anchor investors in our SATS offering. And they represented, I think,
+
+0:51:12.3 --> 0:51:21.1
+around 30% to 40% of our $700 million issuance. And those two anchor investors are long-only
+
+0:51:21.1 --> 0:51:26.6
+anchor investors that did not participate in the SATA IPO. And these are investors that want to
+
+0:51:26.6 --> 0:51:33.8
+hold credit. They want to hold income generating assets. Okay. I was at the gym this morning and I
+
+0:51:33.8 --> 0:51:38.8
+was, embarrassingly, I was working on the elliptical. I'm sitting there and I'm watching,
+
+0:51:39.0 --> 0:51:44.3
+I'm working on the elliptical because the Bloomberg TV is right in front of it. The
+
+0:51:44.3 --> 0:51:49.8
+Bloomberg TV is right in front of it. And I'm sitting there watching Bloomberg and as two
+
+0:51:49.8 --> 0:51:55.9
+commercials popped up. One commercial was BINC and it was a BlackRock income fund. And another
+
+0:51:55.9 --> 0:52:01.0
+commercial was JPIE, which is a JP Morgan income fund. And this is like, there were three commercials
+
+0:52:01.0 --> 0:52:05.7
+in this little commercial break and two of them were income funds. And I looked them up and of
+
+0:52:05.7 --> 0:52:14.8
+these income funds, what is it? I think the BlackRock one or the JP Morgan one, one of them
+
+0:52:14.8 --> 0:52:23.7
+has, okay, BINC, so the BlackRock one has $16.4 billion in assets. The JP Morgan one has $10.9
+
+0:52:23.7 --> 0:52:33.6
+billion in assets. The BlackRock yield, the 30 day yield on the BlackRock fund, 5.7%. The 30 day
+
+0:52:33.6 --> 0:52:40.0
+yield on the JP Morgan fund, 6.1%. These are, that's, so that's $26 billion worth of assets
+
+0:52:40.0 --> 0:52:46.0
+in two ETFs provided by JP Morgan and BlackRock. So these are people that are holding this income
+
+0:52:46.0 --> 0:52:53.7
+instrument getting, you know, not much more than like the risk-free rate of U.S. treasuries.
+
+0:52:54.1 --> 0:53:00.3
+And they're taking on, you know, corporate bond risk. They're taking on mortgage-backed
+
+0:53:00.3 --> 0:53:06.9
+security risk. And they're taking on exposure to markets that are all susceptible to the same
+
+0:53:06.9 --> 0:53:14.5
+fiat debasement and very susceptible to AI risk. And so we see those instruments out there and
+
+0:53:14.5 --> 0:53:22.8
+And we think that there's a huge pool of capital that wants to buy credit instruments that
+
+0:53:22.8 --> 0:53:26.1
+can potentially buy the equity.
+
+0:53:26.3 --> 0:53:32.7
+So it's somebody that wants credit backed by a diversified pool of assets, right?
+
+0:53:32.7 --> 0:53:37.8
+So you think about many credit investors, they're buying instruments that are backed
+
+0:53:37.8 --> 0:53:40.1
+by mortgages and corporate bonds, et cetera.
+
+0:53:40.4 --> 0:53:43.9
+This adds one more element that can be in a pool of diversified assets.
+
+0:53:43.9 --> 0:53:50.3
+Additionally, this is credit that can be built on top of, right?
+
+0:53:50.4 --> 0:53:54.6
+So you can then tranche and create different structures on these credit instruments.
+
+0:53:55.0 --> 0:54:04.0
+We came out with the fixed rate security, SATS, our newest instrument, primarily because it's a fixed rate.
+
+0:54:04.8 --> 0:54:10.2
+Some of the investor feedback that we got from the market was not necessarily I'm concerned about the credit quality of SATA.
+
+0:54:10.4 --> 0:54:13.1
+It's I'm concerned about the variable interest rate nature of SATA.
+
+0:54:13.1 --> 0:54:17.1
+I want something that's going to pay me a fixed dollar amount forever.
+
+0:54:17.5 --> 0:54:22.3
+That way I can lock in that number and know that into the future, I'm going to get that number.
+
+0:54:23.9 --> 0:54:25.9
+And that's a different type of investor.
+
+0:54:26.5 --> 0:54:33.5
+So really, we're building these instruments for the broad credit market.
+
+0:54:34.0 --> 0:54:35.8
+And now there's been a lot of criticisms.
+
+0:54:37.6 --> 0:54:42.7
+There's been a lot of criticisms about these companies that are issuing credit against Bitcoin.
+
+0:54:42.7 --> 0:54:45.7
+of strategy and strides or a lot of misunderstandings.
+
+0:54:46.8 --> 0:54:50.2
+And one thing that I think many of these people miss
+
+0:54:50.2 --> 0:54:53.4
+is that the market really doesn't care.
+
+0:54:54.8 --> 0:54:56.9
+That was my next question also.
+
+0:54:57.2 --> 0:55:01.2
+Should they understand what the underlying asset is
+
+0:55:01.2 --> 0:55:07.6
+that is producing the yield?
+
+0:55:08.4 --> 0:55:12.6
+Many do, but like, for example,
+
+0:55:12.6 --> 0:55:20.7
+our SEDA is included in PFF, which is an index ETF preferred stocks. And it's one of the equities
+
+0:55:20.7 --> 0:55:27.0
+in the preferred stocks. But really what I was getting at is like the credit market is plowing
+
+0:55:27.0 --> 0:55:35.1
+forward. Everybody is starving for income. You've got baby boomers, which hold a huge amount of
+
+0:55:35.1 --> 0:55:40.4
+capital assets. They want income as they go into their later years, and they want certainty that
+
+0:55:40.4 --> 0:55:44.3
+They've got income coming in the door so they can live out through their retirement.
+
+0:55:45.4 --> 0:55:51.3
+And like if you have capital assets, like many of the very wealthy people, they can just hold
+
+0:55:51.3 --> 0:55:56.4
+high volatility, high performance capital assets and they could sell off pieces of those
+
+0:55:56.4 --> 0:55:58.0
+to finance their retirement.
+
+0:55:58.3 --> 0:56:00.6
+That's probably like the top 1%, top 2%.
+
+0:56:01.8 --> 0:56:07.7
+But 98% of people as they get into retirement, they need a fixed income and they need to
+
+0:56:07.7 --> 0:56:12.8
+understand that they've got ability to live out the rest of their life based on their understanding
+
+0:56:12.8 --> 0:56:16.4
+of their life expectancy and those types of things. And I think that's something that,
+
+0:56:16.4 --> 0:56:22.3
+you know, Gen X and millennials broadly underappreciate that by the time they get
+
+0:56:22.3 --> 0:56:26.8
+to retirement, they're actually, they're going to want some sort of like fixed income into the
+
+0:56:26.8 --> 0:56:31.5
+future. We don't really have to worry about it right now. We're in like the risk taking years,
+
+0:56:31.5 --> 0:56:38.2
+right? But that is something that a broad part of the population really cares about and really
+
+0:56:38.2 --> 0:56:44.2
+thinks about pension funds, insurance companies, retirees, you know, the construction of your
+
+0:56:44.2 --> 0:56:50.8
+portfolio is incredibly important. And right now, something that I think a lot of the critics of
+
+0:56:50.8 --> 0:56:59.6
+this space, the Bitcoiners that are critics, what I would tell them is that the credit market is
+
+0:56:59.6 --> 0:57:09.8
+moving forward and providing money to other industries if we don't take it. That money
+
+0:57:09.8 --> 0:57:17.6
+needs to get deployed. So that money right now, credit money, credit capital is going to AI data
+
+0:57:17.6 --> 0:57:23.6
+centers and to anybody that's figuring out how to be creative and structure financial deals that
+
+0:57:23.6 --> 0:57:30.7
+look attractive. So basically what I would say to the critics is, do you just want all of the
+
+0:57:30.7 --> 0:57:34.4
+credit capital in the world to go to AI data centers? Like, is that the future that you want
+
+0:57:34.4 --> 0:57:40.1
+to live in? Or do you want the Bitcoiners to be like holders of the credit capital? Because that's
+
+0:57:40.1 --> 0:57:46.5
+who we're up against. Like right now there's hundreds of billions of dollars of credit that's
+
+0:57:46.5 --> 0:57:54.6
+going into AI data center builds, structured finance, income generating assets that we're
+
+0:57:54.6 --> 0:58:00.0
+competing for. Like that's what we're going for. Like if anything, you should be rooting on for us
+
+0:58:00.0 --> 0:58:13.3
+Because we are trying to go compete against some of the biggest pools of capital or the biggest, you know, trends in the market at the moment for income producing capital.
+
+0:58:14.5 --> 0:58:17.1
+That money's got to go somewhere, whether or not we're here.
+
+0:58:18.3 --> 0:58:19.6
+That's a very good point.
+
+0:58:19.6 --> 0:58:23.7
+And I think also, you know, if you understand Bitcoin,
+
+0:58:23.8 --> 0:58:29.2
+you also understand it's obviously different than, yeah, like stocks in general,
+
+0:58:29.3 --> 0:58:31.7
+stocks of companies building AI data centers, right?
+
+0:58:31.8 --> 0:58:34.7
+Do you think there's an AI bubble investment-wise or not?
+
+0:58:34.7 --> 0:58:38.6
+And like, you know, so I think it's a very good point
+
+0:58:38.6 --> 0:58:41.0
+because that money should go somewhere.
+
+0:58:41.0 --> 0:58:47.2
+I think the also underappreciated, again, competitive advantage
+
+0:58:47.2 --> 0:58:52.9
+such as that building on Bitcoin is, you know,
+
+0:58:53.9 --> 0:58:56.2
+if you agree as a Bitcoin fundamentalist
+
+0:58:56.2 --> 0:58:59.4
+with the fundamental Bitcoin thesis,
+
+0:58:59.6 --> 0:59:03.2
+then yeah, I think it's a very fair point.
+
+0:59:03.3 --> 0:59:05.1
+Like how could you be a critic?
+
+0:59:05.2 --> 0:59:06.9
+But obviously I also understand, right?
+
+0:59:06.9 --> 0:59:08.7
+Like a lot of people got into Bitcoin
+
+0:59:08.7 --> 0:59:11.0
+because they want to get away from Wall Street
+
+0:59:11.0 --> 0:59:13.0
+and all the people in 2008, right?
+
+0:59:13.1 --> 0:59:14.1
+And now there's a lot of-
+
+0:59:14.1 --> 0:59:14.9
+Well, you still could be sovereign.
+
+0:59:15.9 --> 0:59:16.7
+Of course, yeah, yeah, of course.
+
+0:59:16.7 --> 0:59:18.7
+like me doing this has nothing to do with
+
+0:59:18.7 --> 0:59:20.8
+for sure but I think
+
+0:59:20.8 --> 0:59:25.9
+I think it's more like a level up it's more like
+
+0:59:25.9 --> 0:59:29.9
+you know philosophical yeah like you know
+
+0:59:29.9 --> 0:59:33.7
+an asset like this could be corrupted
+
+0:59:33.7 --> 0:59:37.8
+by the greedy people that want to make money etc so this is something that
+
+0:59:37.8 --> 0:59:41.8
+I wanted to ask you about right so I think there's part of the
+
+0:59:41.8 --> 0:59:45.5
+discussion is like oh did Bitcoin win did it get acquired hijacked whatever
+
+0:59:45.5 --> 0:59:49.0
+and this is a current big discussion
+
+0:59:49.0 --> 0:59:50.8
+so I really want to talk about it right
+
+0:59:50.8 --> 0:59:52.9
+like you are a finance bro
+
+0:59:52.9 --> 0:59:56.6
+Robbie Michnick at IBIT is a finance bro
+
+0:59:56.6 --> 0:59:59.4
+is a suit right as people on the internet would say
+
+0:59:59.4 --> 1:00:02.8
+but what I reply to that is like
+
+1:00:02.8 --> 1:00:05.7
+you know I know that you understand Bitcoin
+
+1:00:05.7 --> 1:00:07.1
+I know Ben understands Bitcoin
+
+1:00:07.1 --> 1:00:09.7
+when I listen to Matt I know Matt understands Bitcoin
+
+1:00:09.7 --> 1:00:11.1
+when I listen to Saylor for hours
+
+1:00:11.1 --> 1:00:17.3
+right like I know Saylor understands Bitcoin
+
+1:00:18.0 --> 1:00:21.6
+So I think, and I've met many people
+
+1:00:21.6 --> 1:00:24.0
+that never talk on the internet that are,
+
+1:00:24.2 --> 1:00:25.6
+I met them through the internet,
+
+1:00:25.8 --> 1:00:27.2
+but that are extremely rich.
+
+1:00:27.4 --> 1:00:28.5
+They are all into Bitcoin.
+
+1:00:28.7 --> 1:00:30.4
+They are in all of these different places.
+
+1:00:30.6 --> 1:00:34.2
+There are Bitcoiners that you never hear them
+
+1:00:34.2 --> 1:00:38.0
+talk on the internet and shitposts and whatnot.
+
+1:00:38.0 --> 1:00:40.7
+But they're already there, right?
+
+1:00:40.8 --> 1:00:44.4
+Like Bitcoiners are already inside all of these institutions
+
+1:00:44.4 --> 1:00:47.2
+because eventually Bitcoin is just a one-by-one conversion.
+
+1:00:47.2 --> 1:00:52.4
+It's the most logical, rational financial decision that you can make in these times.
+
+1:00:52.8 --> 1:00:54.5
+But it goes really slow, right?
+
+1:00:54.6 --> 1:01:01.8
+And I think that combined with the fact that what you're doing is so new, I think you're pioneering, right?
+
+1:01:01.9 --> 1:01:05.4
+You're looking for the coverage, right?
+
+1:01:05.5 --> 1:01:08.4
+You have the podcast, you do the interviews, you talk about this stuff.
+
+1:01:09.7 --> 1:01:12.9
+So people obviously are commenting on this.
+
+1:01:12.9 --> 1:01:25.1
+So, you know, the question is kind of whether, you know, do we want the ones that understand Bitcoin to actually make sure that it proliferates or, you know, don't you want that?
+
+1:01:25.2 --> 1:01:26.4
+Like, that's kind of the thing.
+
+1:01:26.4 --> 1:01:28.9
+So I just wanted to ask you, like, what is your response to that?
+
+1:01:28.9 --> 1:01:33.1
+Because I think you're kind of like a man in the arena, right?
+
+1:01:33.2 --> 1:01:33.9
+You're doing the thing.
+
+1:01:34.4 --> 1:01:35.6
+You're attempting something.
+
+1:01:36.2 --> 1:01:38.2
+So, yeah, I'd just love to know your thoughts.
+
+1:01:38.3 --> 1:01:41.1
+And maybe also, like, how would we know if you flip to the dark side?
+
+1:01:41.1 --> 1:01:48.8
+yeah well yeah that's that's an interesting question uh the so there's a couple things
+
+1:01:48.8 --> 1:01:54.5
+that come to my mind um one i think we're incredibly lucky to be living like i live in
+
+1:01:54.5 --> 1:01:58.1
+the united states and we're operating in the united states uh capital markets which are the
+
+1:01:58.1 --> 1:02:03.0
+best capital markets in the world we have the most flexibility we have the most uh we have the
+
+1:02:03.0 --> 1:02:10.1
+easiest ability to raise capital um we have the like effectively the the freest capital market
+
+1:02:10.1 --> 1:02:15.2
+in the world. And that's why there's $70 trillion of capital in the U.S. capital markets. And the
+
+1:02:15.2 --> 1:02:21.8
+next closest is either Japan or China with $9 trillion. It's nearly an order of magnitude
+
+1:02:21.8 --> 1:02:27.8
+larger than the next largest capital market. And that's because of the freedom and the design of
+
+1:02:27.8 --> 1:02:34.0
+U.S. capital markets. Now, the question becomes, this is probably inevitable, Bitcoin becoming
+
+1:02:34.0 --> 1:02:38.4
+integrated with financial markets. And then the question becomes, would you rather it happen in
+
+1:02:38.4 --> 1:02:43.4
+the United States, the largest global capital market, the most free capital market, or do you
+
+1:02:43.4 --> 1:02:48.9
+want it to happen in other countries? You start to think of, do you want China to hold all the
+
+1:02:48.9 --> 1:02:52.9
+Bitcoin? Do you want Russia, Chinese companies to hold all the Bitcoin? Do you want Russian
+
+1:02:52.9 --> 1:02:58.7
+companies to hold all the Bitcoin? What do you want that world to look like? Luckily, I think
+
+1:02:58.7 --> 1:03:02.6
+we've got a bit of a time advantage here in the United States where we can capitalize on some of
+
+1:03:02.6 --> 1:03:10.4
+these inefficiencies. Um, and I'm, I'm sure we're going to get, uh, Simon Dixon to say that we're,
+
+1:03:10.4 --> 1:03:18.8
+you know, uh, co-opted by the financial industrial complex and, uh, we're, we are, uh, we are already
+
+1:03:18.8 --> 1:03:25.9
+on the dark side probably, but again, it kind of comes back to the, the concept of like, where,
+
+1:03:26.0 --> 1:03:31.4
+where do you want the capital to go? Like if we didn't operate and work in this marketplace,
+
+1:03:31.4 --> 1:03:38.2
+I doubt the capital that we've raised on our perpetual preferred equity instruments. I doubt
+
+1:03:38.2 --> 1:03:42.1
+the capital that strategy is raised on our perpetual preferred equity instruments will
+
+1:03:42.1 --> 1:03:50.2
+actually go into Bitcoin. Like it probably would have gone to AI data center build outs or,
+
+1:03:50.4 --> 1:03:56.7
+you know, basically this money's got to go somewhere. And we know that there's a future
+
+1:03:56.7 --> 1:04:02.6
+allocation of income capital, like that future allocation of income capital. It's just undeniable.
+
+1:04:02.6 --> 1:04:12.1
+Like it's not everybody in the world can buy and hold a 50 vol asset and expect it to go
+
+1:04:12.1 --> 1:04:12.2
+up.
+
+1:04:12.3 --> 1:04:18.6
+Like people that want income want income ETFs that are designed to create income, hold income
+
+1:04:18.6 --> 1:04:19.4
+producing assets.
+
+1:04:19.6 --> 1:04:21.8
+Like that is just the reality.
+
+1:04:22.0 --> 1:04:27.0
+Even if you want it to be different, unfortunately we have legacy that we have to deal with.
+
+1:04:27.0 --> 1:04:45.7
+So can we tap into that continuous pool of credit and start to bring some of that money over to the Bitcoin side such that if, you know, if fiat does die, like who is in control of the Bitcoin?
+
+1:04:47.2 --> 1:04:49.5
+I think that's one of the questions.
+
+1:04:49.6 --> 1:04:51.0
+Do you want Bitcoiners in control of Bitcoin?
+
+1:04:51.0 --> 1:04:57.7
+Or do you, like, if we didn't tap into this pool of capital and this pool of capital goes
+
+1:04:57.7 --> 1:05:02.6
+into AI data centers and like, where does the, where does the next pool of capital come
+
+1:05:02.6 --> 1:05:02.9
+from?
+
+1:05:03.4 --> 1:05:03.5
+Yeah.
+
+1:05:04.2 --> 1:05:06.3
+Well, like, I don't, I don't know.
+
+1:05:06.8 --> 1:05:09.5
+Well, if you look at it, I kind of look at it also from the other side.
+
+1:05:09.5 --> 1:05:14.7
+If you just think about technology, new technology adoption and proliferation, right?
+
+1:05:14.7 --> 1:05:20.2
+So electricity, cars, the internet, you know, the, the first believers, you know, the visionary
+
+1:05:20.2 --> 1:05:28.0
+rebels the tinkerers they never got it to mass market right there was always there was always
+
+1:05:28.0 --> 1:05:37.2
+a need for capital so um i think that analogy also holds for for bitcoin as a monetary uh technology
+
+1:05:37.2 --> 1:05:47.2
+but maybe you can kind of elaborate on what do you think um you know you're doing this like what
+
+1:05:47.2 --> 1:05:54.7
+of the original thing is still in there right and what is kind of like traded away so you can pay
+
+1:05:54.7 --> 1:06:00.1
+someone a daily dividend right like how how would you explain that because obviously it's different
+
+1:06:00.1 --> 1:06:06.0
+than just holding spot bitcoin but if we would all be holding spot bitcoin and you know just
+
+1:06:06.0 --> 1:06:12.6
+talking on the internet like we're doing it is a one by one extremely slow um conversion
+
+1:06:12.6 --> 1:06:18.9
+so yeah i just i just i just you know and and i'm not really sure if if you know what we want to
+
+1:06:18.9 --> 1:06:23.8
+happen would then actually happen so i just really wonder what you think like in the in the function
+
+1:06:23.8 --> 1:06:31.6
+of what you're doing for for bitcoin i think we're like we're creating instruments that help people
+
+1:06:31.6 --> 1:06:40.0
+redesign their lives more efficiently right like um i i was just i was just you know chatting with
+
+1:06:40.0 --> 1:06:47.4
+my father-in-law about our new instrument SATS right and he's uh he's close he's retired like
+
+1:06:47.4 --> 1:06:51.8
+he doesn't have a job anymore so he's living off his income and his assets that he's you know
+
+1:06:51.8 --> 1:07:00.4
+stacked his whole life and we just talked about like how much he would have to set aside to pay
+
+1:07:00.4 --> 1:07:07.6
+his internet bill and and it was it was not very much and so we started to think about it that way
+
+1:07:07.6 --> 1:07:15.0
+Like, what are your, what are your, um, consistent, um, things that you have to pay every month?
+
+1:07:15.0 --> 1:07:19.9
+And like, how can we start to get you to think about it this way of like, it doesn't really
+
+1:07:19.9 --> 1:07:23.1
+matter what the underlying instrument is doing.
+
+1:07:23.1 --> 1:07:27.7
+If I'm just continue to pay you the dividend, like, can you re restructure your life around
+
+1:07:27.7 --> 1:07:28.8
+that concept?
+
+1:07:29.3 --> 1:07:34.5
+And, and so right now, like, um, if I were to live a hundred percent off of Bitcoin,
+
+1:07:34.5 --> 1:07:43.6
+which I don't. I don't live 100% off of Bitcoin. If I were to live off 100%, I'm burning AI tokens
+
+1:07:43.6 --> 1:07:47.6
+like crazy. Like, okay, am I going to sell Bitcoin when the price of Bitcoin goes down
+
+1:07:47.6 --> 1:07:52.8
+like 10% on a day to go like pay for my AI tokens? Like, no, I need some kind of buffer
+
+1:07:52.8 --> 1:07:59.1
+in between. Like I need a gradient of different assets with different volatilities to help me
+
+1:07:59.1 --> 1:08:07.0
+live my life without risk or stress. And the assets that we've created help people
+
+1:08:07.0 --> 1:08:14.9
+create that gradient so they can worry less about being their own individual risk managers.
+
+1:08:15.1 --> 1:08:19.3
+If you're holding Bitcoin only, I've heard several people talk about this, like, well,
+
+1:08:19.3 --> 1:08:23.7
+you could just hold Bitcoin only and sell some when you need some. Well, that turns you into
+
+1:08:23.7 --> 1:08:33.8
+a risk manager. Like if, if Bitcoin drops, like people are emotional, like you have an emotional
+
+1:08:33.8 --> 1:08:42.0
+connection to money and whatever that value is. And it's difficult to make decisions when you have
+
+1:08:42.0 --> 1:08:46.4
+emotion tied to volatility and people would say, no, now you have AI, you can pull the emotion out
+
+1:08:46.4 --> 1:08:51.2
+of it. Well, you're going to be emotional in how you interact with your AI and making decisions.
+
+1:08:51.2 --> 1:09:02.9
+right so um i think we help smooth the livability on a like the transition into a bitcoin standard
+
+1:09:02.9 --> 1:09:09.8
+and into a bitcoin world we're kind of like the bridge that gets us to a bitcoin standard in the
+
+1:09:09.8 --> 1:09:14.8
+future and that might be 20 years out that might be 40 years out we don't know but they're like
+
+1:09:14.8 --> 1:09:19.8
+what does a transition look like and i think this is what it looks like it looks like hybrid
+
+1:09:19.8 --> 1:09:26.4
+instruments right like what we've created is kind of a kind of a hybrid instrument where we're taking
+
+1:09:26.4 --> 1:09:32.9
+on the risk profile of the of the underlying bitcoin yeah i mean i i agree with this i i think
+
+1:09:32.9 --> 1:09:37.8
+you're not only taking on the risk of the underlying bitcoin but you are acting upon a
+
+1:09:37.8 --> 1:09:45.9
+thesis that a lot of people still don't even have right and so what you're arbitraging we talked
+
+1:09:45.9 --> 1:09:50.3
+about that in our last conversation too right we talked about the speculative attack on the dollar
+
+1:09:50.3 --> 1:09:57.4
+Like, although I would love for everyone to have figured out Bitcoin today, like it's definitely not happening, right?
+
+1:09:57.5 --> 1:10:06.9
+So I think this is kind of what helped me, you know, with my frame of thinking or reference about what you're doing.
+
+1:10:07.1 --> 1:10:14.2
+It's what I'm doing at a different level based on the expertise that you guys have.
+
+1:10:14.2 --> 1:10:21.0
+We talked about, you know, similarity to how capital is already moving and insurance companies.
+
+1:10:21.2 --> 1:10:22.9
+Yeah. We've created tools.
+
+1:10:23.6 --> 1:10:24.4
+Exactly. Yeah.
+
+1:10:24.6 --> 1:10:25.8
+It's just a tool.
+
+1:10:26.2 --> 1:10:27.1
+I agree.
+
+1:10:27.4 --> 1:10:36.9
+You can create your own Bitcoin tool if you wanted to, but with a corporation, we have the ability to create different tools.
+
+1:10:37.4 --> 1:10:37.6
+Yeah.
+
+1:10:37.6 --> 1:10:43.9
+And that's really, we just changed the utility of the underlying Bitcoin and you could see it, right?
+
+1:10:43.9 --> 1:10:45.4
+Like you could see it in the trading volumes.
+
+1:10:45.5 --> 1:10:47.2
+You could see it with how the securities are performed.
+
+1:10:47.2 --> 1:10:52.1
+you could see uh with what you could do with these things that you couldn't do with bitcoin
+
+1:10:52.1 --> 1:10:59.9
+um yeah it's it's just it's a little different it's all powered by bitcoin when uh early in
+
+1:10:59.9 --> 1:11:04.7
+a conversation you mentioned something about the future and also right you said something you know
+
+1:11:04.7 --> 1:11:09.0
+this is what we're doing for now and i like that because i i tell a lot of people right like
+
+1:11:09.0 --> 1:11:15.7
+uh and as we mentioned before like there will be a time in the future when you can make the bitcoin
+
+1:11:15.7 --> 1:11:22.4
+stack productive right like currently a uh i think it's productive right now but yeah i hear you
+
+1:11:22.4 --> 1:11:31.0
+yeah i i agree but it's like the first two steps of what could be you know a hundred step
+
+1:11:31.0 --> 1:11:37.2
+plan like it's you're just starting out right it's it's it is similar to what an insurance
+
+1:11:37.2 --> 1:11:44.2
+company is doing with the with the piled up money and and you know i would say they are putting it
+
+1:11:44.2 --> 1:11:48.0
+to work more than what you are currently doing but this is where you're going like this is the
+
+1:11:48.0 --> 1:11:53.7
+trajectory right like the bigger the bigger the pile the more you can do the more products you
+
+1:11:53.7 --> 1:12:00.0
+can offer on the right etc right so that that's kind of where where i wanted to go corporate yeah
+
+1:12:00.0 --> 1:12:08.1
+yeah a corporate bitcoin balance sheets will be the risk taking balance sheets of the world yes
+
+1:12:08.1 --> 1:12:14.1
+like this is where i wanted to go what does that look like is that a bitcoin central bank of
+
+1:12:14.1 --> 1:12:22.2
+strategy or like how can people think about this what does that look like in 20 years um i think
+
+1:12:22.2 --> 1:12:28.3
+about this a lot and i i've had a uh i've gone down a few different rabbit holes but like
+
+1:12:28.3 --> 1:12:39.2
+bitcoin is is a great um how i view it is like a a long duration asset like a very very long
+
+1:12:39.2 --> 1:12:49.3
+duration asset so right now it's best matched against long duration liabilities like that's
+
+1:12:49.3 --> 1:12:53.5
+the best match for it right now, which is kind of what we've done, right? We've created a
+
+1:12:53.5 --> 1:12:58.8
+perpetual liability. So we've created a long duration liability matched against a long
+
+1:12:58.8 --> 1:13:08.7
+duration asset. And how I imagine this happening is Bitcoin balance sheets will eat liabilities,
+
+1:13:09.0 --> 1:13:17.9
+eat the world's liabilities from the tail to the head. So as the volatility of Bitcoin reduces
+
+1:13:17.9 --> 1:13:25.4
+over time, the liabilities that Bitcoin balance sheets can consume start to go closer and closer
+
+1:13:25.4 --> 1:13:38.9
+to short duration. And that's a function of just maturity and how I think this marketplace will
+
+1:13:38.9 --> 1:13:50.9
+evolve. If you go shorter, closer to the duration horizon, you need to have more
+
+1:13:50.9 --> 1:13:58.8
+certainty that there's less volatility. So as volatility decreases over time, as more of the
+
+1:13:58.8 --> 1:14:04.9
+Bitcoin supply comes out into the market, as the asset becomes a $2, $4, $10 trillion asset,
+
+1:14:05.6 --> 1:14:13.4
+$100 million claim on a $10 trillion asset is not going to move the needle. It doesn't really move
+
+1:14:13.4 --> 1:14:20.0
+the needle today, but it will move the needle even less in the future. And so that's how I see
+
+1:14:20.0 --> 1:14:25.8
+this happening is that the, uh, Bitcoin balance sheets, whether that be people or corporations
+
+1:14:25.8 --> 1:14:31.1
+or countries that hold tremendous amounts of Bitcoin will be the shock absorbers for the
+
+1:14:31.1 --> 1:14:35.8
+world's risk. Yeah. Which is, which is kind of like balance sheets right now are very thinly
+
+1:14:35.8 --> 1:14:41.1
+capitalized. Like most corporations don't actually hold a lot of money. They don't hold a lot of
+
+1:14:41.1 --> 1:14:47.5
+capital. They're very capital light. Uh, I think that's evolving and changing and I suspect more
+
+1:14:47.5 --> 1:14:55.0
+companies will start to retain capital uh in the form of bitcoin and being able to take risk on it
+
+1:14:55.0 --> 1:15:03.1
+and absorb risk for the world yeah yeah i i agree i think this is also i mentioned cj before with
+
+1:15:03.1 --> 1:15:08.0
+people's reserves right with the bitcoin backed mortgages i mean it's logical that only bitcoiners
+
+1:15:08.0 --> 1:15:14.8
+are doing it because the bitcoiners don't view the volatility as risk right they um they're using
+
+1:15:14.8 --> 1:15:21.0
+the volatility but for example in cj's case right if you you know if you have a 20-year mortgage
+
+1:15:21.0 --> 1:15:27.6
+and you're and you then you know put your 20-year bitcoin outlook next to it then you know that over
+
+1:15:27.6 --> 1:15:34.3
+the 20 years what you just described is going to happen so you know if that is again your thesis
+
+1:15:34.3 --> 1:15:42.1
+of bitcoin then you can act upon it in uh in in a business model kind of way is that risky
+
+1:15:42.1 --> 1:15:47.8
+obviously waking up in the morning is risky you know following any business thesis is is risky
+
+1:15:47.8 --> 1:15:54.9
+but i i think it's very important to to emphasize that again you know we mentioned it a few times
+
+1:15:54.9 --> 1:16:02.6
+but i i really believe it it is it is putting bitcoin to work uh in a way that it works today
+
+1:16:02.6 --> 1:16:09.4
+with a view toward the future where it'll obviously evolve because that is the entire
+
+1:16:09.4 --> 1:16:15.6
+thesis of everyone, I think, that is into Bitcoin. So there's a couple of pieces there. And I think
+
+1:16:15.6 --> 1:16:20.3
+that the credit instruments that we've created are kind of shock absorbers for the Bitcoin market
+
+1:16:20.3 --> 1:16:28.6
+itself. So we are trying to, not we're trying to, we think that the credit instruments will
+
+1:16:28.6 --> 1:16:35.6
+help absorb volatility to the downside in the Bitcoin future. Because historically,
+
+1:16:35.6 --> 1:16:41.4
+when companies have had access to capital markets is when the equity markets have been
+
+1:16:41.4 --> 1:16:49.2
+moving very well. Now, you kind of change the equation. The credit investor is more worried
+
+1:16:49.2 --> 1:16:56.5
+about the credit quality of your balance sheet, not necessarily looking for tremendous equity
+
+1:16:56.5 --> 1:17:02.6
+upside. So you can imagine a world where Bitcoin moves significantly higher, the balance sheet of
+
+1:17:02.6 --> 1:17:09.2
+strategy and strive and improves in the, in that, um, example, the credit quality theoretically
+
+1:17:09.2 --> 1:17:13.4
+improves. And if you're, if you're thinking about designing your life into the future,
+
+1:17:13.4 --> 1:17:19.2
+you might be risk off. Like if Bitcoin doubles, you might be like, I want to risk off a little
+
+1:17:19.2 --> 1:17:23.9
+bit. I might want to peel off a little bit of my Bitcoin exposure and move into a credit instrument
+
+1:17:23.9 --> 1:17:29.4
+because I want some income. So I could just go quit my job and go work and do something else
+
+1:17:29.4 --> 1:17:40.9
+I want to do. And that concept would theoretically support a shock absorption capacity as the
+
+1:17:40.9 --> 1:17:47.9
+interest for the credit should move higher as the price of Bitcoin moves higher. And I think that
+
+1:17:47.9 --> 1:17:53.2
+will provide a dampening effect on Bitcoin's volatility in the future because it's a different
+
+1:17:53.2 --> 1:18:00.0
+pool of capital that's interested in different things that wants lower volatility. And I think
+
+1:18:00.0 --> 1:18:07.7
+that will kind of change this ecosystem and how it evolves. And that track record along that horizon
+
+1:18:07.7 --> 1:18:11.7
+also impacts how we're able to interface with the traditional financial markets. I mean,
+
+1:18:11.8 --> 1:18:17.8
+we're about to pay our hundredth dividend and I can't wait to pay our 500th dividend. And I'm
+
+1:18:17.8 --> 1:18:21.0
+going to go take it, I'm going to go run it around New York and say, look, I've got this,
+
+1:18:21.5 --> 1:18:25.2
+you know, however big the instrument is, I've paid 500 dividends. Like, are you ready to do
+
+1:18:25.2 --> 1:18:31.7
+business with me or what like i've got money good uh i like that metric it's similar to uh you know
+
+1:18:31.7 --> 1:18:38.1
+all the all the days combined that bitcoin has traded 24 7 365 since inception is longer than
+
+1:18:38.1 --> 1:18:45.2
+all the public stock markets have have been trading i think it's a similar type of metric
+
+1:18:45.2 --> 1:18:52.1
+that you can use to showcase you know why why is it important what yeah like it works
+
+1:18:52.1 --> 1:18:53.7
+Bitcoin is actually a thing.
+
+1:18:54.1 --> 1:18:54.9
+Yeah, for sure.
+
+1:18:55.1 --> 1:18:58.9
+And I think, again, you know, like this is, you know,
+
+1:18:59.0 --> 1:19:02.0
+the longer time horizon I took looking at this,
+
+1:19:02.5 --> 1:19:05.5
+the more interesting it got.
+
+1:19:05.6 --> 1:19:09.5
+Like I can also imagine that, and correct me if I'm wrong,
+
+1:19:09.5 --> 1:19:12.6
+but like a product like SATS or SATA,
+
+1:19:12.8 --> 1:19:15.2
+maybe it doesn't even exist in 20 years, right?
+
+1:19:15.2 --> 1:19:18.0
+Because as a company, you also evolve
+
+1:19:18.0 --> 1:19:20.4
+in the business model that you have.
+
+1:19:20.4 --> 1:19:27.5
+That is kind of what, you know, I'm also seeing with strategy itself, right?
+
+1:19:27.5 --> 1:19:32.8
+So right now it is a way to do X, Y, Z and penetrate a market,
+
+1:19:32.9 --> 1:19:38.0
+enter this market, grow, create trust, try to be more transparent
+
+1:19:38.0 --> 1:19:40.5
+than, you know, whatever incumbents and market players
+
+1:19:40.5 --> 1:19:43.8
+are already there, et cetera, which is, again, only possible
+
+1:19:43.8 --> 1:19:48.0
+because it's built on Bitcoin, right?
+
+1:19:48.0 --> 1:19:54.5
+I don't think this would have been possible with Terra Luna or whatever random crypto thing.
+
+1:19:55.1 --> 1:19:59.6
+I know you have to go, so I do want to wrap up.
+
+1:19:59.9 --> 1:20:04.5
+So, you know, if we talk again, 2033, let's say, you know, the gold rush is done.
+
+1:20:06.8 --> 1:20:13.3
+What has to be true for you to say, you know, Bitcoin didn't get acquired, papered over or whatever, but it grew up?
+
+1:20:13.3 --> 1:20:25.1
+Like, what would you want to see for Bitcoin that actually showcases like, hey, it is working as intended as this pristine collateral, et cetera, et cetera?
+
+1:20:26.0 --> 1:20:31.9
+Yeah, I would want the global banking system to change the risk weighting associated with it.
+
+1:20:32.0 --> 1:20:34.5
+So I think that is on the horizon.
+
+1:20:34.7 --> 1:20:39.7
+I have no idea the timeline, but right now it's a 1,250% risk weighting.
+
+1:20:39.8 --> 1:20:42.8
+I think that would be very bullish.
+
+1:20:42.8 --> 1:20:56.4
+If that were to change, then you could foresee the entire GSIB bank institutions adopt Bitcoin and hold Bitcoin as capital on their balance sheets.
+
+1:20:56.9 --> 1:21:00.2
+I think that would be pretty transformative and people would argue against that.
+
+1:21:01.6 --> 1:21:07.0
+And I would see the evolution of the credit market, I think, is going to expand.
+
+1:21:07.0 --> 1:21:16.1
+And there's so much possibility that you can do with these instruments in the structured finance world.
+
+1:21:16.1 --> 1:21:32.1
+And I think their redesign of credit from a illiquid individual bond that's got low yield to a highly liquid equity product with a yield is pretty transformative in capital markets.
+
+1:21:32.3 --> 1:21:39.3
+And I think we are really at the tip of the iceberg of what we can do with those things.
+
+1:21:39.5 --> 1:21:45.6
+And I think the market is going to have a heyday when they start to pivot away from
+
+1:21:45.6 --> 1:21:47.9
+AI data centers, when that starts to cool off.
+
+1:21:48.0 --> 1:21:50.8
+And I think it will cool off a little bit in the future.
+
+1:21:51.4 --> 1:21:56.2
+The market's going to be pivoting to income and income producing assets.
+
+1:21:56.4 --> 1:21:57.9
+And I think there's a lot you could do with those things.
+
+1:21:57.9 --> 1:22:03.8
+So that's kind of where I'm focused or look, that's what I'm watching.
+
+1:22:04.6 --> 1:22:07.0
+And I think that future is very bright.
+
+1:22:08.3 --> 1:22:08.5
+Awesome, man.
+
+1:22:08.6 --> 1:22:09.6
+Well, thanks so much for sharing.
+
+1:22:09.7 --> 1:22:10.6
+Thanks so much for your time.
+
+1:22:10.6 --> 1:22:12.0
+and we'll be in touch
+
+1:22:12.0 --> 1:22:13.5
+and I'll see you soon in Amsterdam.
+
+1:22:14.0 --> 1:22:14.1
+Cheers.
+
+1:22:14.1 --> 1:22:14.4
+Excellent.
+
+1:22:14.5 --> 1:22:15.0
+Thank you.
+
+1:22:15.0 --> 1:22:15.1
+Thank you.
+
+1:22:15.3 --> 1:22:15.5
+Cheers.
+
+1:22:15.7 --> 1:22:15.9
+See ya.
+
+1:22:16.6 --> 1:22:17.9
+I hope you enjoyed this episode.
+
+1:22:18.1 --> 1:22:18.7
+If you did,
+
+1:22:18.8 --> 1:22:20.2
+you can click here to find more.
+
+1:22:20.3 --> 1:22:20.9
+Just like it
+
+1:22:20.9 --> 1:22:22.2
+and click here to find
+
+1:22:22.2 --> 1:22:24.7
+all Bitcoin for Millennials podcast episodes.
+
+1:22:25.2 --> 1:22:25.5
+Also,
+
+1:22:25.7 --> 1:22:27.2
+if you want to help me shine a light
+
+1:22:27.2 --> 1:22:28.7
+on the message of Bitcoin,
+
+1:22:29.1 --> 1:22:30.2
+please like this video
+
+1:22:30.2 --> 1:22:32.3
+and subscribe to stay connected.
+
+1:22:32.6 --> 1:22:34.3
+I hope to see you for a next episode.
+
+1:22:34.6 --> 1:22:34.8
+Bye.
