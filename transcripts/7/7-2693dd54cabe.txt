@@ -1,0 +1,2204 @@
+0:00:00.0 --> 0:00:01.8
+What if the dollar never collapses?
+
+0:00:02.1 --> 0:00:06.4
+What if it's still here in the year 2100 and Bitcoin wins anyway?
+
+0:00:06.8 --> 0:00:08.6
+That's what Cory Klippsten believes.
+
+0:00:08.8 --> 0:00:13.5
+He's the CEO of Swan, the host of Outside Money, and one of the most rational voices
+
+0:00:13.5 --> 0:00:14.4
+in Bitcoin.
+
+0:00:14.8 --> 0:00:20.1
+No hyperinflation, no imminent collapse, and Bitcoin payment still maybe 15 years off.
+
+0:00:20.4 --> 0:00:22.9
+And yet he buys Bitcoin every single day.
+
+0:00:22.9 --> 0:00:29.1
+We get into why Silicon Valley missed Bitcoin and why capitalism is losing the moral argument
+
+0:00:29.1 --> 0:00:29.9
+right now.
+
+0:00:30.0 --> 0:00:35.4
+and wait for his prediction on the euro because he doesn't think it makes it to 2050.
+
+0:00:35.8 --> 0:00:39.4
+If you're enjoying my content, it would mean a lot to me if you could subscribe to my channel
+
+0:00:39.4 --> 0:00:44.6
+and like my video to support my journey. Thanks a lot. Now let's dive in to this episode.
+
+0:00:46.6 --> 0:00:54.6
+Bitcoin exists, right? It is forcibly transparent. It is just a thing doing its thing and
+
+0:00:54.6 --> 0:01:01.1
+continuously doing that. And just by being that and anyone being able to verify and use it,
+
+0:01:01.1 --> 0:01:05.9
+It actually showed me that everything else wasn't really like that.
+
+0:01:06.1 --> 0:01:10.0
+Was there like a thing that clicked for you where you were really like,
+
+0:01:10.7 --> 0:01:13.6
+okay, this is strange. I thought it worked like this.
+
+0:01:14.0 --> 0:01:18.8
+I would say the thread that kind of runs through a lot more of my life and career
+
+0:01:18.8 --> 0:01:24.5
+that encouraged me to pursue more knowledge of Bitcoin
+
+0:01:24.5 --> 0:01:27.6
+and that was kind of self-reinforcing once I got into Bitcoin.
+
+0:01:27.6 --> 0:01:30.5
+and it illuminated more and more of my past
+
+0:01:30.5 --> 0:01:32.7
+and wanting to be more and more in that vein
+
+0:01:32.7 --> 0:01:34.9
+was really just truth-seeking.
+
+0:01:35.8 --> 0:01:38.0
+I think I've always been trying to figure out
+
+0:01:38.0 --> 0:01:40.1
+what's true objectively,
+
+0:01:40.6 --> 0:01:43.6
+and I've always kind of rejected, you know,
+
+0:01:43.8 --> 0:01:45.8
+Dadaist deconstructionism
+
+0:01:45.8 --> 0:01:47.5
+and kind of a lot of the vestiges
+
+0:01:47.5 --> 0:01:49.9
+of my parents' generation with the boomers
+
+0:01:49.9 --> 0:01:52.8
+and, you know, moral relativism
+
+0:01:52.8 --> 0:01:55.7
+and everything subjective and kind of that,
+
+0:01:55.7 --> 0:01:58.2
+that never really made, never connected with me.
+
+0:01:58.5 --> 0:02:03.6
+I much more like first principles and I like stats and I like probability and I like trying
+
+0:02:03.6 --> 0:02:11.6
+to figure out what's real and what's true. And I think Bitcoin is great for that because you just
+
+0:02:11.6 --> 0:02:17.4
+can't, there's this one thing that just can't be faked and that you can't mess around with in the
+
+0:02:17.4 --> 0:02:23.8
+way that pretty much everything else can be gamed in some way to somebody's advantage that's not
+
+0:02:23.8 --> 0:02:32.8
+playing by the rules. And I like that a lot about Bitcoin. I guess the first bucket of assets that
+
+0:02:32.8 --> 0:02:42.0
+I compared it to was crypto, right? It was all the altcoins and crypto tokens. And I'm class of 17,
+
+0:02:42.3 --> 0:02:48.3
+so got interested in, I think it was May of 17 and the price had run up a bunch of $3,000 or $4,000
+
+0:02:48.3 --> 0:02:57.0
+per Bitcoin. But there was so much noise in my professional circle being fully intertwined with
+
+0:02:57.0 --> 0:03:03.8
+Silicon Valley and the tech scene in Los Angeles as well. It was all just crypto. There were no
+
+0:03:03.8 --> 0:03:08.7
+Bitcoiners the way that we would define that. There was not a Bitcoin maximalist to be found
+
+0:03:08.7 --> 0:03:16.3
+in 2017 anywhere whatsoever. So the earliest signals that I was getting were just like,
+
+0:03:16.3 --> 0:03:20.9
+it's it's one of the cryptos and it's a big one and it's been around but you know they're all just
+
+0:03:20.9 --> 0:03:25.2
+like bullshitting and you know and a lot of that was kind of convincing because you know the uh
+
+0:03:25.2 --> 0:03:30.9
+the signals were coming from places like andreason horowitz and union square ventures and sequoia
+
+0:03:30.9 --> 0:03:37.1
+capital and you know these are the firms that if you come from you know platforms and market
+
+0:03:37.1 --> 0:03:42.3
+networks and sas companies and ad tech etc i mean these are the people that you read and do business
+
+0:03:42.3 --> 0:03:47.8
+with. And it's a lot of the best thinkers in the venture space. I've lost a tremendous amount of
+
+0:03:47.8 --> 0:03:56.2
+respect for those firms and those people since. So I think in the first place, by the time I came
+
+0:03:56.2 --> 0:04:01.2
+out the other side of that, and I think it was basically by March, April of 2018, I completely
+
+0:04:01.2 --> 0:04:06.0
+realized that Bitcoin was totally different than all the other cryptos. And that frankly, I didn't
+
+0:04:06.0 --> 0:04:12.2
+see any reason for any of them to ever hold value you know over the long term versus bitcoin
+
+0:04:12.2 --> 0:04:20.8
+and it it made me then i i was not subject to gal man amnesia it made me start to be very critical
+
+0:04:20.8 --> 0:04:27.6
+of everything that i read and learned coming out of the venture industry and out of you know the
+
+0:04:27.6 --> 0:04:33.2
+mouths of august startup founders and etc and i just started to be very skeptical about the things
+
+0:04:33.2 --> 0:04:34.9
+that they set in every other industry too.
+
+0:04:35.8 --> 0:04:38.4
+So that kind of just rolled
+
+0:04:38.4 --> 0:04:40.4
+and those two things were happening.
+
+0:04:40.6 --> 0:04:43.2
+I was very kind of disillusioned
+
+0:04:43.2 --> 0:04:46.5
+by the mainstream Silicon Valley
+
+0:04:46.5 --> 0:04:48.8
+venture capital industry's participation
+
+0:04:48.8 --> 0:04:50.4
+in shitcoins.
+
+0:04:51.1 --> 0:04:54.0
+And then I also was looking at the career
+
+0:04:54.0 --> 0:04:56.4
+that I had been on the path of
+
+0:04:56.4 --> 0:04:57.4
+for quite some time.
+
+0:04:57.8 --> 0:05:01.2
+I actually decided in something like 2009
+
+0:05:01.2 --> 0:05:02.5
+that I wanted to get into startups
+
+0:05:02.5 --> 0:05:04.4
+and I went to Google specifically
+
+0:05:04.4 --> 0:05:06.4
+so that I could use it to get into startups
+
+0:05:06.4 --> 0:05:08.9
+and then I went into startups full time.
+
+0:05:09.8 --> 0:05:12.1
+And over the course of those two things,
+
+0:05:12.4 --> 0:05:13.8
+kind of working at each other,
+
+0:05:14.3 --> 0:05:15.3
+really into Bitcoin,
+
+0:05:16.0 --> 0:05:19.1
+really disappointed with that industry.
+
+0:05:19.9 --> 0:05:21.7
+I think the combination of those
+
+0:05:21.7 --> 0:05:24.4
+made me want to change my career
+
+0:05:24.4 --> 0:05:26.7
+and actually start a Bitcoin company
+
+0:05:26.7 --> 0:05:30.4
+and just get away from a lot of what I had been working on.
+
+0:05:30.8 --> 0:05:32.4
+That's a super interesting thread.
+
+0:05:32.4 --> 0:05:39.4
+I've spent also like a decade in startups, VC, investing, you know, early stage companies.
+
+0:05:39.9 --> 0:05:44.9
+And I think I read the same people that you were reading from, right?
+
+0:05:45.0 --> 0:05:53.3
+And for example, I think Mark Anderson has an essay that's probably from like 2012, 2013,
+
+0:05:53.3 --> 0:05:57.1
+where he talks about Bitcoin and the profound impact and blah, blah, blah,
+
+0:05:57.1 --> 0:06:00.3
+to then go on to sponsor
+
+0:06:00.3 --> 0:06:04.8
+and invest in a lot of crypto-related stuff, right?
+
+0:06:04.9 --> 0:06:06.5
+I think it's very interesting that you shared it.
+
+0:06:06.6 --> 0:06:07.6
+What do you think that is?
+
+0:06:07.7 --> 0:06:11.5
+Is that just like the VC money game mindset
+
+0:06:11.5 --> 0:06:14.2
+or thinking like Bitcoin is like Netscape
+
+0:06:14.2 --> 0:06:16.8
+and there will always be like a better technology
+
+0:06:16.8 --> 0:06:18.4
+or like what are they missing?
+
+0:06:18.4 --> 0:06:22.1
+Even Chamath this week had this anti-Bitcoin post
+
+0:06:22.1 --> 0:06:25.7
+where I'm just realizing he never really understood it,
+
+0:06:25.7 --> 0:06:29.4
+But he has been talking about it for a very long time, for example.
+
+0:06:29.7 --> 0:06:34.2
+Let's be clear, he doesn't deserve the even preface.
+
+0:06:34.4 --> 0:06:36.3
+It should be like, especially Chamath.
+
+0:06:37.2 --> 0:06:37.6
+Yes.
+
+0:06:38.2 --> 0:06:46.4
+I mean, he's one of the worst, the worst, least moral monetizers in that ecosystem and has been for a long time.
+
+0:06:46.4 --> 0:06:53.9
+uh you know broadly what i think it is i i think that the silicon valley of you know the 70s through
+
+0:06:53.9 --> 0:07:04.6
+the 90s uh really you know all the way up through probably the gfc so even even 2006 2007 i think
+
+0:07:04.6 --> 0:07:11.1
+they would have that version of silicon valley would have gotten it a lot more deeply uh i think
+
+0:07:11.1 --> 0:07:15.8
+the bankers started moving out to silicon valley and some of the dc firms started to function more
+
+0:07:15.8 --> 0:07:18.9
+I was banks a little bit around the dot-com,
+
+0:07:18.9 --> 0:07:22.3
+but the huge switchover
+
+0:07:22.3 --> 0:07:26.3
+basically happened right during and after
+
+0:07:26.3 --> 0:07:27.6
+the global financial crisis.
+
+0:07:28.6 --> 0:07:32.0
+I always make the joke, which is extremely true.
+
+0:07:32.4 --> 0:07:34.4
+It was basically from 2008 onward,
+
+0:07:35.0 --> 0:07:37.7
+you couldn't get girls in New York saying you were a banker.
+
+0:07:38.8 --> 0:07:41.0
+A lot of guys stopped wanting to be bankers
+
+0:07:41.0 --> 0:07:43.0
+and they went to go do the sexy new tech thing.
+
+0:07:43.0 --> 0:07:45.7
+The app class with the iPhone was 2007
+
+0:07:45.7 --> 0:07:54.2
+and then GFC and so basically all the bankers from Harvard, Stanford, Wharton went out west
+
+0:07:54.2 --> 0:08:02.1
+instead of going to New York and they basically brought that with them and I think it wasn't
+
+0:08:02.1 --> 0:08:08.4
+until probably 2013, 2014 that I actually was aware of how these firms were actually doing
+
+0:08:08.4 --> 0:08:15.1
+deals and that they were actually bankers, not VCs in many cases. So a classic early
+
+0:08:15.1 --> 0:08:19.5
+example of this, and Jason was probably doing this from the very beginning, but it was really
+
+0:08:19.5 --> 0:08:30.0
+obvious by 2013-14. I remember they did a Pinterest round. And so they worked with management on the
+
+0:08:30.0 --> 0:08:37.4
+same side of the table as management and set a very high valuation and agreed to lead the round
+
+0:08:37.4 --> 0:08:43.2
+with a small investment. And then the only way to get into the round for everybody else was through
+
+0:08:43.2 --> 0:08:50.9
+an Andres and SPV, where they get two and 20 on the SPV plus their fund. And so it was just kind
+
+0:08:50.9 --> 0:08:57.1
+of, it turned into the age of packaging and marketing. And it wasn't about placing bets
+
+0:08:57.1 --> 0:09:01.1
+on these teams. It was like, let's pick the winners and let's package them and let's
+
+0:09:01.1 --> 0:09:07.0
+screw everybody else. And so I think when it comes to Bitcoin, it's kind of more like
+
+0:09:07.0 --> 0:09:11.0
+if they can make money on it, they will, right?
+
+0:09:11.1 --> 0:09:14.6
+They want flow and they want deals
+
+0:09:14.6 --> 0:09:17.0
+a lot more than selecting the best things
+
+0:09:17.0 --> 0:09:19.5
+and just waiting for it to happen.
+
+0:09:19.8 --> 0:09:21.5
+They're trying to do deals all the time
+
+0:09:21.5 --> 0:09:23.4
+and get to the next fund as fast as possible
+
+0:09:23.4 --> 0:09:25.1
+and deploy this fund as fast as possible
+
+0:09:25.1 --> 0:09:26.4
+so they can raise the next one
+
+0:09:26.4 --> 0:09:28.5
+and flatten out that J curve
+
+0:09:28.5 --> 0:09:31.2
+and that quick time to liquidity
+
+0:09:31.2 --> 0:09:33.4
+when they launched a shit coin
+
+0:09:33.4 --> 0:09:35.4
+and then they could dump it really quickly
+
+0:09:35.4 --> 0:09:36.9
+and get the money out
+
+0:09:36.9 --> 0:09:40.0
+instead of having to wait for a company to go public or get acquired
+
+0:09:40.0 --> 0:09:44.5
+was just kind of too good for a lot of these people
+
+0:09:44.5 --> 0:09:49.2
+that didn't have any sort of scruples to pass up.
+
+0:09:51.4 --> 0:09:53.7
+Bitcoin in self-custody is the revolution,
+
+0:09:53.9 --> 0:09:56.3
+but as we've recently seen with the cold card exploit,
+
+0:09:56.4 --> 0:10:00.4
+you could have done everything right and still fall victim to faulty software.
+
+0:10:00.4 --> 0:10:03.2
+When I realized I never had the proper setup,
+
+0:10:03.4 --> 0:10:06.2
+even though I thought I had, I knew I needed help
+
+0:10:06.2 --> 0:10:08.1
+and that's how I found the Bitcoin Way.
+
+0:10:08.1 --> 0:10:15.9
+Their security experts taught me how to self-custody my Bitcoin the right way with air-gapped wallets, backups, running a node, the full architecture.
+
+0:10:16.3 --> 0:10:21.3
+None of their customers were affected by the cold card exploit because they had the proper setup.
+
+0:10:21.7 --> 0:10:24.9
+Bitcoin is way less stressful when it's not a solo mission.
+
+0:10:25.3 --> 0:10:34.1
+That's why a partner with the Bitcoin Way aiming to help 1,000 people get a 100% self-custody setup so they can enjoy the same sovereignty as I do.
+
+0:10:34.1 --> 0:10:40.0
+You can book a free intro call today with the BitcoinWay team at thebitcoinway.com slash Bram.
+
+0:10:40.3 --> 0:10:44.9
+You'll end up with a bulletproof setup, more skills, and a lot more confidence.
+
+0:10:45.2 --> 0:10:47.8
+That's thebitcoinway.com slash Bram.
+
+0:10:49.8 --> 0:10:53.6
+Most people think buying Bitcoin with a DCA strategy means one thing.
+
+0:10:54.0 --> 0:10:56.0
+Same amount, same interval, forever.
+
+0:10:56.6 --> 0:10:58.2
+Infity takes a different approach.
+
+0:10:58.4 --> 0:11:00.7
+They have four automated Bitcoin strategies,
+
+0:11:00.7 --> 0:11:05.0
+ranging from simple set-and-forget DCA to strategies that adjust how much you buy
+
+0:11:05.0 --> 0:11:07.5
+depending on longer-term market conditions.
+
+0:11:07.6 --> 0:11:09.2
+And if you want to be more aggressive,
+
+0:11:09.5 --> 0:11:12.6
+their TurboBuy feature adds 60% extra buying power
+
+0:11:12.6 --> 0:11:14.2
+to every recurring purchase.
+
+0:11:14.6 --> 0:11:16.7
+Their flagship strategy, TurboBuy Plus,
+
+0:11:16.8 --> 0:11:19.4
+combines that extra buying power with dynamic buying,
+
+0:11:19.8 --> 0:11:21.5
+buying more when Bitcoin is cheaper
+
+0:11:21.5 --> 0:11:23.4
+and less when it's overheated.
+
+0:11:23.6 --> 0:11:26.7
+So instead of forcing everyone into the same DCA strategy,
+
+0:11:26.8 --> 0:11:28.8
+you can choose how you want to stack.
+
+0:11:28.9 --> 0:11:31.5
+If you're new to Infity, download it through my link below,
+
+0:11:31.5 --> 0:11:33.7
+use code BRAM, that's B-R-A-M,
+
+0:11:33.7 --> 0:11:35.5
+and earn up to 50 euros in Bitcoin
+
+0:11:35.5 --> 0:11:37.4
+across your first 10 recurring buys.
+
+0:11:37.8 --> 0:11:40.0
+Now have fun stacking those sets.
+
+0:11:41.9 --> 0:11:43.4
+So I kind of feel, you know,
+
+0:11:43.6 --> 0:11:46.3
+perhaps it was more like the money incentives
+
+0:11:46.3 --> 0:11:49.6
+like you're sharing that attracted more people
+
+0:11:49.6 --> 0:11:51.5
+to crypto slash web tree
+
+0:11:51.5 --> 0:11:55.9
+than rather, you know, technological profoundness
+
+0:11:55.9 --> 0:11:58.7
+or discovery of Bitcoin, for example.
+
+0:11:58.8 --> 0:12:02.1
+And that I think distracted also
+
+0:12:02.1 --> 0:12:05.0
+and took a lot of liquidity away from Bitcoin
+
+0:12:05.0 --> 0:12:08.8
+related companies and startups and i also wanted to ask you about that you have a lot of experience
+
+0:12:08.8 --> 0:12:15.6
+with these early stage companies what what do you think the state of that is in bitcoin now like i
+
+0:12:15.6 --> 0:12:24.9
+i personally don't think there's a lot of bitcoin related startups or at least less than i think
+
+0:12:24.9 --> 0:12:29.8
+there there were before and i really wonder what do you think about that well you're not going to
+
+0:12:29.8 --> 0:12:37.1
+see a lot of them started in a bear market that's for sure and then you know if uh if historically
+
+0:12:37.1 --> 0:12:38.8
+the ways to make money in Bitcoin
+
+0:12:38.8 --> 0:12:41.0
+that have actually worked
+
+0:12:41.0 --> 0:12:42.9
+for some companies. It's basically
+
+0:12:42.9 --> 0:12:44.9
+brokerage.
+
+0:12:45.6 --> 0:12:47.1
+So selling Bitcoin
+
+0:12:47.1 --> 0:12:49.4
+and then or trading Bitcoin
+
+0:12:49.4 --> 0:12:51.5
+and then Bitcoin mining and that's pretty much
+
+0:12:51.5 --> 0:12:53.5
+it. I think the only thing
+
+0:12:53.5 --> 0:12:55.5
+that's been added in the last few
+
+0:12:55.5 --> 0:12:57.5
+years probably that's profitable is lending
+
+0:12:57.5 --> 0:13:00.0
+really. That can
+
+0:13:00.0 --> 0:13:01.2
+be rather profitable.
+
+0:13:02.4 --> 0:13:04.1
+That market's mostly been
+
+0:13:04.1 --> 0:13:06.2
+eaten by Tether so
+
+0:13:06.2 --> 0:13:11.7
+far because they're just willing to lend below the market cost of capital that everybody else
+
+0:13:11.7 --> 0:13:19.0
+has. So they're kind of the market for lending. And that ends up being kind of just part of
+
+0:13:19.0 --> 0:13:23.0
+Bitcoin financial services anyway. It doesn't really have to be separate, which is why I think
+
+0:13:23.0 --> 0:13:28.2
+you've seen a lot of the exchanges and brokerages add lending. And then I think Ledin, which is a
+
+0:13:28.2 --> 0:13:33.5
+tether company now, I think they're getting into brokerage, right? Because it's just another
+
+0:13:33.5 --> 0:13:39.4
+financial service. And then on the mining side, that's just data centers. There's not that much
+
+0:13:39.4 --> 0:13:46.2
+special about it anymore. I think there are better operating teams and worse operating teams and
+
+0:13:46.2 --> 0:13:55.0
+there are better financial partners and worse financial partners. But it is a commodity
+
+0:13:55.0 --> 0:14:02.0
+business. It probably historically, I don't even know if the entire industry broadly because
+
+0:14:02.0 --> 0:14:06.8
+there's been so many bad companies it's probably been negative some and i think like the best
+
+0:14:06.8 --> 0:14:12.1
+miners just kind of eat the lunch of all the other ones so you know you better be really good and you
+
+0:14:12.1 --> 0:14:15.8
+better have a lot of capital because it's a scale game and it takes a lot of a lot of capital and a
+
+0:14:15.8 --> 0:14:23.6
+lot of smart operations to make it um you know payments is probably 15 years off maybe before
+
+0:14:23.6 --> 0:14:28.0
+i would expect like good returns and i'm invested in a bunch of those because you know what if i'm
+
+0:14:28.0 --> 0:14:34.2
+wrong. So I have little bets placed on some of the best ones that I think will be early or have
+
+0:14:34.2 --> 0:14:39.5
+the ability to be a cockroach and just be around for when there's actually demand for Bitcoin
+
+0:14:39.5 --> 0:14:49.3
+payments someday. But yeah, it's hard to point to something that's just crushing it in Bitcoin.
+
+0:14:49.8 --> 0:14:57.5
+It seems like there's four Bitcoin financial services companies that have enough scale that
+
+0:14:57.5 --> 0:15:02.1
+have been around for a long time in the US that will probably all like it's Swan Strike River
+
+0:15:02.1 --> 0:15:08.8
+Unchained will probably be around for a long time so that's that's cool and it's nice to
+
+0:15:08.8 --> 0:15:15.0
+to see that because obviously there have been hundreds and hundreds of attempts at that but
+
+0:15:15.0 --> 0:15:21.1
+yeah there's not a lot of new ones started but broadly this is a story of you know Bitcoin most
+
+0:15:21.1 --> 0:15:28.7
+of the heavy work of Bitcoin marketing and selling etc is just being done by the companies that
+
+0:15:28.7 --> 0:15:35.0
+already existed yeah right i mean it's it's just goldman sachs can sell you real bitcoin or an etf
+
+0:15:35.0 --> 0:15:41.1
+and so can fidelity and you know morgan stanley i don't know if they have real bitcoin but they
+
+0:15:41.1 --> 0:15:45.8
+got multiple private funds and they have their etf now so i think the vast majority of the volumes
+
+0:15:45.8 --> 0:15:51.0
+is going through crypto exchanges and then trad fi firms that are mostly selling paper products
+
+0:15:51.0 --> 0:15:57.6
+and occasionally on-chain bitcoin i kind of want to focus also on on education on on bitcoin i
+
+0:15:57.6 --> 0:16:00.8
+I really like your video series or podcast.
+
+0:16:01.0 --> 0:16:02.8
+I don't know what you call it yourself,
+
+0:16:02.9 --> 0:16:07.0
+but Outside Money, I love the clips
+
+0:16:07.0 --> 0:16:10.0
+and you sharing your thoughts on that.
+
+0:16:10.2 --> 0:16:12.6
+On one side, I think the thesis is playing out more than ever.
+
+0:16:12.8 --> 0:16:15.8
+On the other side, I think people are distracted more than ever.
+
+0:16:15.9 --> 0:16:20.0
+So I really wonder what you see in terms of that
+
+0:16:20.0 --> 0:16:23.8
+and if we are actually having success in educating people
+
+0:16:23.8 --> 0:16:29.5
+Or if you think that it's just going to stay chaotic and vague
+
+0:16:29.5 --> 0:16:34.5
+and people will dismiss it, etc. for longer than maybe we are comfortable with.
+
+0:16:34.5 --> 0:16:40.9
+So one thing I've noticed is that a lot of people burn out
+
+0:16:40.9 --> 0:16:45.3
+and they get tired of providing the education.
+
+0:16:46.5 --> 0:16:50.2
+And so there are very few educators still around
+
+0:16:50.2 --> 0:16:55.6
+that were doing a lot of education 12 years ago, let's say.
+
+0:16:55.6 --> 0:17:03.6
+2014 or 15 years ago, 2011. Those people are kind of long gone. They either kind of forked off and
+
+0:17:03.6 --> 0:17:09.5
+went into altcoins or they wrote their book in 2016 and figured they'd done enough. They stopped
+
+0:17:09.5 --> 0:17:16.0
+doing their podcast in 2017 and kind of passed the torch. And the people that are really eager
+
+0:17:16.0 --> 0:17:23.2
+to do education for the most part are usually people that are super, super excited and just
+
+0:17:23.2 --> 0:17:28.5
+want to talk about it and they want to educate you know because one of the best ways to to learn
+
+0:17:28.5 --> 0:17:33.6
+is to teach and so they're investigating things and they want to share what they found and so
+
+0:17:33.6 --> 0:17:38.9
+you know by definition like this is the reason we have the classics right it's the ones that
+
+0:17:38.9 --> 0:17:49.4
+actually survived and and and last through time and remain important and and very little of today's
+
+0:17:49.4 --> 0:17:57.0
+literature or music actually matters and is as good as the best of what's come before that's
+
+0:17:57.0 --> 0:18:04.4
+just definitionally true so similarly a lot of what's kind of in the algorithm today it's not
+
+0:18:04.4 --> 0:18:11.6
+our best stuff most of it's not very good compared to the best of what's come before because that was
+
+0:18:11.6 --> 0:18:24.5
+the best. And so I often struggled in the early days thinking like, I didn't want to sound like
+
+0:18:24.5 --> 0:18:30.3
+the things I was saying were derivative or that it was just copying, or maybe it was a mashup of
+
+0:18:30.3 --> 0:18:37.1
+one or two or three things that I'd basically heard or read from other people. And this was
+
+0:18:37.1 --> 0:18:42.8
+actually the subject of my speech to kick off Pacific Bitcoin in 2023, which is about when it
+
+0:18:42.8 --> 0:18:48.8
+really crystallized for me so i'm you know four years into swan which i started in fall of 2019
+
+0:18:48.8 --> 0:18:54.9
+basically and after four years i was kind of hitting that you know to kind of keep trotting
+
+0:18:54.9 --> 0:19:02.0
+this stuff out and keep doing it and uh you know i really credit my my cousin uh excited to go see
+
+0:19:02.0 --> 0:19:09.0
+cameron's uh cameron get married out in uh out in california next month um he came to a swan salon
+
+0:19:09.0 --> 0:19:14.1
+that was that's our monthly event series for private clients of swan and i was just you know
+
+0:19:14.1 --> 0:19:18.5
+sharing with him after that i kind of it was a little draining to be on stage because i felt
+
+0:19:18.5 --> 0:19:23.2
+like i'd said these things before and if i hadn't said it before i felt like somebody else had said
+
+0:19:23.2 --> 0:19:29.5
+it before and he said you have no idea what you're talking about like everybody was sitting there with
+
+0:19:29.5 --> 0:19:34.0
+rapt attention and they were getting a ton of value and everybody i've talked to since you know
+
+0:19:34.0 --> 0:19:37.0
+since the panel was like super thankful
+
+0:19:37.0 --> 0:19:38.2
+that you guys had done that.
+
+0:19:38.6 --> 0:19:40.7
+And, you know, he explained something to me,
+
+0:19:40.8 --> 0:19:42.9
+you know, being a creature of Hollywood
+
+0:19:42.9 --> 0:19:45.6
+and social media, a little bit younger than me.
+
+0:19:45.7 --> 0:19:46.8
+And he actually grew up in Hollywood.
+
+0:19:47.1 --> 0:19:49.3
+And, you know, and I know this from my days at Google
+
+0:19:49.3 --> 0:19:50.7
+and working on YouTube, et cetera,
+
+0:19:50.7 --> 0:19:53.3
+but it's like, you know, over 99% of the views
+
+0:19:53.3 --> 0:19:57.0
+on video views come on new content.
+
+0:19:57.3 --> 0:19:58.5
+And I'm sure that's probably true
+
+0:19:58.5 --> 0:19:59.7
+of written content as well.
+
+0:19:59.8 --> 0:20:01.3
+People are always reading new shit, right?
+
+0:20:01.6 --> 0:20:01.7
+Yeah.
+
+0:20:01.9 --> 0:20:04.1
+And so if you have somebody's attention
+
+0:20:04.1 --> 0:20:06.3
+and you're the voice that they've chosen to listen to
+
+0:20:06.3 --> 0:20:07.7
+on a subject like Bitcoin,
+
+0:20:08.0 --> 0:20:09.8
+you actually kind of have a duty
+
+0:20:09.8 --> 0:20:13.4
+to bring and resurface all of the best.
+
+0:20:13.6 --> 0:20:14.7
+You have to play the hits.
+
+0:20:14.8 --> 0:20:16.5
+You have to go back through the anthology,
+
+0:20:16.7 --> 0:20:19.8
+through the canon and surface the best of Bitcoin.
+
+0:20:21.0 --> 0:20:23.6
+And frankly, I will be doing a lot more of that
+
+0:20:23.6 --> 0:20:24.9
+with outside money,
+
+0:20:25.0 --> 0:20:27.6
+especially as we round the corner into another bull market.
+
+0:20:27.7 --> 0:20:30.5
+I just think it's been a really heavy news cycle
+
+0:20:30.5 --> 0:20:31.5
+the last couple of months.
+
+0:20:31.6 --> 0:20:33.1
+And so I've been doing more timely stuff.
+
+0:20:33.1 --> 0:20:36.9
+But the goal really is to do a lot more evergreen content.
+
+0:20:37.4 --> 0:20:42.0
+I think two of my biggest videos that have done something like a half mil each,
+
+0:20:42.4 --> 0:20:44.4
+one was about 6102 attacks.
+
+0:20:44.9 --> 0:20:47.6
+Another one was about why Bitcoin isn't a Ponzi scheme.
+
+0:20:48.0 --> 0:20:49.6
+I think the one that's been bookmarked the most
+
+0:20:49.6 --> 0:20:52.7
+is just a simple explanation of how Bitcoin mining works.
+
+0:20:54.0 --> 0:20:57.8
+So it's hard because I've talked about this before
+
+0:20:57.8 --> 0:21:00.8
+and other people are better at it than me.
+
+0:21:00.8 --> 0:21:20.7
+You know, so like, it's like, I don't want to go in and talk about layered money when, you know, Nick Batia came up with the concept, you know, or, you know, I think I did a video about, you know, the 168 years between the invention of the telegraph and Bitcoin and how that was just such a weird interregnum period where contract and settlement happened at different times.
+
+0:21:20.7 --> 0:21:24.9
+but that's obviously straight from Broken Money with Lynn Alden.
+
+0:21:25.0 --> 0:21:27.2
+And I know I'm not doing as good a job as she is,
+
+0:21:27.3 --> 0:21:30.0
+but I have the audience by definition,
+
+0:21:30.2 --> 0:21:31.4
+the one that's watching me.
+
+0:21:32.0 --> 0:21:33.7
+Sorry, that's the best they're going to get.
+
+0:21:34.4 --> 0:21:36.6
+And I can mention the source material
+
+0:21:36.6 --> 0:21:39.2
+and who talks about it more intelligently or whatever,
+
+0:21:39.3 --> 0:21:40.9
+but they've chosen to listen to me
+
+0:21:40.9 --> 0:21:43.0
+and I'm out there doing it four or five times a week.
+
+0:21:43.2 --> 0:21:47.7
+So it is incumbent upon me to actually tell them those things.
+
+0:21:47.7 --> 0:21:50.0
+So I just encourage people,
+
+0:21:50.0 --> 0:21:54.7
+you know if you have an audience it's it's because people enjoy learning from you and they
+
+0:21:54.7 --> 0:22:00.9
+want to hear how you talk about something and it's it's not only just okay and you don't just
+
+0:22:00.9 --> 0:22:06.9
+have permission to go and basically like use a cheat sheet and go back to the best stuff that's
+
+0:22:06.9 --> 0:22:12.4
+come out before you actually have a duty you have a duty to go back and like you know do your own
+
+0:22:12.4 --> 0:22:18.7
+version of you know stefan laver's introduction to austrian economics episode 71 from like 2017
+
+0:22:18.7 --> 0:22:20.8
+or 2018 like your audience
+
+0:22:20.8 --> 0:22:22.5
+doesn't know who these people are and
+
+0:22:22.5 --> 0:22:24.1
+you got to explain you know
+
+0:22:24.1 --> 0:22:26.3
+Menger and Mises and Hayek you know
+
+0:22:26.3 --> 0:22:27.8
+yeah yeah yeah yeah
+
+0:22:27.8 --> 0:22:30.4
+one of the videos that I
+
+0:22:30.4 --> 0:22:32.6
+saw that I
+
+0:22:32.6 --> 0:22:34.4
+that I really liked is you were talking
+
+0:22:34.4 --> 0:22:36.2
+about how there were all these
+
+0:22:36.2 --> 0:22:38.5
+different kinds of money and different
+
+0:22:38.5 --> 0:22:39.7
+kinds of
+
+0:22:39.7 --> 0:22:42.2
+units of account in
+
+0:22:42.2 --> 0:22:44.5
+New Amsterdam and
+
+0:22:44.5 --> 0:22:46.5
+you talked about how
+
+0:22:46.5 --> 0:22:48.5
+you know people had
+
+0:22:48.5 --> 0:22:56.5
+pricing in silver in um like guilders right in beads even but also people are saying you know
+
+0:22:56.5 --> 0:23:00.9
+like my house is worth eight hundred thousand dollars and but yeah they they don't really
+
+0:23:00.9 --> 0:23:09.2
+understand that you know the unit of account uh has lost its value more than you know the value
+
+0:23:09.2 --> 0:23:14.9
+of their home actually increased so do you think it'll become clear to more people that you know
+
+0:23:14.9 --> 0:23:20.6
+For example, that housing part is actually a big tell
+
+0:23:20.6 --> 0:23:24.1
+in how the currency is being debased
+
+0:23:24.1 --> 0:23:27.0
+and that they're actually measuring their lives
+
+0:23:27.0 --> 0:23:28.6
+with the wrong unit of account.
+
+0:23:28.8 --> 0:23:30.2
+They don't think they're measuring it
+
+0:23:30.2 --> 0:23:31.3
+with the wrong unit of account
+
+0:23:31.3 --> 0:23:34.6
+because the erosion is like, it's just slow enough,
+
+0:23:35.5 --> 0:23:37.9
+it's just stable enough that they're able
+
+0:23:37.9 --> 0:23:41.2
+to kind of still chart things, you know,
+
+0:23:41.3 --> 0:23:42.2
+according to dollars.
+
+0:23:42.2 --> 0:23:53.0
+Like it's, you know, you really have to, you know, things are way more expensive than they were 20 years ago, but they're not way more expensive than they were two years ago.
+
+0:23:53.7 --> 0:23:56.4
+And a lot's happened in the last two years, right?
+
+0:23:56.5 --> 0:24:04.8
+And so your brain just kind of adjusts very easily and very quickly to these prices and kind of resets, you know, what it thinks it is.
+
+0:24:04.8 --> 0:24:11.8
+So it's, as long as, and that's why I did the video, you know, I was just presenting, I wasn't even an opinion.
+
+0:24:11.8 --> 0:24:19.4
+It was just presenting the steel man case, which, you know, mainstream economists and financiers generally adhere to for the most part.
+
+0:24:20.1 --> 0:24:27.5
+And we don't talk about it much in the Bitcoin community, which is that, you know, we probably can kick this can down the road for decades.
+
+0:24:28.6 --> 0:24:30.0
+There is no imminent collapse.
+
+0:24:30.2 --> 0:24:34.7
+I never believed in, you know, Waymar hyperinflation happening next year.
+
+0:24:34.9 --> 0:24:39.9
+I didn't believe it in 2020 or 22 or 24, and I don't believe in it in 2026 either.
+
+0:24:39.9 --> 0:24:42.6
+I just don't think it's going to happen like that.
+
+0:24:42.7 --> 0:25:12.0
+I do think there will be something more just like a soft landing with a slower, you know, slower, slower demand and eventually diminishing demand for dollars and treasuries over time. As Bitcoin rises, gold will probably rise along with it. And, you know, those are kind of the three competing store values and gold and treasuries are kind of similarly sized right now. Treasuries are back in the lead and gold is this tiny, faster horse that hopefully will catch up a lot.
+
+0:25:12.0 --> 0:25:12.6
+it should
+
+0:25:12.6 --> 0:25:16.1
+we do have something now
+
+0:25:16.1 --> 0:25:18.0
+that's a better store of value
+
+0:25:18.0 --> 0:25:20.4
+and a better form of money than anything we've ever had before
+
+0:25:20.4 --> 0:25:22.2
+so it should win
+
+0:25:22.2 --> 0:25:24.4
+I think it's just a matter of time
+
+0:25:24.4 --> 0:25:25.7
+but that could be a while
+
+0:25:25.7 --> 0:25:27.8
+I think
+
+0:25:27.8 --> 0:25:30.6
+this is an interesting point of discussion
+
+0:25:30.6 --> 0:25:32.5
+that not many people would agree
+
+0:25:32.5 --> 0:25:34.8
+and we don't need the dollar
+
+0:25:34.8 --> 0:25:36.4
+to fail by the way at all
+
+0:25:36.4 --> 0:25:38.2
+for Bitcoin to rise
+
+0:25:38.2 --> 0:25:40.4
+that's just false
+
+0:25:40.4 --> 0:25:42.8
+It's a false framework.
+
+0:25:43.5 --> 0:25:46.8
+Yeah, I do think because it takes so long
+
+0:25:46.8 --> 0:25:48.7
+for Bitcoin to evolve as money,
+
+0:25:48.8 --> 0:25:51.9
+the kind of like store value or this protection idea
+
+0:25:51.9 --> 0:25:54.7
+comes before the medium of exchange.
+
+0:25:54.9 --> 0:25:57.0
+But there are also a lot of people that say,
+
+0:25:57.0 --> 0:26:01.4
+you know, if you still buy your coffee in fiat money,
+
+0:26:01.6 --> 0:26:04.9
+you know, that's proof that Bitcoin has failed as money.
+
+0:26:05.1 --> 0:26:08.1
+But saving in Bitcoin, at least in my opinion,
+
+0:26:08.1 --> 0:26:09.6
+is like the primary use case,
+
+0:26:09.6 --> 0:26:16.6
+the spending and replacing you know you can you can do that today but it's better uh i'd say to
+
+0:26:16.6 --> 0:26:23.0
+spend the money that is uh that is losing value how do you think about that you can live on bitcoin
+
+0:26:23.0 --> 0:26:29.5
+today any of us can like you don't have to hold a fiat balance if you don't choose to like it you
+
+0:26:29.5 --> 0:26:35.8
+really don't have to you can just have all bitcoin you can spend it with debit cards and you can rack
+
+0:26:35.8 --> 0:26:40.7
+up a credit card and sell a little bitcoin to pay off that credit card you know it's really up to
+
+0:26:40.7 --> 0:26:49.1
+you if you want to make that your your only store of value it's rather easy to do uh in my i think
+
+0:26:49.1 --> 0:26:55.0
+most people most bitcoiners and swan private clients i mean it's they keep enough fiat around
+
+0:26:55.0 --> 0:27:00.7
+to pay the next few months of bills because it's just convenience factor you know or maybe a little
+
+0:27:00.7 --> 0:27:05.9
+bit more than that if they are worried that bitcoin might you know go down 80 as it sometimes
+
+0:27:05.9 --> 0:27:12.8
+has in the past but that's really it you know you can be mostly bitcoin today or all bitcoin if you
+
+0:27:12.8 --> 0:27:18.4
+choose to and nothing's stopping you so i don't think there's anything that actually like has to
+
+0:27:18.4 --> 0:27:24.3
+happen to make that available i think most people kind of just make an excuse as if there's something
+
+0:27:24.3 --> 0:27:31.4
+that has to happen but it's it's open to you right now if you choose to i talked to a guy from the
+
+0:27:31.4 --> 0:27:36.4
+republic of congo today and for example the congo is one of the countries that i think seven or nine
+
+0:27:36.4 --> 0:27:41.3
+countries that have the central afghan franc or something right so their main currency is a
+
+0:27:41.3 --> 0:27:48.4
+currency created by france who doesn't use that currency internally uh actually only to buy uh
+
+0:27:48.4 --> 0:27:53.6
+rare earth minerals and stuff like that from those countries and then pay that so that's that's that's
+
+0:27:53.6 --> 0:28:00.9
+that's a wild thing right and he said you know it being in the west now he said you know it is so
+
+0:28:00.9 --> 0:28:06.7
+crazy how in those places it is very apparent that there is like control over the money
+
+0:28:06.7 --> 0:28:08.8
+that it's not very beneficial, et cetera.
+
+0:28:09.0 --> 0:28:10.4
+But in the West, you know, like you're saying,
+
+0:28:10.8 --> 0:28:12.8
+everything just works.
+
+0:28:13.1 --> 0:28:17.5
+So I'm just mainly wondering if people in the West
+
+0:28:17.5 --> 0:28:19.7
+will actually move toward, you know,
+
+0:28:19.8 --> 0:28:21.3
+measuring your life in Bitcoin
+
+0:28:21.3 --> 0:28:24.0
+or your worth in Bitcoin, et cetera,
+
+0:28:24.5 --> 0:28:26.7
+if it really goes to where, you know,
+
+0:28:27.1 --> 0:28:29.6
+a lot of Bitcoin maxis are talking about
+
+0:28:29.6 --> 0:28:32.1
+or is that just fiction
+
+0:28:32.1 --> 0:28:35.6
+or something that is just very far in the future?
+
+0:28:35.6 --> 0:28:38.0
+because I think a lot of people already are though.
+
+0:28:38.3 --> 0:28:39.3
+I think a lot of people are.
+
+0:28:39.5 --> 0:28:40.6
+If you're really into Bitcoin
+
+0:28:40.6 --> 0:28:43.2
+and it's a large part of your store of value,
+
+0:28:43.3 --> 0:28:44.5
+you're mostly just keeping track
+
+0:28:44.5 --> 0:28:45.9
+of how much Bitcoin you have,
+
+0:28:46.0 --> 0:28:50.6
+not what its current nominal price is in US dollars.
+
+0:28:52.5 --> 0:28:55.7
+So I think a lot of people already denominate
+
+0:28:55.7 --> 0:28:57.8
+most of their wealth in Bitcoin
+
+0:28:57.8 --> 0:29:01.2
+and that will just happen more and more over time.
+
+0:29:02.4 --> 0:29:05.8
+Again, I think we're a long way off
+
+0:29:05.8 --> 0:29:08.9
+from using Bitcoin widely as a medium of exchange
+
+0:29:08.9 --> 0:29:12.3
+because merchant adoption doesn't matter at all
+
+0:29:12.3 --> 0:29:15.5
+unless the merchant is going to store the Bitcoin
+
+0:29:15.5 --> 0:29:16.9
+that it receives in Bitcoin.
+
+0:29:18.2 --> 0:29:19.5
+It just doesn't matter.
+
+0:29:19.6 --> 0:29:21.9
+If I go spend some money in Tokyo,
+
+0:29:22.3 --> 0:29:24.6
+they don't care whether I'm spending dollars or euros
+
+0:29:24.6 --> 0:29:27.4
+and I don't care if they're storing it in gold or Bitcoin
+
+0:29:27.4 --> 0:29:29.9
+or yen at all.
+
+0:29:30.6 --> 0:29:35.6
+So it only matters if both sides are spending Bitcoin
+
+0:29:35.6 --> 0:29:37.1
+and then storing it in Bitcoin,
+
+0:29:37.9 --> 0:29:40.8
+which is why medium of exchange just logically
+
+0:29:40.8 --> 0:29:43.0
+from first principles follows store of value.
+
+0:29:44.4 --> 0:29:49.9
+So when you talk about kicking the can down the road,
+
+0:29:50.1 --> 0:29:52.6
+how far do you think that can go?
+
+0:29:53.0 --> 0:29:56.2
+But also what might change your mind on that?
+
+0:29:56.3 --> 0:29:58.1
+Like you said, the dollar doesn't have to die.
+
+0:29:58.1 --> 0:29:59.4
+I agree.
+
+0:30:01.0 --> 0:30:04.1
+But what would change your mind?
+
+0:30:04.1 --> 0:30:11.5
+I mean the dollar actually dying and not having it I guess but you know I don't I don't see that
+
+0:30:11.5 --> 0:30:17.5
+happening you know I definitely give it more than a 50% chance of still being around in 2100
+
+0:30:17.5 --> 0:30:25.1
+yeah okay the dollar I don't think it's going away this century yeah interesting yeah I think
+
+0:30:25.1 --> 0:30:32.8
+the euro will be gone before 2050 I think so too actually yeah I don't I don't know things have a
+
+0:30:32.8 --> 0:30:38.0
+way of kind of sticking around longer than you think so i don't know like if i were going to say
+
+0:30:38.0 --> 0:30:45.2
+what year is like my over under where 50 of the time it would be dead before and 50 after yes
+
+0:30:45.2 --> 0:30:51.2
+easier to do on a country by country basis because i could see like a very small subset still keeping
+
+0:30:51.2 --> 0:30:56.9
+the euro just out of i don't know what reason you know momentum or something but i could see
+
+0:30:56.9 --> 0:31:04.4
+kind of the project being well on the decline in 10 years and then you know substantially dead
+
+0:31:04.4 --> 0:31:07.5
+with maybe only a few countries still using the euro
+
+0:31:07.5 --> 0:31:09.0
+by like 2050, 2060.
+
+0:31:09.4 --> 0:31:11.7
+Yeah, I wanted to ask because I also saw you talk
+
+0:31:11.7 --> 0:31:13.7
+about the sovereign revolution
+
+0:31:13.7 --> 0:31:15.1
+versus the information revolution.
+
+0:31:15.3 --> 0:31:18.2
+I think you talked about that the internet gave people
+
+0:31:18.2 --> 0:31:20.6
+power over information and communication, right?
+
+0:31:20.7 --> 0:31:23.4
+But that a lot of people still depend on institutions
+
+0:31:23.4 --> 0:31:26.2
+to tell us what we own,
+
+0:31:26.2 --> 0:31:28.3
+if a transaction is valid, et cetera.
+
+0:31:28.3 --> 0:31:30.6
+And I really like that too.
+
+0:31:31.0 --> 0:31:34.5
+And you called the next step the sovereign revolution, right?
+
+0:31:34.5 --> 0:31:40.6
+So cryptography started to remove this third-party layer of approval,
+
+0:31:40.7 --> 0:31:43.2
+and obviously Bitcoin is a foundational example of that
+
+0:31:43.2 --> 0:31:46.5
+because this money is permissionless.
+
+0:31:46.8 --> 0:31:50.3
+What do you think is the best way when we talk about education
+
+0:31:50.3 --> 0:31:55.9
+to help people understand that they are more a subject
+
+0:31:55.9 --> 0:31:58.2
+rather than an actor and that something exists
+
+0:31:58.2 --> 0:32:01.8
+that can actually enable them to be more of an actor
+
+0:32:01.8 --> 0:32:11.7
+rather than you know being subject to to the system so in in much of the west it's it's not
+
+0:32:11.7 --> 0:32:18.7
+that dystopian yet like it's the early signs and you can see it and you can draw analogies to
+
+0:32:18.7 --> 0:32:25.5
+1984 and the matrix and you can you can point at lots of things that kind of rhyme and look like
+
+0:32:25.5 --> 0:32:32.4
+the you know canary in the coal mine that you're headed toward that but you're also not fully
+
+0:32:32.4 --> 0:32:40.6
+immersed in it where it's just totalitarian panopticon horribleness all the time. It's not
+
+0:32:40.6 --> 0:32:49.1
+there yet. It's worse in some European countries than it is in the States. That's true. But you
+
+0:32:49.1 --> 0:32:56.2
+can still kind of get out if you want to. And the tools are still there where with a little bit of
+
+0:32:56.2 --> 0:33:00.7
+effort, you can just at least communicate with your friends and start signal groups or whatever
+
+0:33:00.7 --> 0:33:03.7
+and not have to communicate on Facebook
+
+0:33:03.7 --> 0:33:05.0
+where they come knocking on your door,
+
+0:33:05.1 --> 0:33:05.7
+that kind of thing.
+
+0:33:07.1 --> 0:33:12.8
+So it's a weird teetering position right now,
+
+0:33:12.8 --> 0:33:13.8
+in particular, I think,
+
+0:33:13.9 --> 0:33:15.8
+for some countries in Western Europe
+
+0:33:15.8 --> 0:33:17.4
+where they're just kind of on that edge
+
+0:33:17.4 --> 0:33:20.5
+where it does feel like you're close
+
+0:33:20.5 --> 0:33:23.2
+to something kind of historically nasty.
+
+0:33:24.1 --> 0:33:27.9
+But I don't think that people feel it so acutely yet
+
+0:33:27.9 --> 0:33:30.5
+and they've done a pretty good job
+
+0:33:30.5 --> 0:33:40.6
+on, you know, call it the mainstream slash center left, whatever, uh, of painting those people as
+
+0:33:40.6 --> 0:33:48.5
+crazy, uh, or far right or fascist or something like that. Uh, you know, so there's, uh, there
+
+0:33:48.5 --> 0:33:56.7
+isn't enough real, it's not going to be until the center is comfortable actually speaking up. Um,
+
+0:33:56.7 --> 0:34:02.0
+that i think you're going to see some actual backlash and there's no guarantee that it just
+
+0:34:02.0 --> 0:34:07.9
+continues that way i think we've actually seen quite a big backlash against a lot of the worst
+
+0:34:07.9 --> 0:34:14.9
+excesses of woke in the last few years and maybe we've already started to kind of shift back toward
+
+0:34:14.9 --> 0:34:22.9
+a more sane middle and some of this will just have to see play out over the years to come yeah
+
+0:34:22.9 --> 0:34:29.2
+but yeah this resurgence of like like socialist ideas and people being openly communist and
+
+0:34:29.2 --> 0:34:35.7
+you know watching watching Saifedean you know debate some MMT economists and one of them is
+
+0:34:35.7 --> 0:34:40.6
+like a full-on communist and keeps on talking about you know the working class and it's like
+
+0:34:40.6 --> 0:34:45.8
+bro like you realize that people can work and get rich right and he just doesn't understand and
+
+0:34:45.8 --> 0:34:50.7
+thinks everybody's being oppressed all the time so there's a lot of bad ideology out there that
+
+0:34:50.7 --> 0:34:55.1
+just hasn't died, even though it was disproved more than a hundred years ago.
+
+0:34:56.1 --> 0:35:01.1
+And it's amazing how just how strong these memes are.
+
+0:35:01.5 --> 0:35:09.4
+I find it fascinating that these people are very principled in these ideologies, but they're
+
+0:35:09.4 --> 0:35:12.8
+not honest about history, I would say.
+
+0:35:13.0 --> 0:35:16.9
+And sometimes, you know, when I was listening to it, I'm thinking like, but this is not
+
+0:35:16.9 --> 0:35:20.3
+how it just practically goes
+
+0:35:20.3 --> 0:35:23.7
+or this is not from first principles
+
+0:35:23.7 --> 0:35:27.1
+he's been collecting a bunch of gold stars
+
+0:35:27.1 --> 0:35:29.0
+from enablers
+
+0:35:29.0 --> 0:35:33.8
+and he is actually working for central bankers
+
+0:35:33.8 --> 0:35:36.3
+which was so funny, he was so angry
+
+0:35:36.3 --> 0:35:39.5
+that he didn't think he was actually working for central bankers
+
+0:35:39.5 --> 0:35:42.8
+and it's like, you are actually doing the dirty work of central bankers
+
+0:35:42.8 --> 0:35:44.6
+it's precisely what you're doing
+
+0:35:44.6 --> 0:35:48.3
+and you are actually working toward poverty
+
+0:35:48.3 --> 0:35:54.5
+you you desire poverty whether you're conscious of it or not or whether you admit it or not you
+
+0:35:54.5 --> 0:36:00.3
+desire for everybody to be poor and you desire for there to be like a dramatic increase in theft
+
+0:36:00.3 --> 0:36:05.9
+and oppression and tyranny and that's what you're rooting for just by virtue of what you promote
+
+0:36:05.9 --> 0:36:11.2
+exactly and they don't they don't understand it and they just have these massive blind spots
+
+0:36:11.2 --> 0:36:17.3
+because their social circle is just a little echo chamber of people stroking each other off
+
+0:36:17.3 --> 0:36:25.5
+it seems fundamentally for me it's kind of it's a battle between ultimate freedom you know or just
+
+0:36:25.5 --> 0:36:30.5
+freedom or like a free free market and everyone uh you know it's my positive idea with that is
+
+0:36:30.5 --> 0:36:36.8
+that everyone can try whatever they want they get the opportunity to actually um create different
+
+0:36:36.8 --> 0:36:42.0
+things see what sticks etc like for me that sounds like a like a great place but apparently there are
+
+0:36:42.0 --> 0:36:48.3
+a lot of people for who that's too scary or too intimidating or something like that and then they
+
+0:36:48.3 --> 0:36:54.5
+follow this ideology where they are more proponents of you know the centralized control and uh you
+
+0:36:54.5 --> 0:37:01.0
+know modeling and creating incentives on paper and i did an article in a video on this as well
+
+0:37:01.0 --> 0:37:07.1
+and it basically boiled down to that uh you know capitalism is currently losing the moral argument
+
+0:37:07.1 --> 0:37:10.6
+because the version of capitalism that most people see
+
+0:37:10.6 --> 0:37:12.1
+is what we have in the U.S.,
+
+0:37:12.1 --> 0:37:15.3
+which is basically cronyism and kleptocracy.
+
+0:37:16.6 --> 0:37:19.3
+And so we don't have a political class
+
+0:37:19.3 --> 0:37:23.8
+that is pro-business and anti-crime, right?
+
+0:37:23.9 --> 0:37:27.1
+These families that are kind of at the top of the heap here,
+
+0:37:27.2 --> 0:37:29.6
+it's like the Trumps, the Witkoffs, the Lutniks,
+
+0:37:30.1 --> 0:37:33.6
+and the Kushners, they're criminals.
+
+0:37:34.2 --> 0:37:36.8
+And they're actively stealing from everybody else
+
+0:37:36.8 --> 0:37:41.8
+using their political power and it just that's why they lost the election and you know that's why
+
+0:37:41.8 --> 0:37:49.1
+nobody likes capitalism anymore because they're not showing us free market capitalism without
+
+0:37:49.1 --> 0:37:55.7
+all of the grift and crime and so you know this was the just desserts you know like we always say
+
+0:37:55.7 --> 0:38:00.1
+and you know if you don't police yourselves somebody else is going to come and police you
+
+0:38:00.1 --> 0:38:05.4
+and you know you're seeing this play out in the ai industry i've always thought that was true in
+
+0:38:05.4 --> 0:38:07.8
+the non-Bitcoin crypto industry
+
+0:38:07.8 --> 0:38:09.9
+they were never able to curb
+
+0:38:09.9 --> 0:38:11.2
+their own excesses
+
+0:38:11.2 --> 0:38:13.0
+and so they basically just
+
+0:38:13.0 --> 0:38:16.0
+essentially got regulated mostly out of existence
+
+0:38:16.0 --> 0:38:17.3
+and then got a little
+
+0:38:17.3 --> 0:38:20.2
+some scraps thrown to them
+
+0:38:20.2 --> 0:38:22.0
+recently by the CFTC
+
+0:38:22.0 --> 0:38:24.1
+and the SEC but like that whole
+
+0:38:24.1 --> 0:38:26.2
+thing is basically over with the
+
+0:38:26.2 --> 0:38:27.5
+altcoins at least
+
+0:38:27.5 --> 0:38:30.7
+and I think it's like that
+
+0:38:30.7 --> 0:38:33.0
+if the right and
+
+0:38:33.0 --> 0:38:34.8
+the conservatives and the
+
+0:38:34.8 --> 0:38:43.2
+pro-business crowd like if they don't police the worst of the politicians you know the the
+
+0:38:43.2 --> 0:38:48.6
+kleptocrats on the right and they promote the kleptocrats and that's a big part of how they
+
+0:38:48.6 --> 0:38:55.8
+actually gain power and keep powers by unfairly uh enriching themselves and their friends
+
+0:38:55.8 --> 0:39:03.2
+then they don't have the the right well they just they just will get fucking voted out
+
+0:39:03.2 --> 0:39:08.7
+because people don't like that yeah you know it boils down this is something that uh i talked
+
+0:39:08.7 --> 0:39:14.1
+about with safe dean on a on a show with him a few months ago you know and he the the whole article
+
+0:39:14.1 --> 0:39:21.6
+and video i did was basically um just pulling back the layers of the onion of something he said
+
+0:39:21.6 --> 0:39:25.9
+which was like he just can't win an argument with a socialist at a dinner party anymore
+
+0:39:25.9 --> 0:39:32.0
+like he can do it in a two-hour debate yeah you know but like at a dinner party like it's just
+
+0:39:32.0 --> 0:39:38.7
+it's really obvious you know on its face that it's more fair to steal from everybody and give it
+
+0:39:38.7 --> 0:39:43.5
+to lots of people than it is to steal from everybody and give it to yourself and your
+
+0:39:43.5 --> 0:39:50.1
+friends right so socialism has the moral high ground right now versus the version of capitalism
+
+0:39:50.1 --> 0:39:55.4
+that we have in the united states and i think that was what was behind the blue wave and it's
+
+0:39:55.4 --> 0:40:01.1
+the rise of democratic socialists communists whatever you know so we're getting rid of a lot
+
+0:40:01.1 --> 0:40:07.2
+of the the worst excesses of you know wokeism with like the identity politics and the dei and
+
+0:40:07.2 --> 0:40:12.5
+a lot of that stuff was kind of you know in regression or remission um it was a cancer
+
+0:40:12.5 --> 0:40:21.3
+and yet on the economic side because of how bad the right and the republicans and you know the
+
+0:40:21.3 --> 0:40:26.0
+the pro business crowd has been what bad actors they've been and how little they've policed
+
+0:40:26.0 --> 0:40:31.2
+themselves and how much thievery they've accomplished they've completely lost the
+
+0:40:31.2 --> 0:40:37.7
+moral high ground in that argument now i also have seen you talk about you know uh 6102 right
+
+0:40:37.7 --> 0:40:43.5
+the gold seizure and that this idea of taking wealth i think in europe you know i saw christine
+
+0:40:43.5 --> 0:40:48.6
+lagart talk about you know there's x amount of money in savings accounts which is not productive
+
+0:40:48.6 --> 0:40:53.7
+we should make it productive you know they're slowly kind of like upping you know going up the
+
+0:40:53.7 --> 0:40:55.5
+step of getting to
+
+0:40:55.5 --> 0:40:56.9
+that point.
+
+0:40:58.6 --> 0:40:59.9
+And so once there are
+
+0:40:59.9 --> 0:41:02.1
+withdrawal limits and compulsory measures
+
+0:41:02.1 --> 0:41:03.9
+then we're
+
+0:41:03.9 --> 0:41:05.3
+basically too late.
+
+0:41:05.9 --> 0:41:08.0
+Now Bitcoin is obviously a bearer asset
+
+0:41:08.0 --> 0:41:10.2
+you can hold it, transfer it yourself
+
+0:41:10.2 --> 0:41:11.8
+but we're seeing a lot of
+
+0:41:11.8 --> 0:41:13.8
+paper Bitcoin, ETFs
+
+0:41:13.8 --> 0:41:15.6
+all of that stuff.
+
+0:41:16.4 --> 0:41:17.9
+You've argued that we're in a
+
+0:41:17.9 --> 0:41:20.2
+paper Bitcoin era, that ETFs
+
+0:41:20.2 --> 0:41:21.7
+have lengthened this path of
+
+0:41:21.7 --> 0:41:23.9
+first price exposure from
+
+0:41:23.9 --> 0:41:25.5
+spot Bitcoin
+
+0:41:25.5 --> 0:41:28.1
+or
+
+0:41:28.1 --> 0:41:30.4
+off spot Bitcoin from
+
+0:41:30.4 --> 0:41:32.4
+two to three years to four to six years people
+
+0:41:32.4 --> 0:41:34.6
+buy an ETF first then they actually
+
+0:41:34.6 --> 0:41:36.2
+buy Bitcoin
+
+0:41:36.2 --> 0:41:38.0
+when I think about these
+
+0:41:38.0 --> 0:41:40.6
+two developments next to each other
+
+0:41:40.6 --> 0:41:42.3
+what do you think
+
+0:41:42.3 --> 0:41:43.8
+will happen
+
+0:41:43.8 --> 0:41:46.6
+if Bitcoin actually
+
+0:41:46.6 --> 0:41:48.2
+ends up being widely held as
+
+0:41:48.2 --> 0:41:50.4
+paper and that this bearer asset
+
+0:41:50.4 --> 0:41:52.4
+part is just poorly understood because
+
+0:41:52.4 --> 0:41:53.9
+it is obviously very
+
+0:41:53.9 --> 0:41:56.1
+different in the value
+
+0:41:56.1 --> 0:41:58.1
+that it brings and the utility that it
+
+0:41:58.1 --> 0:42:00.0
+has. I think in the long run
+
+0:42:00.0 --> 0:42:02.6
+the ETFs
+
+0:42:02.6 --> 0:42:04.5
+will be positive and are definitely
+
+0:42:04.5 --> 0:42:06.8
+a better top of funnel
+
+0:42:06.8 --> 0:42:08.6
+for real on-chain Bitcoin than crypto
+
+0:42:08.6 --> 0:42:10.7
+was. So, you know,
+
+0:42:11.2 --> 0:42:12.6
+Bitcoin being one of the many
+
+0:42:12.6 --> 0:42:14.6
+altcoin, you know, jumbled
+
+0:42:14.6 --> 0:42:16.8
+in there, you know, the 14th
+
+0:42:16.8 --> 0:42:18.6
+asset listed on the homepage of
+
+0:42:18.6 --> 0:42:20.3
+Coinbase after all the other dog shit.
+
+0:42:21.2 --> 0:42:22.6
+You know, like, this
+
+0:42:22.6 --> 0:42:24.3
+is better. It's better that they
+
+0:42:24.3 --> 0:42:30.1
+hear, you know, pretty much most of the truth about Bitcoin from BlackRock and Fidelity or
+
+0:42:30.1 --> 0:42:35.1
+Morgan Stanley and, you know, buy some paper Bitcoin in an ETF. Like that's actually a better
+
+0:42:35.1 --> 0:42:40.6
+path in, but it does take a little bit longer because they're not getting exposed to an on-chain
+
+0:42:40.6 --> 0:42:44.6
+asset. They're probably not going to send and receive it. They don't have that kind of like
+
+0:42:44.6 --> 0:42:51.9
+magic realization and just how cool it is to do your first, you know, send and receive. It is
+
+0:42:51.9 --> 0:42:56.4
+really fun. And I think that's a big part of it. And they don't go down the rabbit hole necessarily
+
+0:42:56.4 --> 0:43:00.6
+because it just, it looks and feels like a stock. It's something that, you know,
+
+0:43:00.7 --> 0:43:04.2
+skewnomorphically designed. It's now just showing up in your brokerage account and you don't really
+
+0:43:04.2 --> 0:43:14.1
+feel like it has to be any different than a stock. But because there's very minimal bounce rate,
+
+0:43:14.3 --> 0:43:19.1
+there's almost no churn. Once somebody gets into real on-chain Bitcoin, they almost never churn out
+
+0:43:19.1 --> 0:43:22.9
+that you're going to get a huge percentage of these people
+
+0:43:22.9 --> 0:43:27.1
+over time. And so I think the only cohort for which
+
+0:43:27.1 --> 0:43:31.1
+it's painful and painfully slow is the first one.
+
+0:43:31.9 --> 0:43:35.2
+But basically now that it takes four to six years, that's going to be
+
+0:43:35.2 --> 0:43:38.8
+2028 to 2030 that a good chunk of those
+
+0:43:38.8 --> 0:43:42.5
+first ETF buyers are starting to get into real on-chain Bitcoin.
+
+0:43:43.2 --> 0:43:47.2
+The early ones are already here. Two-thirds to three-quarters of our new clients
+
+0:43:47.2 --> 0:43:49.5
+this year already had an ETF.
+
+0:43:50.1 --> 0:43:53.2
+And then they saw a Lin Alden interview
+
+0:43:53.2 --> 0:43:54.9
+or saw me on YouTube or whatever
+
+0:43:54.9 --> 0:43:56.8
+and they come around and they're like,
+
+0:43:56.9 --> 0:43:57.9
+okay, yeah, I think I'm ready.
+
+0:43:58.0 --> 0:43:59.8
+I want to get some real Bitcoin.
+
+0:44:00.3 --> 0:44:03.3
+And it's nice to be the only company in the US
+
+0:44:03.3 --> 0:44:05.5
+that lets people get out of an ETF
+
+0:44:05.5 --> 0:44:08.4
+and into real on-chain Bitcoin without cap gains tax.
+
+0:44:09.5 --> 0:44:10.6
+Swan RBX for the win.
+
+0:44:13.2 --> 0:44:16.4
+So I think if you think about those cohorts,
+
+0:44:16.4 --> 0:44:19.4
+it's only the one time that you've got a,
+
+0:44:19.6 --> 0:44:22.0
+you know, the snake has to swallow the orange or whatever,
+
+0:44:22.2 --> 0:44:24.5
+you know, it's like, this is a long one,
+
+0:44:24.6 --> 0:44:26.3
+but after that, the cohorts just stack
+
+0:44:26.3 --> 0:44:28.8
+and it goes back to basically the way it was
+
+0:44:28.8 --> 0:44:32.3
+with, you know, kind of a more steady adoption path.
+
+0:44:32.6 --> 0:44:35.2
+So, you know, we got the ETFs
+
+0:44:35.2 --> 0:44:37.8
+probably four years faster than I thought we would.
+
+0:44:38.2 --> 0:44:40.6
+And it had that effect where it kind of,
+
+0:44:41.2 --> 0:44:42.8
+you know, we have to swallow this first cohort
+
+0:44:42.8 --> 0:44:46.1
+that's like really slow to get into real on-chain Bitcoin.
+
+0:44:46.1 --> 0:44:47.6
+After that, it actually doesn't matter.
+
+0:44:48.4 --> 0:44:51.8
+And it is good that the ETFs are a better top of funnel than shit coins.
+
+0:44:52.9 --> 0:45:05.2
+And then I think the other one is just because you have so many people that own Bitcoin price exposure through an ETF, both institutional and retail, without actually understanding what they own.
+
+0:45:06.1 --> 0:45:08.5
+I think that was the reason for the muted bull market.
+
+0:45:08.8 --> 0:45:11.6
+But it's also probably the reason for a muted bear market.
+
+0:45:13.5 --> 0:45:15.7
+It's so fucking easy to buy.
+
+0:45:15.7 --> 0:45:17.2
+it's so easy to sell
+
+0:45:17.2 --> 0:45:19.9
+and most of these people don't understand it
+
+0:45:19.9 --> 0:45:20.8
+one way or the other
+
+0:45:20.8 --> 0:45:23.5
+so they just look at it like a price chart
+
+0:45:23.5 --> 0:45:25.3
+and they're like hey I've got a decent
+
+0:45:25.3 --> 0:45:27.0
+Bitcoin thesis whatever
+
+0:45:27.0 --> 0:45:29.5
+I made my 2x I'm going to sell it
+
+0:45:29.5 --> 0:45:32.0
+oh it's back to like 60 I'm going to buy it
+
+0:45:32.0 --> 0:45:33.1
+yeah exactly
+
+0:45:33.1 --> 0:45:35.6
+I mean this is a lot of people still
+
+0:45:35.6 --> 0:45:37.2
+obviously see it as a trade
+
+0:45:37.2 --> 0:45:40.0
+recently we had the big drawdown
+
+0:45:40.0 --> 0:45:41.4
+you put out a piece
+
+0:45:41.4 --> 0:45:43.2
+titled why we own Bitcoin
+
+0:45:43.2 --> 0:45:45.0
+nothing really changed about the thesis
+
+0:45:45.3 --> 0:45:45.8
+I agree.
+
+0:45:46.0 --> 0:45:48.3
+There's more people, companies, governments, pension funds
+
+0:45:48.3 --> 0:45:50.9
+slowly waking up to better money, right?
+
+0:45:51.1 --> 0:45:53.2
+And I think you said something like
+
+0:45:53.2 --> 0:45:54.7
+you believe in buying the whole bear market.
+
+0:45:55.7 --> 0:45:57.1
+Oh, yeah, absolutely.
+
+0:45:57.7 --> 0:45:59.0
+You got to buy the whole curve.
+
+0:46:00.0 --> 0:46:00.5
+Exactly.
+
+0:46:00.8 --> 0:46:02.0
+So up or down,
+
+0:46:02.3 --> 0:46:04.7
+if you're measuring in Bitcoin,
+
+0:46:04.7 --> 0:46:06.5
+it is the way to go.
+
+0:46:07.0 --> 0:46:07.7
+Do you think,
+
+0:46:07.7 --> 0:46:09.0
+and this is what I wanted to end up with,
+
+0:46:09.1 --> 0:46:10.1
+two very short questions.
+
+0:46:10.9 --> 0:46:14.2
+Do you think this is commonly shared,
+
+0:46:14.2 --> 0:46:21.2
+this point um and maybe another thing you know do you think you have like a spicy point of view
+
+0:46:21.2 --> 0:46:29.7
+that that not many people actually agree with on bitcoin um no i think it's pretty commonly held
+
+0:46:29.7 --> 0:46:39.0
+i'd say wisdom definitely a point of view that uh most human psychology is better suited to
+
+0:46:39.0 --> 0:46:45.4
+recurring purchases than trying to time your entries and trying to trade this thing and most
+
+0:46:45.4 --> 0:46:49.1
+of us are not professional traders. By definition, there's very few professional traders out
+
+0:46:49.1 --> 0:46:54.9
+there. And there's study after study that says that most humans just chase shiny objects
+
+0:46:54.9 --> 0:46:59.5
+after the price has gone up and then they sell after it's gone down because they get
+
+0:46:59.5 --> 0:47:07.5
+scared, right? So most people are pretty bad day traders. So yeah, it's just, look, I
+
+0:47:07.5 --> 0:47:12.1
+always say, if you can do five things every day, it's been a while since I said this,
+
+0:47:12.1 --> 0:47:16.4
+but do something productive, make sure you get some sun, make sure you get some
+
+0:47:16.4 --> 0:47:23.1
+exercise uh spend some time with your family and buy bitcoin and if you do those five things
+
+0:47:23.1 --> 0:47:28.0
+every day and i've been doing that since swan launched i guess we launched our recurring
+
+0:47:28.0 --> 0:47:34.7
+plans in like march of 2020 so i've bought i think initially it was weekly and then after like a year
+
+0:47:34.7 --> 0:47:40.7
+we turned on daily so i'm buying you know at least weekly for six plus years and daily for like five
+
+0:47:40.7 --> 0:47:44.7
+and a half years or something i just think that's the best way to go i think you should make the
+
+0:47:44.7 --> 0:47:47.5
+decision once and just, you know, Bitcoin and shell.
+
+0:47:48.1 --> 0:47:51.9
+Yeah, I agree. All right. I want to ask you my last question and I ask everyone the same question,
+
+0:47:52.1 --> 0:47:56.9
+which is, what is a core belief you will never let go of? Could be about anything.
+
+0:47:58.6 --> 0:48:04.2
+I don't know. I think it got me sentimental, got me thinking about my brother a little bit.
+
+0:48:04.5 --> 0:48:11.2
+And I don't know, I guess, let's just say music will always bring people together.
+
+0:48:12.6 --> 0:48:15.6
+Awesome. All right, man. Well, thank you so much for your time. Thanks for connecting.
+
+0:48:15.6 --> 0:48:17.1
+and we'll be in touch.
+
+0:48:18.0 --> 0:48:18.8
+All right, sounds good.
+
+0:48:19.2 --> 0:48:19.4
+Cheers.
+
+0:48:19.8 --> 0:48:21.4
+I hope you enjoyed this episode.
+
+0:48:21.6 --> 0:48:23.7
+If you did, you can click here to find more.
+
+0:48:23.8 --> 0:48:25.7
+Just like it and click here to find
+
+0:48:25.7 --> 0:48:28.2
+all Bitcoin for Millennials podcast episodes.
+
+0:48:28.7 --> 0:48:30.7
+Also, if you want to help me shine a light
+
+0:48:30.7 --> 0:48:32.2
+on the message of Bitcoin,
+
+0:48:32.2 --> 0:48:35.8
+please like this video and subscribe to stay connected.
+
+0:48:36.2 --> 0:48:37.8
+I hope to see you for a next episode.
+
+0:48:38.1 --> 0:48:38.4
+Bye.
