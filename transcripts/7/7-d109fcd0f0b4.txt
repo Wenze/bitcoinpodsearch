@@ -1,0 +1,2708 @@
+0:00:00.0 --> 0:00:04.0
+AI can fake almost anything and soon it will move most of the money.
+
+0:00:04.0 --> 0:00:06.6
+So what is the one money it cannot control?
+
+0:00:06.6 --> 0:00:09.0
+Eric Yakes is back on Bitcoin for Millennials.
+
+0:00:09.0 --> 0:00:12.8
+Last time we talked about the profound impact of Bitcoin's immutability.
+
+0:00:12.8 --> 0:00:19.0
+This time we look at the coming age of AI and discuss why an economy run by AI agents needs an uncontrollable ledger,
+
+0:00:19.0 --> 0:00:22.2
+how agents will force banks to finally give you better yield,
+
+0:00:22.2 --> 0:00:28.3
+why stablecoins might be Bitcoin's trojan horse and what Bitcoin's path to a million dollars actually depends on.
+
+0:00:28.3 --> 0:00:32.6
+If you want to know what happens to your money when machines start managing it, this conversation
+
+0:00:32.6 --> 0:00:33.6
+is for you.
+
+0:00:33.8 --> 0:00:37.0
+If you're enjoying my content, it would mean a lot to me if you could subscribe to the
+
+0:00:37.0 --> 0:00:39.3
+channel and like my video to support my journey.
+
+0:00:39.5 --> 0:00:39.9
+Thanks a lot.
+
+0:00:40.2 --> 0:00:42.3
+Now let's dive in to this episode.
+
+0:00:44.2 --> 0:00:49.1
+Last time that we spoke, we talked about immutability, right?
+
+0:00:49.1 --> 0:00:55.9
+And you wrote a book, a Bitcoin book about this, where the immutability part is the main
+
+0:00:55.9 --> 0:01:03.2
+part because this is something that hasn't really existed before definitely not in the digital form
+
+0:01:03.2 --> 0:01:09.1
+of of bitcoin right and so immutability as a property really removes the the principal agent
+
+0:01:09.1 --> 0:01:13.6
+problem we talked about this if people want to dive in more you know you can check out the previous
+
+0:01:13.6 --> 0:01:19.6
+conversation but this is something that has plagued money for centuries right and the deception and
+
+0:01:19.6 --> 0:01:26.7
+the abstraction of money that people still believe in is so deep.
+
+0:01:27.2 --> 0:01:31.4
+And I think that because Bitcoiners see this property of immutability,
+
+0:01:32.2 --> 0:01:36.6
+they just acknowledge, hey, there's something better that exists
+
+0:01:36.6 --> 0:01:39.9
+and it doesn't really matter that, you know, I'm too early
+
+0:01:39.9 --> 0:01:42.5
+or some people obviously, even at 10 cents,
+
+0:01:42.6 --> 0:01:44.4
+they felt they were too late, right?
+
+0:01:45.0 --> 0:01:47.6
+I'm just going to move into this better thing,
+
+0:01:47.6 --> 0:01:54.1
+this substantially fundamentally better a better thing and so i wanted to to ask you because we're
+
+0:01:54.1 --> 0:01:58.9
+you know since our last conversation the whole you know movement with ai has just accelerated like
+
+0:01:58.9 --> 0:02:06.6
+crazy does your framing around this immutability as being kind of like the the frontier characteristic
+
+0:02:06.6 --> 0:02:14.2
+of bitcoin that makes it so unique has that changed or is it only becoming more apparent
+
+0:02:14.2 --> 0:02:29.1
+in your uh in your view it's only becoming more apparent um i i think that the the the framing of
+
+0:02:29.1 --> 0:02:37.4
+something like immutability i think what what matters is um i think what matters is the
+
+0:02:37.4 --> 0:02:44.3
+perspective that you ultimately take so one of the ways that um while we're on the topic of
+
+0:02:44.3 --> 0:02:53.9
+I think the misconceptions that people have in their thinking methods, people often conflate
+
+0:02:53.9 --> 0:02:58.2
+a view of something at a micro level versus a macro level or thinking it at a unit level
+
+0:02:58.2 --> 0:03:06.0
+versus a systemic level. I think that at the unit level is where people can often say something
+
+0:03:06.0 --> 0:03:10.8
+like, okay, well, in the vast majority of scenarios, when people are holding an asset
+
+0:03:10.8 --> 0:03:20.0
+or conducting a payment, or using a store of wealth or money, the current solutions are fine
+
+0:03:20.0 --> 0:03:27.2
+to some degree. And where things go wrong is at a systemic level, where you have a bunch of little
+
+0:03:27.2 --> 0:03:31.9
+minor errors that are happening at the unit level that are cumulative at a systemic level.
+
+0:03:31.9 --> 0:03:39.5
+And that's what ultimately bores some sort of massive issue that nobody saw coming within a
+
+0:03:39.5 --> 0:03:45.2
+financial system over time. So when I think about a concept like immutability and money that's
+
+0:03:45.2 --> 0:03:52.6
+running on an immutable asset, I think it becomes more important than ever.
+
+0:03:55.0 --> 0:03:59.3
+Primarily, if I were to think about it fundamentally, what's happening is that
+
+0:03:59.3 --> 0:04:05.6
+the marginal cost of intelligence is dropping off a cliff. And as that happens, we're going to see
+
+0:04:05.6 --> 0:04:10.9
+a more distributed ownership of intelligence and of decision making. And that's good. That's a
+
+0:04:10.9 --> 0:04:17.8
+highly decentralizing force. And some of that's a hardware problem. Some of that's a software
+
+0:04:17.8 --> 0:04:21.4
+problem. We're solving a lot of the software problem today. We also are solving some of the
+
+0:04:21.4 --> 0:04:28.3
+hardware problem, but I expect that to change significantly over the next decade. But I think
+
+0:04:28.3 --> 0:04:33.4
+as the intelligence, the cost of intelligence continues to drop, the marginal participation
+
+0:04:33.4 --> 0:04:40.5
+of the individual within a system is more decentralized, more people can enter those
+
+0:04:40.5 --> 0:04:47.8
+lower barriers to entry. And I think that that is, it's a very good thing, but it also will have
+
+0:04:47.8 --> 0:04:57.9
+trade-offs. One of the papers, or what my newsletter that I recently wrote covered agentic
+
+0:04:57.9 --> 0:05:01.9
+bank runs and what would be some of the criticisms that would happen within it.
+
+0:05:01.9 --> 0:05:09.7
+And one of my followers was like, hey, you should see how this will impact DeFi over time.
+
+0:05:09.9 --> 0:05:12.9
+And I spent a little bit of time like, okay, that's kind of like the current example of how
+
+0:05:12.9 --> 0:05:19.2
+we could look at in more of a decentralized system, agents are interacting with it frequently,
+
+0:05:19.4 --> 0:05:24.5
+what's ultimately going to happen. Really not much has happened today, I think, of major impacts.
+
+0:05:24.5 --> 0:05:34.7
+um but but i think the major concern is that we've seen it with ai slop ai slop is going to create
+
+0:05:34.7 --> 0:05:45.9
+this um uh monoculture of behavior with money with finances and how people behave and it's going to
+
+0:05:45.9 --> 0:05:52.3
+be a non-deterministic or stochastic form of behavior where random things are happening all
+
+0:05:52.3 --> 0:06:02.4
+the time so you know entering a world of agentic finance where formerly we had software um which
+
+0:06:02.4 --> 0:06:08.1
+was you know deterministic through a tree of logic and now there's something we're we're going
+
+0:06:08.1 --> 0:06:14.7
+to be using non-deterministic uh sources of intelligence on it i think that these monocultures
+
+0:06:14.7 --> 0:06:20.3
+will emerge and that that could ultimately permeate into uh an accumulation of little
+
+0:06:20.3 --> 0:06:27.6
+negative characteristics. And it's going to be hard for that. Fundamentally, I don't think that
+
+0:06:27.6 --> 0:06:32.3
+that can be well understood. I already think that if you look at an economy today, and I think a
+
+0:06:32.3 --> 0:06:39.9
+lot of people that listen to this podcast, we know that the pride or the ego of economists who
+
+0:06:39.9 --> 0:06:44.6
+believe that they can centrally control such a complex thing is an economy to a degree that
+
+0:06:44.6 --> 0:06:51.7
+will benefit people more than it will hurt them. It's a similar way of thinking. If we have
+
+0:06:51.7 --> 0:07:00.1
+centralized systems of control in an agentic world, and we believe that we will be able to
+
+0:07:00.1 --> 0:07:05.9
+manage or fix that behavior, we already know today that LLMs are a black box. All we do is
+
+0:07:05.9 --> 0:07:11.3
+look at the output and we iterate over that. So to be able to fundamentally make structural
+
+0:07:11.3 --> 0:07:18.1
+changes to that as just iterating over this black box of inputs and outputs. That's something that
+
+0:07:18.1 --> 0:07:22.7
+I think is, you're not going to be able to control that in the same way that you can't control the
+
+0:07:22.7 --> 0:07:30.1
+economy. So what does that mean? All of this ties back to that needs to be checked with something
+
+0:07:30.1 --> 0:07:33.6
+in the same way that a central bank system needs to be checked with something. I think an agentic
+
+0:07:33.6 --> 0:07:37.5
+economy needs to be checked with something. And I think that's an immutable monetary asset,
+
+0:07:37.5 --> 0:07:44.7
+an uncontrollable ledger that all sources will roll to, I think that's the long-term vision of
+
+0:07:44.7 --> 0:07:51.3
+it. And I think that that'll be very important. But today, in terms of what's going to happen
+
+0:07:51.3 --> 0:07:56.9
+with adoption, I have a bunch of big ideas around that. But it'll probably be a bit more pragmatic
+
+0:07:56.9 --> 0:08:03.9
+than that type of forward-looking thinking. Bitcoin in self-custody is the revolution,
+
+0:08:04.2 --> 0:08:08.2
+but as we've recently seen with the COLDCARD exploit, you could have done everything right
+
+0:08:08.2 --> 0:08:10.6
+and still fall victim to faulty software.
+
+0:08:10.9 --> 0:08:13.5
+When I realized I never had the proper setup,
+
+0:08:13.7 --> 0:08:15.0
+even though I thought I had,
+
+0:08:15.3 --> 0:08:16.5
+I knew I needed help
+
+0:08:16.5 --> 0:08:18.4
+and that's how I found The Bitcoin Way.
+
+0:08:18.9 --> 0:08:20.2
+Their security experts taught me
+
+0:08:20.2 --> 0:08:22.4
+how to self-custody my Bitcoin the right way
+
+0:08:22.4 --> 0:08:23.9
+with air-gapped wallets, backups,
+
+0:08:24.0 --> 0:08:26.1
+running a node, the full architecture.
+
+0:08:26.6 --> 0:08:28.3
+None of their customers were affected
+
+0:08:28.3 --> 0:08:29.6
+by the COLDCARD exploit
+
+0:08:29.6 --> 0:08:31.6
+because they had the proper setup.
+
+0:08:32.0 --> 0:08:33.6
+Bitcoin is way less stressful
+
+0:08:33.6 --> 0:08:35.2
+when it's not a solo mission.
+
+0:08:35.6 --> 0:08:37.3
+That's why I partner with The Bitcoin Way
+
+0:08:37.3 --> 0:08:44.1
+aiming to help 1000 people get a 100% self-custody setup so they can enjoy the same sovereignty as I
+
+0:08:44.1 --> 0:08:49.8
+do. You can book a free intro call today with The Bitcoin Way team at thebitcoinway.com slash
+
+0:08:49.8 --> 0:08:55.8
+Bram. You'll end up with a bulletproof setup, more skills, and a lot more confidence. That's
+
+0:08:55.8 --> 0:09:03.0
+thebitcoinway.com slash Bram. If you're going to spend euros anyway, getting some of it back in
+
+0:09:03.0 --> 0:09:07.5
+Bitcoin makes a lot more sense to me than collecting points I'll probably never use.
+
+0:09:08.0 --> 0:09:12.7
+Invity is a European-based Bitcoin-only app that's launching its own Visa card in December.
+
+0:09:13.0 --> 0:09:15.9
+You can pay in euros or Bitcoin, earn cashback in Bitcoin,
+
+0:09:15.9 --> 0:09:20.9
+and even turn the spare change from everyday purchases into sats with their roundup feature.
+
+0:09:21.0 --> 0:09:23.1
+And there's a reason I'm telling you now.
+
+0:09:23.1 --> 0:09:27.2
+If you sign up for the card and have at least €240 a month running through
+
+0:09:27.2 --> 0:09:30.6
+one of Invity's automated Bitcoin strategies by November 30,
+
+0:09:31.0 --> 0:09:34.4
+you can lock in their 1.5% cashback tier for life.
+
+0:09:34.6 --> 0:09:36.7
+You can download Invity through my link below.
+
+0:09:36.7 --> 0:09:39.9
+And if you're new, use code BRAM, that's B-R-A-M,
+
+0:09:40.0 --> 0:09:42.1
+to earn up to 50 euros in Bitcoin.
+
+0:09:42.4 --> 0:09:45.4
+If you're spending anyway, you might as well stack sats.
+
+0:09:45.7 --> 0:09:51.0
+Yeah, I think it's an interesting way to think about it.
+
+0:09:51.1 --> 0:09:56.7
+My thinking kind of goes to everything is eventually infinitely copyable, right?
+
+0:09:56.8 --> 0:09:57.7
+So that's the swap.
+
+0:09:58.3 --> 0:10:01.1
+And it's going to be very hard to navigate.
+
+0:10:01.3 --> 0:10:03.3
+I think that relates to what you're saying, right?
+
+0:10:03.3 --> 0:10:25.7
+Like there's no kind of like the systemic order of software and services and people that, you know, deliver certain services, you know, to deliver a certain value proposition, whether that is a, you know, government or a local government or, you know, any service provider or whatever, right?
+
+0:10:26.0 --> 0:10:33.5
+Like they are going to be just disrupted in information in general, I would say, right?
+
+0:10:33.5 --> 0:10:36.0
+And so even, you know, I was just looking up,
+
+0:10:36.1 --> 0:10:38.4
+the average IQ in the US is 100.
+
+0:10:38.7 --> 0:10:40.4
+I assume it's the same in the West, right?
+
+0:10:41.0 --> 0:10:49.6
+The best usable local LLM that I can now just download on Olama
+
+0:10:49.6 --> 0:10:53.1
+and put on my MacBook has a higher IQ, right?
+
+0:10:53.1 --> 0:10:55.8
+So what you're saying about the intelligence,
+
+0:10:56.5 --> 0:10:58.5
+you know, the cost is going down,
+
+0:10:58.7 --> 0:11:03.8
+but the best free intelligence I can download
+
+0:11:03.8 --> 0:11:06.2
+is smarter than the general person
+
+0:11:06.2 --> 0:11:09.9
+that is working on delivering products and services to me.
+
+0:11:10.0 --> 0:11:11.6
+For example, in a government,
+
+0:11:11.7 --> 0:11:13.1
+I had this conversation this week,
+
+0:11:13.2 --> 0:11:14.1
+so I want to share it with you.
+
+0:11:14.6 --> 0:11:19.6
+Like all their,
+
+0:11:20.7 --> 0:11:24.3
+I don't think authority is the right word, right?
+
+0:11:24.4 --> 0:11:27.5
+But maybe let's go with authority, right?
+
+0:11:27.5 --> 0:11:31.2
+If you are talking with someone from a local government
+
+0:11:31.2 --> 0:11:32.6
+or higher up, right?
+
+0:11:32.6 --> 0:11:33.5
+There's a certain authority.
+
+0:11:33.7 --> 0:11:35.4
+There's a certain hierarchy between you
+
+0:11:35.4 --> 0:11:42.4
+and that that person right but now it's totally gone like if you get some sort of fine
+
+0:11:42.4 --> 0:11:50.8
+for i don't know parking or whatever you can just point your free llm you know to the
+
+0:11:50.8 --> 0:11:59.3
+page where you can you know go against that fine and argue and whatever and you can write crazy
+
+0:11:59.3 --> 0:12:05.9
+stuff that is fully like legally aligned you can dump like a hundred questions on a random you
+
+0:12:05.9 --> 0:12:12.3
+know public servant and i was talking about this with a friend of mine this week like if you think
+
+0:12:12.3 --> 0:12:18.5
+about it like that and just project that forward then all of that type of stuff all of these types
+
+0:12:18.5 --> 0:12:29.2
+of human interactions and and relationships are already basically um yeah messed up right like
+
+0:12:29.2 --> 0:12:36.6
+it's gonna be super crazy like even all the uh objections against fines or whatever just that
+
+0:12:36.6 --> 0:12:41.9
+just take that they're going to be dumped in slop all these civil servants are going to be you know
+
+0:12:41.9 --> 0:12:49.0
+the slop is going to be dumped on them and so before the government actually implements ai to
+
+0:12:49.0 --> 0:12:55.3
+then counteract that which is going to be an extremely strange environment by the way right
+
+0:12:55.3 --> 0:13:02.8
+the human did something so they got a fine yeah maybe from another human you know police officer
+
+0:13:02.8 --> 0:13:05.2
+or maybe there's going to be like a street robot
+
+0:13:05.2 --> 0:13:07.2
+or whatever that saw you do something, right?
+
+0:13:07.5 --> 0:13:09.1
+It's going to be super weird.
+
+0:13:09.9 --> 0:13:14.3
+And then I use my agent to send my objection slop
+
+0:13:14.3 --> 0:13:15.7
+to this other agent
+
+0:13:15.7 --> 0:13:19.0
+and then they're going to fight it out or whatever.
+
+0:13:19.3 --> 0:13:21.8
+So my point is like this whole structure
+
+0:13:21.8 --> 0:13:27.5
+that we have used to outsource a part of our agency,
+
+0:13:27.7 --> 0:13:29.5
+outsource a part of our trust, right?
+
+0:13:29.5 --> 0:13:34.2
+have relied upon to maintain the order
+
+0:13:34.2 --> 0:13:39.2
+so we could have the idea that we lived freely
+
+0:13:39.2 --> 0:13:41.5
+and interacted freely and all of these things, right?
+
+0:13:41.9 --> 0:13:44.4
+Like that path to disrupting that,
+
+0:13:44.4 --> 0:13:47.6
+I think is already there.
+
+0:13:47.9 --> 0:13:50.8
+Like you can disrupt it with general stuff
+
+0:13:50.8 --> 0:13:52.9
+that is available now to anyone.
+
+0:13:53.3 --> 0:13:56.8
+And when you then translate that into what happens
+
+0:13:56.8 --> 0:13:59.5
+when agents control the money is what you wrote about,
+
+0:14:00.5 --> 0:14:01.7
+what does that look like?
+
+0:14:02.0 --> 0:14:05.8
+changes in incentives, custody, verification, you know?
+
+0:14:06.8 --> 0:14:07.0
+Yeah.
+
+0:14:07.0 --> 0:14:08.7
+So, yeah, I kind of wanted to go there.
+
+0:14:08.8 --> 0:14:10.7
+Like, what do you think about that?
+
+0:14:10.8 --> 0:14:13.5
+Because, again, I think that path is just there.
+
+0:14:13.6 --> 0:14:14.5
+It is already there.
+
+0:14:14.7 --> 0:14:15.8
+It's not going to come.
+
+0:14:15.9 --> 0:14:16.5
+It is there.
+
+0:14:17.5 --> 0:14:18.2
+Right, exactly.
+
+0:14:18.7 --> 0:14:19.8
+It's already there.
+
+0:14:19.8 --> 0:14:21.6
+And, you know, to your point,
+
+0:14:21.8 --> 0:14:23.7
+I think the key takeaway is that
+
+0:14:23.7 --> 0:14:26.6
+everything's going to get far more efficient.
+
+0:14:27.2 --> 0:14:29.4
+There's kind of this, in every industry,
+
+0:14:29.4 --> 0:14:46.0
+In every consumer product relationship or service relationship, what you were just describing about the ticketing issue with public servants, there's this stupidity gap, basically, where I don't know enough about this to actually get my full benefit.
+
+0:14:47.3 --> 0:14:52.8
+And specialists take advantage of that with pretty much every consumer category in some way, shape, or form.
+
+0:14:52.8 --> 0:14:58.1
+Yeah. Um, so we'll see that with like your SAS subscription continuing when you're no longer
+
+0:14:58.1 --> 0:15:02.6
+using it, or you'll see that with, I'm keeping money in a bank where I'm getting, you know,
+
+0:15:02.6 --> 0:15:08.5
+0.1% deposit or interest when I could be getting 5% somewhere else. And there's all these little
+
+0:15:08.5 --> 0:15:13.5
+consumer issues or like, you know, airlines that they're notorious for these things and
+
+0:15:13.5 --> 0:15:20.3
+intelligence becoming very cheap is going to drastically reduce how much of that like
+
+0:15:20.3 --> 0:15:27.0
+stupidity gap exists with consumers. And that's good. I think that changes. It's going to change
+
+0:15:27.0 --> 0:15:35.6
+the way consumers behave. What people mean when they say the agent becoming who you're selling
+
+0:15:35.6 --> 0:15:42.4
+to with the company, I think the best way to think about it is more it's like consumers are
+
+0:15:42.4 --> 0:15:47.0
+going to be operating not on specific decisions, but on a mandate. We're going to be giving a
+
+0:15:47.0 --> 0:15:52.0
+mandate to our LLM and saying, fix all these problems across these things or make sure I
+
+0:15:52.0 --> 0:15:56.7
+have everything I need in my home this week. And then the intelligence is the agent that is
+
+0:15:56.7 --> 0:16:05.6
+ultimately operating on some sort of mandate with degrees of error. And so as that mandate form of
+
+0:16:05.6 --> 0:16:14.0
+behavior happens, I think what we'll see, particularly as it impacts money to your question,
+
+0:16:14.0 --> 0:16:21.8
+is that there are certain inefficiencies that go first. Us spending all of our time thinking
+
+0:16:21.8 --> 0:16:28.6
+about Bitcoin, having a full historic view of money and of financial systems, we can see where
+
+0:16:28.6 --> 0:16:33.5
+this end game is. But in practical terms, over the next few years, I think smaller things get
+
+0:16:33.5 --> 0:16:39.8
+addressed up front. And I think that that naturally builds a bridge towards what a new system could
+
+0:16:39.8 --> 0:16:46.3
+ultimately be but the smaller things getting solved is really um you know what i wrote about
+
+0:16:46.3 --> 0:16:55.4
+in my bank run article there's this uh for context um uh apollo their research firm released this
+
+0:16:55.4 --> 0:17:01.4
+chart basically showing that agents are going to cause a bank run because so many people get 0.1
+
+0:17:01.4 --> 0:17:07.5
+deposit rates around the country in the u.s um and there's a bunch of fintechs out there right now
+
+0:17:07.5 --> 0:17:10.6
+that are offering 5% to 3% deposit rates.
+
+0:17:10.7 --> 0:17:12.0
+So why would you hold it in that?
+
+0:17:12.1 --> 0:17:13.0
+So I did a deep dive.
+
+0:17:13.1 --> 0:17:14.4
+I'm going to do a few parts to this
+
+0:17:14.4 --> 0:17:16.0
+because it's a really complex thing to address.
+
+0:17:16.4 --> 0:17:18.5
+But I think the first thing was just to baseline people
+
+0:17:18.5 --> 0:17:19.5
+on how to think about that.
+
+0:17:20.9 --> 0:17:24.2
+And I think the end game of it is sure,
+
+0:17:24.3 --> 0:17:26.1
+we can see deposits leave the banking system.
+
+0:17:26.4 --> 0:17:27.4
+But in the near term,
+
+0:17:27.5 --> 0:17:29.9
+the reality is it's not really going to cause a bank run.
+
+0:17:30.3 --> 0:17:32.4
+It'll move deposits from specific banks,
+
+0:17:32.7 --> 0:17:36.5
+but it'll just be moving them to other banks.
+
+0:17:36.5 --> 0:17:39.3
+Like a fintech has a bank backing it.
+
+0:17:39.4 --> 0:17:44.3
+They're called like sponsor banks and they do FBO accounts for the benefit of account
+
+0:17:44.3 --> 0:17:47.0
+where it just, they rent their charter to a fintech.
+
+0:17:47.1 --> 0:17:49.1
+So the fintech doesn't have to be regulated by a bank.
+
+0:17:49.1 --> 0:17:51.0
+It can be, you know, have fun and do what it wants.
+
+0:17:51.2 --> 0:17:53.7
+And then it will still have a bank account it can offer to its consumers.
+
+0:17:54.3 --> 0:17:57.3
+So I think it's, it's going to benefit those types of banks.
+
+0:17:57.3 --> 0:17:59.4
+And these are a bunch of banks nobody's ever really heard of.
+
+0:18:00.1 --> 0:18:05.5
+And deposits will flow into them where deposits will still get hung up.
+
+0:18:05.5 --> 0:18:13.9
+I think is that people don't put their money in a bank primarily for the yield that they earn on
+
+0:18:13.9 --> 0:18:19.6
+their deposits. The number one reason is they do it for loans and the lending relationship advantage
+
+0:18:19.6 --> 0:18:26.4
+that you can get out of a bank. So at big banks like a JP Morgan, they have a huge advantage just
+
+0:18:26.4 --> 0:18:30.5
+because they're completely comprehensive and they can arguably get you some of the best terms you
+
+0:18:30.5 --> 0:18:35.4
+could get. They're so big that they can offer you everything. You don't have to have multiple
+
+0:18:35.4 --> 0:18:38.4
+providers. And then at the other end of the spectrum, you have like small little community
+
+0:18:38.4 --> 0:18:43.1
+banks in a rural town. And what they're really good at is having a personal enough relationship
+
+0:18:43.1 --> 0:18:49.5
+to lend to you in other ways that no other bank could. So people have their checking accounts
+
+0:18:49.5 --> 0:18:57.2
+there for simply those reasons of primarily the lending relationship. But for everything else,
+
+0:18:57.2 --> 0:19:03.2
+like I have a bank account that I set up in college that I've been using for some checking
+
+0:19:03.2 --> 0:19:07.3
+and I have never done anything about it
+
+0:19:07.3 --> 0:19:08.6
+because I work too much
+
+0:19:08.6 --> 0:19:10.4
+and I don't want to think about it.
+
+0:19:10.5 --> 0:19:11.8
+And that's that stupidity gap.
+
+0:19:11.8 --> 0:19:13.4
+I'm just doing something irrational and stupid
+
+0:19:13.4 --> 0:19:15.0
+and I don't have enough time to think about it.
+
+0:19:15.4 --> 0:19:18.1
+So I think we'll see like a flow of those deposits out.
+
+0:19:18.8 --> 0:19:20.4
+I think over the long run,
+
+0:19:20.5 --> 0:19:22.6
+and this is kind of what I'm writing about right now
+
+0:19:22.6 --> 0:19:23.5
+for the next writing,
+
+0:19:24.3 --> 0:19:27.8
+is what are the incentives that actually cause agents
+
+0:19:27.8 --> 0:19:29.7
+to move money out of the financial system?
+
+0:19:30.4 --> 0:19:33.7
+And I think that that is primarily based around
+
+0:19:33.7 --> 0:19:42.4
+earning an economic yield. Our financial system, at a systemic level, is inefficient. It is
+
+0:19:42.4 --> 0:19:49.8
+something that has a lot of intermediaries. Those intermediaries are expensive. They have
+
+0:19:49.8 --> 0:19:55.5
+a regulatory moat that is designed so that they're serving regulators more than they're
+
+0:19:55.5 --> 0:20:00.4
+serving consumers. And as long as they serve regulators well, they get to keep their moat
+
+0:20:00.4 --> 0:20:09.9
+And they get to keep consolidating. So that has created a system that benefits the banks at the
+
+0:20:09.9 --> 0:20:13.0
+expense of the consumer. And that's a moral hazard that we've witnessed throughout history
+
+0:20:13.0 --> 0:20:20.5
+in banking primarily. So what I think really happens right now is that agents just make it
+
+0:20:20.5 --> 0:20:26.0
+more efficient and the deposits stay within the system, but the margin starts to go back to the
+
+0:20:26.0 --> 0:20:30.6
+consumer. It's going to say, okay, well, if you want some of these deposits to stay, you're going
+
+0:20:30.6 --> 0:20:32.7
+to have to actually pay a rate of interest.
+
+0:20:33.1 --> 0:20:34.9
+And that structurally uplifts
+
+0:20:34.9 --> 0:20:36.3
+how the banking system works.
+
+0:20:37.0 --> 0:20:39.8
+Like one of the interesting things about stable coins
+
+0:20:39.8 --> 0:20:44.1
+is that I put this chart in the writing.
+
+0:20:44.2 --> 0:20:46.1
+Well, basically like if you think about
+
+0:20:46.1 --> 0:20:47.8
+how money enters the system, right?
+
+0:20:47.9 --> 0:20:49.8
+Like debt is ultimately created
+
+0:20:49.8 --> 0:20:53.5
+that's purchased by major banks that have access.
+
+0:20:53.8 --> 0:20:56.4
+And then the Federal Reserve will purchase
+
+0:20:56.4 --> 0:20:58.4
+and convert into reserves within the system
+
+0:20:58.4 --> 0:20:59.5
+from those major banks.
+
+0:20:59.6 --> 0:21:01.0
+That's then used as a reserve
+
+0:21:01.0 --> 0:21:05.8
+that other banks lend against, which then creates more money and it ripples down through the system.
+
+0:21:06.6 --> 0:21:13.4
+So there's all these steps of intermediation along the way and people getting cuts and jobs being
+
+0:21:13.4 --> 0:21:22.5
+paid for. And if you look at a stable coin, what does a stable coin do? It buys debt and it gives
+
+0:21:22.5 --> 0:21:27.6
+you a token for money. And right now there's no competition in the market. So like a tether just
+
+0:21:27.6 --> 0:21:31.6
+keeps all the interests for themselves. And that's what makes them like the most profitable company
+
+0:21:31.6 --> 0:21:38.8
+in the world per head. But it's basically, it's a narrow bank that's completely disintermediated
+
+0:21:38.8 --> 0:21:44.5
+that whole structure. And that's something where it makes sense because the payment mechanism is
+
+0:21:44.5 --> 0:21:49.8
+so much more valuable. Like Bitcoin was created, we realized that using a digital signature to
+
+0:21:49.8 --> 0:21:55.6
+represent value and move money peer to peer is the optimal way of doing that, giving people the
+
+0:21:55.6 --> 0:21:59.7
+option to hold it as a bearer asset. And that's pretty much what a stablecoin did for the dollar.
+
+0:21:59.7 --> 0:22:03.6
+It's just a superior function. So the question becomes, and this is what I think could cause
+
+0:22:03.6 --> 0:22:11.3
+money to start leaving, and we have historical precedent for it. Stablecoins have this whole
+
+0:22:11.3 --> 0:22:17.9
+float of interest that they're capturing. And that just is going into their pockets right now. But I
+
+0:22:17.9 --> 0:22:23.3
+think as that market starts to get more competitive, and this will happen offshore primarily because
+
+0:22:23.3 --> 0:22:29.2
+of US regulation, but it's definitely going to happen because there's an economic yield to be
+
+0:22:29.2 --> 0:22:32.7
+earned from doing so. In the same way that, you know, we know Bitcoin is going to be adopted
+
+0:22:32.7 --> 0:22:38.9
+because it's good for the world and it benefits people. There's a yield not being captured that
+
+0:22:38.9 --> 0:22:44.5
+can be captured now. And as stablecoins start like paying money to people, acting as a money
+
+0:22:44.5 --> 0:22:49.2
+market fund, that is just going to be a superior form of money. It's going to be blending a money
+
+0:22:49.2 --> 0:22:55.5
+market fund with a peer-to-peer payment mechanism. And I think that that is a reason to call for
+
+0:22:55.5 --> 0:22:59.3
+for deposits to ultimately leave the system
+
+0:22:59.3 --> 0:23:00.8
+and start moving into a new system.
+
+0:23:01.2 --> 0:23:02.9
+Really what that boils down to
+
+0:23:02.9 --> 0:23:05.4
+is how many people accept
+
+0:23:05.4 --> 0:23:08.4
+a cryptographic signature ultimately for payment
+
+0:23:08.4 --> 0:23:11.0
+and what are the financial services
+
+0:23:11.0 --> 0:23:12.3
+and infrastructure built around that.
+
+0:23:12.4 --> 0:23:13.3
+That's still all happening,
+
+0:23:13.7 --> 0:23:16.3
+but it's very much in the early days.
+
+0:23:16.4 --> 0:23:19.2
+And I think that is something agents start moving to.
+
+0:23:19.8 --> 0:23:22.1
+I think for permissionless purposes,
+
+0:23:22.1 --> 0:23:24.7
+and we have no idea what black markets are coming
+
+0:23:24.7 --> 0:23:30.7
+on the horizon with what's happening with ai right now but data and information and um and you know
+
+0:23:30.7 --> 0:23:36.4
+having perfectly private models that you can you know operate locally offline there's a million
+
+0:23:36.4 --> 0:23:39.7
+different black markets that i think are going to emerge and are just going to totally outgrow
+
+0:23:39.7 --> 0:23:45.4
+the ability for people to understand and regulate um i think permissionless payment is huge for that
+
+0:23:45.4 --> 0:23:50.1
+with bitcoin today but i think a lot of the system is just going to move because people want yield
+
+0:23:50.1 --> 0:23:52.2
+and there is just
+
+0:23:52.2 --> 0:23:53.8
+yield that they don't get in the banking system.
+
+0:23:53.9 --> 0:23:55.8
+And agents are going to recognize that over time.
+
+0:23:56.6 --> 0:23:58.3
+Yeah. I love how
+
+0:23:58.3 --> 0:24:00.3
+all of this stuff is
+
+0:24:00.3 --> 0:24:02.0
+so immensely
+
+0:24:02.0 --> 0:24:05.0
+connected, right?
+
+0:24:05.1 --> 0:24:05.4
+I mean,
+
+0:24:05.6 --> 0:24:09.0
+when we talked about how does AI
+
+0:24:09.0 --> 0:24:11.1
+change the civil
+
+0:24:11.1 --> 0:24:13.4
+servant relationship with a citizen,
+
+0:24:14.2 --> 0:24:15.2
+I like
+
+0:24:15.2 --> 0:24:17.1
+that you mentioned this stupidity gap, right?
+
+0:24:17.1 --> 0:24:19.4
+Because it's also like, well, I don't
+
+0:24:19.4 --> 0:24:21.3
+really know how to object this
+
+0:24:21.5 --> 0:24:26.9
+fine what are my rights you know what what is even a bandwidth uh and all that stuff and like
+
+0:24:26.9 --> 0:24:35.1
+you now have that information so that instantly levels the power a bit bit more right like the
+
+0:24:35.1 --> 0:24:42.0
+the discrepancy of the power between these two entities kind of like they move toward each other
+
+0:24:42.0 --> 0:24:47.1
+more right so it's kind of like i never really like this term but more it's a more equal playing
+
+0:24:47.1 --> 0:24:52.1
+field like we you can actually start playing in the playing field rather than being the subject
+
+0:24:52.1 --> 0:24:57.9
+in the playing field right but then connecting it to to money i think the same thing is is happening
+
+0:24:57.9 --> 0:25:03.8
+here right yeah if you have an agent that is managing your money and yeah you want yield but
+
+0:25:03.8 --> 0:25:08.7
+the banks cannot really give you that yield right so because they're eating into into their own
+
+0:25:08.7 --> 0:25:15.0
+business model that has been you know taking advantage of you unknowingly through this you
+
+0:25:15.0 --> 0:25:21.8
+know stupidity gap that 99 of people never even understood yeah that's why i also think it's
+
+0:25:21.8 --> 0:25:23.8
+interesting you say, you know, like how many people will
+
+0:25:23.8 --> 0:25:25.8
+accept, you know, this
+
+0:25:25.8 --> 0:25:27.2
+hash, this signature
+
+0:25:27.2 --> 0:25:29.5
+as like
+
+0:25:29.5 --> 0:25:31.4
+a transfer of ownership or
+
+0:25:31.4 --> 0:25:33.3
+something that represents value. I mean,
+
+0:25:33.8 --> 0:25:35.8
+no one knows how money works today.
+
+0:25:36.2 --> 0:25:37.7
+Right? So maybe it's just
+
+0:25:37.7 --> 0:25:39.8
+like the agents are going to figure it
+
+0:25:39.8 --> 0:25:41.6
+out and they're going to just say like, well,
+
+0:25:41.7 --> 0:25:43.9
+you know, stable coin XYZ
+
+0:25:43.9 --> 0:25:45.7
+is better than having money in,
+
+0:25:45.7 --> 0:25:47.8
+you know, JP Morgan bank account
+
+0:25:47.8 --> 0:25:49.8
+because blah, blah, blah. And then
+
+0:25:49.8 --> 0:25:51.4
+the user is just going to be like, well, you know,
+
+0:25:52.1 --> 0:25:55.2
+okay, whatever, I'm just going to do that.
+
+0:25:56.2 --> 0:25:58.9
+And the fun part, I think, with governments,
+
+0:25:59.3 --> 0:26:01.8
+just like with most banks, I'd say,
+
+0:26:02.1 --> 0:26:05.2
+it's just the archaic corporate structure,
+
+0:26:05.4 --> 0:26:06.9
+the infrastructure, right?
+
+0:26:08.1 --> 0:26:12.2
+We saw, I think there were two days,
+
+0:26:12.3 --> 0:26:13.5
+like three, four months ago,
+
+0:26:13.5 --> 0:26:17.0
+where there were zero days found in COBOL,
+
+0:26:17.3 --> 0:26:19.1
+the programming language by Fable,
+
+0:26:19.3 --> 0:26:20.9
+and then you never really heard about it again,
+
+0:26:21.0 --> 0:26:22.2
+and then there was like all this,
+
+0:26:22.2 --> 0:26:27.2
+you know fable has to be contained and blah blah which i thought was very interesting a cobalt is
+
+0:26:27.2 --> 0:26:33.2
+like the mainly used you know programming language and the whole banking system is from the 70s i
+
+0:26:33.2 --> 0:26:37.7
+think or 80s and there's not that many people that that still understand how it works so like all of
+
+0:26:37.7 --> 0:26:44.4
+this stuff is happening and then you know people don't get any interest something some entity like
+
+0:26:44.4 --> 0:26:51.1
+tether can actually arbitrage you know the crazy rising yields on the the debt that they bought
+
+0:26:51.1 --> 0:26:52.9
+and start offering that,
+
+0:26:53.0 --> 0:26:55.3
+which I totally agree with you, right?
+
+0:26:55.4 --> 0:26:57.1
+Like a bank account is like toothpaste.
+
+0:26:57.5 --> 0:26:58.8
+It's just like, it doesn't really matter
+
+0:26:58.8 --> 0:27:00.8
+what brand it is or, you know,
+
+0:27:01.2 --> 0:27:03.3
+it's just, you know, if there's higher yield there
+
+0:27:03.3 --> 0:27:04.7
+and my agent says I should go there,
+
+0:27:04.8 --> 0:27:06.7
+I should move there, you know,
+
+0:27:06.7 --> 0:27:08.6
+but then we move on further into, well,
+
+0:27:08.6 --> 0:27:11.7
+how much money is actually there in the banks, right?
+
+0:27:11.7 --> 0:27:13.2
+If the money starts moving.
+
+0:27:14.8 --> 0:27:15.8
+What is that going to show?
+
+0:27:15.9 --> 0:27:19.0
+So I like, you know, I think in this conversation
+
+0:27:19.0 --> 0:27:20.3
+we're kind of talking about like,
+
+0:27:20.3 --> 0:27:22.5
+There's all these paths and there's these paths
+
+0:27:22.5 --> 0:27:26.6
+that are now happening at the same time in parallel,
+
+0:27:26.8 --> 0:27:28.0
+but there's crossovers, right?
+
+0:27:28.0 --> 0:27:30.6
+And there's influence between these paths.
+
+0:27:30.7 --> 0:27:32.3
+That's kind of how I visualize it.
+
+0:27:32.9 --> 0:27:34.6
+Okay, so if there's an agentic bank run,
+
+0:27:35.4 --> 0:27:37.1
+but the money isn't really there,
+
+0:27:37.2 --> 0:27:40.4
+let's say only 10% is actually there, right?
+
+0:27:40.4 --> 0:27:42.7
+And then also, I wonder what you think,
+
+0:27:42.9 --> 0:27:44.7
+what is a digital bank run actually?
+
+0:27:44.7 --> 0:27:47.1
+Like you change a number in one database,
+
+0:27:48.9 --> 0:27:51.0
+you lower it in one database
+
+0:27:51.0 --> 0:27:57.3
+and then you change it in the other day like like that money will always be there right but
+
+0:27:58.2 --> 0:28:04.9
+yeah yeah exactly it's not like you know great depression or you know the panic of 1908 like
+
+0:28:04.9 --> 0:28:09.3
+there's all these uh historical examples of bank runs where it's like the money just
+
+0:28:09.3 --> 0:28:14.4
+you know wasn't there in certain wasn't there exactly and now they can just change the number
+
+0:28:14.4 --> 0:28:19.9
+you know yeah number numbers just change you move the accounts um you have the the fed can
+
+0:28:19.9 --> 0:28:25.7
+do whatever it wants in terms of the monetary creation side of it. Um, and, and it really is
+
+0:28:25.7 --> 0:28:34.0
+that, uh, like, like a reserve doesn't exist anymore. Um, you know, it, it's something that
+
+0:28:34.0 --> 0:28:41.2
+is just, uh, uh, it's just like a debt that's created. Um, so I, I, I think there, there's
+
+0:28:41.2 --> 0:28:47.0
+structure, structural and mechanical issues that can happen. Uh, it can spook markets very
+
+0:28:47.0 --> 0:28:54.4
+significantly. But those things are alleviated with some form of, you know, increase in liquidity
+
+0:28:54.4 --> 0:29:01.0
+within the system that is, you know, borne out through monetary inflation or price inflation
+
+0:29:01.0 --> 0:29:08.4
+over time. But I think that when these things start to happen, it's when we truly do just have
+
+0:29:08.4 --> 0:29:14.9
+an economy that allows us to really operate outside of that system. Like the way that I
+
+0:29:14.9 --> 0:29:20.7
+think about it is the current system, there's kind of like three ways, three primary avenues of
+
+0:29:20.7 --> 0:29:26.3
+like Bitcoin adoption that I view. One is integrations within the old system, the legacy
+
+0:29:26.3 --> 0:29:31.7
+TradFi and how Bitcoin moves into that. And then there's kind of like bridges and things like
+
+0:29:31.7 --> 0:29:38.3
+stable coins. I've used that. This is a layer where the underlying collateral is something
+
+0:29:38.3 --> 0:29:44.5
+from the old system, but it's a new cover being put on all of it. And then so it can have old
+
+0:29:44.5 --> 0:29:48.8
+system and new system interacting in like a hybrid format. And then there's things that are just
+
+0:29:48.8 --> 0:29:55.1
+really native to the new system where the collateral is just something that's a money
+
+0:29:55.1 --> 0:30:02.4
+like Bitcoin or the money itself and services directly built on that. So that's kind of the
+
+0:30:02.4 --> 0:30:07.6
+event horizon. And right now, I think the game's happening in these two other stages.
+
+0:30:07.6 --> 0:30:18.6
+and what we need is more of stage two and that's not stable coins such as things that allow digital
+
+0:30:18.6 --> 0:30:25.5
+signatures to interact with the capital that people currently have so there's all the capital
+
+0:30:25.5 --> 0:30:31.2
+exists in the old system so how do we get it to the new system in creating more digital signature
+
+0:30:31.2 --> 0:30:37.9
+based products is in services is how we do it if people could truly operate on something like a
+
+0:30:37.9 --> 0:30:44.6
+stable coin completely independently of traditional banks and and get all the same value and services
+
+0:30:44.6 --> 0:30:51.0
+that they need then that's when agents start to say uh let's get all the yield and let's use the
+
+0:30:51.0 --> 0:30:58.7
+more efficient system that's the most consumer friendly um and has the least you know uh guard
+
+0:30:58.7 --> 0:31:06.8
+not guardrails necessarily around it and you can do more with what you want yeah yeah i like these
+
+0:31:06.8 --> 0:31:14.6
+three avenues but i'm also thinking i would love to get your thoughts on this um i kind of feel
+
+0:31:14.6 --> 0:31:26.2
+that there might be like a fiat 2.0 cycle before we get to you know the actual bitcoin adoption
+
+0:31:26.2 --> 0:31:46.0
+Like stable coins are obviously an extension and a, I almost want to say, luckily found avenue through which they can extend the dollarization of the world.
+
+0:31:46.0 --> 0:31:58.0
+and it it true for example europe um you know the ecb as an example in in kind of like a chaotic
+
+0:31:58.0 --> 0:32:04.7
+immune response right like they are not focusing on euro stable coins necessarily they are focusing
+
+0:32:04.7 --> 0:32:11.4
+on you know the digital euro which is more you know like well they are really marketing it as
+
+0:32:11.4 --> 0:32:13.3
+a CBDC although you can
+
+0:32:13.3 --> 0:32:15.2
+argue that Tether is
+
+0:32:15.2 --> 0:32:17.3
+a cloaked CBDC
+
+0:32:17.3 --> 0:32:19.0
+that's a different conversation but anyway
+
+0:32:19.0 --> 0:32:21.1
+so they have a real different approach
+
+0:32:21.1 --> 0:32:23.5
+so it gives the US
+
+0:32:23.5 --> 0:32:25.5
+space to still export
+
+0:32:25.5 --> 0:32:27.2
+the dollar debt
+
+0:32:27.2 --> 0:32:29.7
+throughout the world right all the main
+
+0:32:29.7 --> 0:32:31.7
+crypto platforms
+
+0:32:31.7 --> 0:32:33.2
+are running on USD
+
+0:32:33.2 --> 0:32:36.0
+denominated stable coins
+
+0:32:36.0 --> 0:32:37.1
+right so they're having
+
+0:32:37.1 --> 0:32:40.2
+they're having some benefit
+
+0:32:40.2 --> 0:32:40.8
+from
+
+0:32:40.8 --> 0:32:46.5
+from finding a new avenue to get more debt
+
+0:32:46.5 --> 0:32:47.9
+and then just roll it over, right?
+
+0:32:47.9 --> 0:32:49.3
+Like it doesn't really solve the problem,
+
+0:32:49.5 --> 0:32:56.1
+but it gives them a new way to sell treasuries.
+
+0:32:56.7 --> 0:32:57.9
+And so I've been thinking about this.
+
+0:32:58.1 --> 0:33:01.7
+Like if we move to what you just mentioned
+
+0:33:01.7 --> 0:33:04.1
+and people will just adopt it,
+
+0:33:04.8 --> 0:33:09.0
+it'll take way longer for more people to figure out
+
+0:33:09.0 --> 0:33:11.8
+that in this digital money world,
+
+0:33:11.8 --> 0:33:22.8
+There is only one thing that you can actually truly own, which is Bitcoin, which is, you know, I think an extremely profound thing to realize.
+
+0:33:23.0 --> 0:33:31.4
+But if you're just moving along with your stupidity gap, right, and you're like, well, if my agent says this, I'll use this.
+
+0:33:31.4 --> 0:33:35.2
+and if I have to use USDC or B or Z or whatever,
+
+0:33:36.8 --> 0:33:41.7
+I don't really necessarily have a brand affiliation
+
+0:33:41.7 --> 0:33:43.5
+or an asset affiliation or whatever.
+
+0:33:44.1 --> 0:33:46.3
+And so this is just going to perpetuate
+
+0:33:46.3 --> 0:33:49.9
+until stuff blows up or money gets blocked
+
+0:33:49.9 --> 0:33:52.8
+or people are banned or whatever, all the shenanigans.
+
+0:33:54.0 --> 0:33:55.1
+So yeah, that's kind of my thought
+
+0:33:55.1 --> 0:33:57.2
+and I really wonder what you think.
+
+0:33:57.2 --> 0:33:59.6
+If the introduction of stablecoins
+
+0:33:59.6 --> 0:34:04.0
+actually kind of slows down the point of Bitcoin
+
+0:34:04.0 --> 0:34:05.5
+because they still have an opportunity
+
+0:34:05.5 --> 0:34:07.7
+to obfuscate all the shit that's wrong
+
+0:34:07.7 --> 0:34:09.6
+with a fiat-like money,
+
+0:34:09.7 --> 0:34:12.0
+even if it's in a stablecoin form.
+
+0:34:13.4 --> 0:34:16.7
+I think the view of like it slows it down
+
+0:34:16.7 --> 0:34:20.5
+is just based on an expectation that people have.
+
+0:34:20.9 --> 0:34:22.8
+Like there's some reality
+
+0:34:22.8 --> 0:34:24.8
+from which Bitcoin gets adopted, right?
+
+0:34:24.9 --> 0:34:28.1
+And none of us know exactly what that end state gets to
+
+0:34:28.1 --> 0:34:29.3
+or how long it will take.
+
+0:34:29.3 --> 0:34:34.1
+I think certain people have set certain expectations for how they thought things might go.
+
+0:34:35.0 --> 0:34:45.9
+And the reality, I think the closer you are to being involved in industry with these types
+
+0:34:45.9 --> 0:34:51.5
+of companies, the more you realize that adoption is simply us responding to consumer preferences
+
+0:34:51.5 --> 0:34:56.6
+for this asset, wherever they are throughout the world at any point in time.
+
+0:34:56.6 --> 0:34:59.6
+and that's the reality
+
+0:34:59.6 --> 0:35:01.4
+and that is an unknown reality
+
+0:35:01.4 --> 0:35:03.2
+that's something we're all figuring out
+
+0:35:03.2 --> 0:35:05.3
+but you know people
+
+0:35:05.3 --> 0:35:07.8
+form expectations
+
+0:35:07.8 --> 0:35:09.6
+based on you know things that I say
+
+0:35:09.6 --> 0:35:11.1
+things that podcasters say
+
+0:35:11.1 --> 0:35:13.1
+things that they believe for themselves
+
+0:35:13.1 --> 0:35:14.2
+or things that books say
+
+0:35:14.2 --> 0:35:17.6
+and those will inevitably be wrong
+
+0:35:17.6 --> 0:35:19.2
+in some way
+
+0:35:19.2 --> 0:35:21.7
+so that's the first point I'd make
+
+0:35:21.7 --> 0:35:23.0
+is that it's
+
+0:35:23.0 --> 0:35:24.9
+I don't think it slows it
+
+0:35:24.9 --> 0:35:26.5
+I think it's just people are figuring out
+
+0:35:26.5 --> 0:35:36.7
+how it ultimately happens. And in the question of are these vectors where does adoption need
+
+0:35:36.7 --> 0:35:45.5
+to do it? Once again, as I think you're working in industry, you're working with the companies
+
+0:35:45.5 --> 0:35:53.5
+that are trying to do a lot of this, your perspective is very different. When you start
+
+0:35:53.5 --> 0:35:59.8
+a company, you are forced to contend with reality or you fail. I think that's one of the big
+
+0:35:59.8 --> 0:36:04.0
+differences between if you're just like scrolling online and looking at media and stuff versus,
+
+0:36:04.2 --> 0:36:07.4
+okay, I'm going to go try to figure out how to actually sell something that people want to buy.
+
+0:36:07.6 --> 0:36:11.2
+You are forced to accept reality and respond to it or you don't make money.
+
+0:36:12.0 --> 0:36:16.6
+And that's kind of a divide I'll typically see in the industry's perspectives will divide like
+
+0:36:16.6 --> 0:36:19.0
+that. Whereas other people tend to get more pragmatic because they're just like,
+
+0:36:19.5 --> 0:36:23.6
+okay, good luck selling that. Have fun. I've already tried it. I believe in the same ideology.
+
+0:36:23.6 --> 0:36:28.6
+as you, but it just doesn't work that way. Here's what people want today. And here's ultimately,
+
+0:36:28.7 --> 0:36:33.6
+we still hold the same ideology, but you start to see a different path towards how that happens
+
+0:36:33.6 --> 0:36:41.5
+based on consumer preferences. So the way that I see it right now, if I were to try to paint a
+
+0:36:41.5 --> 0:36:50.2
+picture that'll inevitably be wrong, the interesting thing about Bitcoin adoption with
+
+0:36:50.2 --> 0:36:58.7
+stable coins today is that as the US becomes more indebted, the incentive for them to allow
+
+0:36:58.7 --> 0:37:05.2
+stable coins to do what they want becomes greater. Because the US government has to respond to the
+
+0:37:05.2 --> 0:37:09.4
+same incentives that everybody else does. And that is their number one product, their marketing,
+
+0:37:09.4 --> 0:37:14.9
+their currency, their debt. So how do they get that into more people's hands? Stable coins are
+
+0:37:14.9 --> 0:37:22.1
+the vector as you're talking about. But if you look at history, and you look at how the euro
+
+0:37:22.1 --> 0:37:29.1
+dollar system ultimately emerged, a very similar reason of there were systems of yield that moved
+
+0:37:29.1 --> 0:37:33.4
+offshore. A lot of this kind of moves back to money market accounts as well. And when they
+
+0:37:33.4 --> 0:37:38.2
+were first created, and how offshore money market accounts started to emerge because of regulations
+
+0:37:38.2 --> 0:37:45.0
+that were put in place. Very similar with what happened with crypto, the bank lobby battle that
+
+0:37:45.0 --> 0:37:49.0
+ultimately happened, the banks eventually were able to issue their own money market accounts.
+
+0:37:49.0 --> 0:37:54.8
+But under Reg D, prior to that, they were relegated in terms of caps on deposit rate of
+
+0:37:54.8 --> 0:37:59.9
+interest. So banks couldn't provide as high of a rate of interest. Money market accounts emerge
+
+0:37:59.9 --> 0:38:04.5
+as a response. They're allowed to do what they want offshore. So it starts to expand offshore.
+
+0:38:05.4 --> 0:38:09.9
+And then we have an equilibrium start to emerge where, okay, well, banks are now allowed to do
+
+0:38:09.9 --> 0:38:14.8
+this in the US. And the euro dollar system emerged for similar reasons to basically,
+
+0:38:15.2 --> 0:38:21.4
+the US can't control everything that happens around the world with the US dollar and the
+
+0:38:21.4 --> 0:38:28.8
+representations of the US dollar. And that has been the... So what happens, it forces the
+
+0:38:28.8 --> 0:38:34.3
+government into a Nash equilibrium, very similar to how we view Bitcoin adoption going. And they're
+
+0:38:34.3 --> 0:38:40.5
+basically, the US government has the ability to destroy the system if they wanted to. They don't
+
+0:38:40.5 --> 0:38:46.4
+have the ability to control it, though. And that is the fundamental difference that I think is
+
+0:38:46.4 --> 0:38:51.9
+important, because now they have to basically say, well, do we want more demand for US debt
+
+0:38:51.9 --> 0:38:57.3
+happening abroad? And the answer is always yes. And the more debt they take on, it increasingly
+
+0:38:57.3 --> 0:39:01.9
+becomes yes. And then it says, okay, well, we just have to accept the terms of the demands that
+
+0:39:01.9 --> 0:39:08.8
+people abroad ultimately have on this. And I think that that is a powerful incentive that I think
+
+0:39:08.8 --> 0:39:15.4
+will happen for this kind of hybrid system where it doesn't just have to be US government debt that
+
+0:39:15.4 --> 0:39:20.0
+ultimately backs this. I mean, you look at Tether today, there's a lot of other things backing
+
+0:39:20.0 --> 0:39:27.0
+Tether than dollar-denominated short-term securities. And I suspect that more risk-seeking
+
+0:39:27.0 --> 0:39:33.7
+type stable coins that emerge into competition will follow a similar path and potentially one
+
+0:39:33.7 --> 0:39:38.6
+that deviates even further. So I think there's even going to be a competitive environment over
+
+0:39:38.6 --> 0:39:43.2
+that that starts to emerge. That is something that I see as a major Bitcoin adoption vector.
+
+0:39:43.7 --> 0:39:47.8
+I think it's that incentive where if we have a bunch of stable coins that are all competing to
+
+0:39:47.8 --> 0:39:54.8
+pay yield and they say, okay, well, what's the reserve that matters the most? Well, Bitcoin's
+
+0:39:54.8 --> 0:40:00.3
+the scarcest commodity. So as long as that remains and what we believe happens with Bitcoin,
+
+0:40:00.4 --> 0:40:06.0
+then I think it'll be a powerful differentiator as a reserve asset to be competitive in that type
+
+0:40:06.0 --> 0:40:13.2
+of a market. And I think that's like the offshore Trojan horsing of Bitcoin. It's like wrapping,
+
+0:40:14.4 --> 0:40:19.0
+you want your dog to take its medicine, you have to wrap it in candy so that it'll take it. And
+
+0:40:19.0 --> 0:40:23.8
+that's kind of what this type of a market ultimately would be. From our perspective,
+
+0:40:23.8 --> 0:40:30.2
+as people who thought through Bitcoin to the end game. So like, like, that's kind of my view of how
+
+0:40:30.2 --> 0:40:35.6
+I think it happens. But to bring it all back to the beginning, I don't know what the next steps
+
+0:40:35.6 --> 0:40:39.9
+are, right? And I don't think anybody really does. It's really just we're kind of responding
+
+0:40:39.9 --> 0:40:46.0
+to an environment and saying, you know, how do we build that which is like, I wouldn't be in this
+
+0:40:46.0 --> 0:40:53.4
+industry if it wasn't for me fundamentally truly knowing and believing that this is something like
+
+0:40:53.4 --> 0:40:56.6
+Bitcoin is something that will benefit the world. It is aligned with everyone's interests.
+
+0:40:57.8 --> 0:41:03.4
+But the hardest part about Bitcoin adoption is the fact that it is a protocol. And we're basically
+
+0:41:03.4 --> 0:41:09.1
+competing for the most valuable protocol in the world, and that's money. And I think when you
+
+0:41:09.1 --> 0:41:14.3
+think about a protocol like any other protocol, like a language, language is probably our earliest
+
+0:41:14.3 --> 0:41:20.8
+protocols we set up. It takes forever for something like that to spread. And there's a
+
+0:41:20.8 --> 0:41:26.2
+bunch of fragmentation and competition that happens over time so you know how that language
+
+0:41:26.2 --> 0:41:31.6
+spreads is just too hard i think for anybody to know but there's so many interesting vectors for
+
+0:41:31.6 --> 0:41:39.4
+it to go through today yeah yeah language i think is always a great um analogy you know if i start
+
+0:41:39.4 --> 0:41:46.5
+talking dutch in uh you know well no australia well there's a lot of dutch people in australia
+
+0:41:46.5 --> 0:41:51.8
+you know name random country right or i'm gonna say well everyone should speak dutch in this you
+
+0:41:51.8 --> 0:41:57.7
+know town in costa rica then everyone is going to be like well you know i don't really want to do
+
+0:41:57.7 --> 0:42:02.6
+that or i don't understand it or what is the value of using that language i think that is also kind
+
+0:42:02.6 --> 0:42:08.1
+of what you're alluding to right and uh with the stupidity gap i i love i just love that you know
+
+0:42:08.1 --> 0:42:13.8
+if it works it works you know if these rules for this game work then you know why why would we
+
+0:42:13.8 --> 0:42:20.9
+you know right take on other rules or why should we randomly start talking um another language but
+
+0:42:20.9 --> 0:42:26.3
+But I think what you said kind of aligns with my thinking of this prolonged stuff.
+
+0:42:26.3 --> 0:42:38.7
+I feel I really agree that, you know, what is the best base layer commodity or collateral or asset in this digital agentic machine money world?
+
+0:42:39.0 --> 0:42:41.3
+It's going to be Bitcoin.
+
+0:42:41.5 --> 0:42:43.2
+The AIs are rational and logical.
+
+0:42:43.6 --> 0:42:45.1
+That is Bitcoin, right?
+
+0:42:45.2 --> 0:42:48.8
+So as you also said, you know, Tether has gold and Bitcoin.
+
+0:42:48.8 --> 0:42:52.0
+and this short-duration debt, right?
+
+0:42:52.1 --> 0:42:55.5
+So it is a portfolio in that sense,
+
+0:42:55.6 --> 0:42:56.9
+different assets.
+
+0:42:57.8 --> 0:43:00.4
+And if this gets adopted globally,
+
+0:43:00.6 --> 0:43:04.8
+if there's like other blocks or areas
+
+0:43:04.8 --> 0:43:07.7
+or whatever that are issuing their own stable coins,
+
+0:43:07.9 --> 0:43:11.3
+then yeah, probably the demand for Bitcoin
+
+0:43:11.3 --> 0:43:14.6
+in that sense will grow.
+
+0:43:14.6 --> 0:43:17.6
+But I also think people will play stupid fiat games
+
+0:43:17.6 --> 0:43:20.3
+on top of these stable coins and these companies
+
+0:43:20.3 --> 0:43:24.4
+and some will blow up, but I think that is a great thing
+
+0:43:24.4 --> 0:43:28.6
+because that will show that that has nothing to do with Bitcoin.
+
+0:43:28.8 --> 0:43:31.9
+Bitcoin will probably be the pin in the bubble
+
+0:43:31.9 --> 0:43:34.6
+of all these shenanigans, right?
+
+0:43:34.7 --> 0:43:37.0
+Because, well, you either have the Bitcoin or you don't.
+
+0:43:38.0 --> 0:43:42.4
+It's either underpinning everything that you're doing or not.
+
+0:43:42.6 --> 0:43:44.7
+And so I think this is another great example
+
+0:43:44.7 --> 0:43:48.5
+of how Bitcoin, the decentralization through Bitcoin
+
+0:43:48.5 --> 0:43:50.8
+is also forcing this transparency
+
+0:43:50.8 --> 0:43:51.8
+just as like, you know,
+
+0:43:51.9 --> 0:43:54.4
+free AIs can now force transparency
+
+0:43:54.4 --> 0:43:56.1
+of any civil servant or whoever.
+
+0:43:56.6 --> 0:44:00.6
+You know, I think it's kind of a similar mechanism.
+
+0:44:01.1 --> 0:44:03.1
+So there's a different game,
+
+0:44:03.3 --> 0:44:04.2
+there's different players,
+
+0:44:04.4 --> 0:44:06.1
+they're going to play like the old game,
+
+0:44:06.2 --> 0:44:07.7
+you know, they're going to blow up along the way
+
+0:44:07.7 --> 0:44:12.8
+and that will eventually be a good thing.
+
+0:44:12.8 --> 0:44:18.0
+So on this path to Bitcoin becoming way more valuable,
+
+0:44:18.0 --> 0:44:20.9
+he talks about Bitcoin's path to a million.
+
+0:44:21.7 --> 0:44:23.3
+Is this what you shared,
+
+0:44:23.8 --> 0:44:26.7
+the main thing that is a catalyst
+
+0:44:26.7 --> 0:44:29.4
+for growing in this value
+
+0:44:29.4 --> 0:44:32.0
+or is there other stuff that you think could trigger?
+
+0:44:32.0 --> 0:44:32.8
+Oh, wait, okay, yeah.
+
+0:44:33.2 --> 0:44:37.1
+So that was a newsletter that I put out
+
+0:44:37.1 --> 0:44:39.4
+and it was funny.
+
+0:44:39.6 --> 0:44:40.7
+I can't remember what it was,
+
+0:44:40.8 --> 0:44:43.6
+but I wrote it super quickly one morning
+
+0:44:43.6 --> 0:44:45.7
+because I'd never really written anything down
+
+0:44:45.7 --> 0:44:48.1
+about my price perspective on Bitcoin.
+
+0:44:48.1 --> 0:45:05.2
+It's not something I spend a ton of time on, but the more I podcast, the more I'm always drawn towards talking about price. And I was like, OK, here's kind of my my long term thoughts, I guess, or medium term thoughts around it and short term, I guess.
+
+0:45:05.2 --> 0:45:20.9
+But what inspired it was everybody discussing the reaction of gold and Bitcoin simultaneously to the bond market intervention by Scott.
+
+0:45:21.7 --> 0:45:27.7
+And ultimately, that reaction really was a stake in the ground.
+
+0:45:28.1 --> 0:45:31.7
+And this was back in September, I think, or end of August.
+
+0:45:32.4 --> 0:45:37.4
+And it was a stake in the ground because there were two things that really happened.
+
+0:45:37.4 --> 0:45:46.8
+um one bitcoin reacted as like a debasement trade alongside gold or whatever you want to call it it
+
+0:45:46.8 --> 0:45:53.0
+moved with gold in response to this and um and then number two it really set like a floor that
+
+0:45:53.0 --> 0:45:58.4
+everybody's still speculating on but it's starting to look sure and sure every day that the the cycle
+
+0:45:58.4 --> 0:46:05.1
+drawdown for bitcoin was 54 and and that's significantly less than its prior drawdowns
+
+0:46:05.1 --> 0:46:09.6
+between 70% to 80%. So those two shifts were important. Now, a little bit of background on
+
+0:46:09.6 --> 0:46:16.5
+just, I guess, how I think about markets is markets, particularly today, I think as
+
+0:46:16.5 --> 0:46:23.3
+the more fiat an economy becomes, the more the pricing mechanisms are ultimately distorted,
+
+0:46:23.3 --> 0:46:29.5
+the more narrative-driven markets start to become. There's less certainty to tether yourself to.
+
+0:46:29.5 --> 0:46:35.9
+and because of that you have to speculate based on the vagueness of belief and i think that makes
+
+0:46:35.9 --> 0:46:42.1
+market very heavily like narrative driven today um so an economist robert shiller wrote a book
+
+0:46:42.1 --> 0:46:45.7
+narrative economics that kind of covers a lot of this it's funny enough his first chapter is bitcoin
+
+0:46:45.7 --> 0:46:53.2
+um and um and really today that's kind of how i view a lot of things are are ultimately driven so
+
+0:46:53.2 --> 0:46:58.9
+the the question of what what happens and what is a self-fulfilling prophecy and what isn't
+
+0:46:58.9 --> 0:47:06.0
+really boils down to how can you get the majority of the marginal buyer to believe something. And
+
+0:47:06.0 --> 0:47:13.0
+then that eventually becomes what the asset begins to trade on. And so these were two
+
+0:47:13.0 --> 0:47:18.6
+structural narratives where we're starting to see more evidence of that shifting. And it's been
+
+0:47:18.6 --> 0:47:23.2
+something that I've watched for a while. I think Bitcoin's correlation with other assets is just
+
+0:47:23.2 --> 0:47:30.6
+so important. As that shifts, and people start to view it as an asset that moves independently
+
+0:47:30.6 --> 0:47:39.0
+from most other assets. So when I was taking the CFA exams for finance, this multi-year test,
+
+0:47:40.0 --> 0:47:46.9
+I remember this chart in one of the books. And it's basically... It shows all the different
+
+0:47:46.9 --> 0:47:53.8
+asset categories that you have and how one of the hardest things to find in assets is a negative
+
+0:47:53.8 --> 0:47:59.5
+correlation to other assets. And they generally move together in some way, shape, or form. But
+
+0:47:59.5 --> 0:48:05.1
+whenever a crisis happens, everything's correlation changes and they all start to move in the same
+
+0:48:05.1 --> 0:48:11.9
+direction. Commodities, historically, aka what we really all need at the end of the day,
+
+0:48:12.6 --> 0:48:18.4
+those are far and away during a crisis, the most negatively correlated asset group that you can
+
+0:48:18.4 --> 0:48:23.4
+look at. And that's really the groups that Bitcoin is competing from like a TradFi
+
+0:48:23.4 --> 0:48:30.8
+rail perspective, is competing for it to fall under. And I think the more it starts to fall
+
+0:48:30.8 --> 0:48:35.6
+into that type of a bucket, and not only that, but it becomes a truly homogenous and scarce
+
+0:48:35.6 --> 0:48:42.2
+commodity. That is the thing that gold is, and that is really the only thing that exists.
+
+0:48:42.3 --> 0:48:48.3
+And then you pair the fact that, cool, so if it achieves that, it has that. And it's the only one
+
+0:48:48.3 --> 0:48:52.4
+you can send anywhere in the world without asking anybody for permission. You can store it by
+
+0:48:52.4 --> 0:48:57.3
+memorizing a passphrase in your head or keeping it on a thumb drive as a country. It's like the
+
+0:48:57.3 --> 0:49:01.2
+advantages of an asset like that are unparalleled. There will be nothing else like in the world.
+
+0:49:01.6 --> 0:49:06.2
+So that is why narrative I think is really important because the question is, is the
+
+0:49:06.2 --> 0:49:11.5
+second we do start to see this shift of people being like, okay, Bitcoin is this scarce commodity
+
+0:49:11.5 --> 0:49:17.9
+and it moves as like a risk off asset. There's so much capital looking for something like that.
+
+0:49:17.9 --> 0:49:21.7
+Yes. And so that is kind of what I'm formulating
+
+0:49:21.7 --> 0:49:26.0
+with these shifts in the narrative is the second that happens, that's when there's a third narrative
+
+0:49:26.0 --> 0:49:30.7
+that's currently on the table that I think changes. And that's that Bitcoin will have
+
+0:49:30.7 --> 0:49:37.8
+diminishing returns. And if I think that the second its perception shifts towards being not
+
+0:49:37.8 --> 0:49:43.5
+this risky growth asset that is scarce and might become digital gold to, oh, no, this thing's in
+
+0:49:43.5 --> 0:49:48.0
+that category now, that's definitely happening. And people at the marginal buyers and sellers
+
+0:49:48.0 --> 0:49:54.5
+are ultimately trading it on that belief, that's when it moves into a new market size.
+
+0:49:54.8 --> 0:49:59.7
+And that's when the idea, it can move very rapidly from that. So that's ultimately my
+
+0:49:59.7 --> 0:50:06.4
+view on price. And then I go into, here's all the capital that is ready to move into something like
+
+0:50:06.4 --> 0:50:12.9
+this. That's basically in a substitute version of that. And the numbers are so large, they're
+
+0:50:12.9 --> 0:50:18.8
+not really worth talking about. I think what matters is the problem is solved as Bitcoin
+
+0:50:18.8 --> 0:50:25.3
+gets bigger. And that is, from an investor standpoint, investing in the inception of a
+
+0:50:25.3 --> 0:50:31.1
+new commodity or a monetary good is, it's recursive because as it gets bigger, it becomes
+
+0:50:31.1 --> 0:50:37.2
+more valuable for that purpose. And there really aren't investments that you can do that in for
+
+0:50:37.2 --> 0:50:43.6
+securities securities they get bigger um and and they generate more cash flow and you expect you
+
+0:50:43.6 --> 0:50:48.8
+know a tapering off over time whereas bitcoin gets more valuable for the function it serves
+
+0:50:48.8 --> 0:50:57.1
+as it gets larger so um yeah all of that combined it's um that that was kind of my take on on price
+
+0:50:57.1 --> 0:51:01.6
+and where i could see things going and it looks like we're getting to somewhat of a shift or
+
+0:51:01.6 --> 0:51:07.0
+inflection point around that yeah yeah i think something kind of clicked in my mind where i have
+
+0:51:07.0 --> 0:51:12.6
+like a new different view whereas like i just said you know it might take longer i actually
+
+0:51:12.6 --> 0:51:18.1
+just connected something that i watched last week i'll send it to you i saw a crazy video
+
+0:51:18.1 --> 0:51:23.6
+by hidden america i don't know if you know that youtube channel uh and the title of the video was
+
+0:51:23.6 --> 0:51:31.8
+bitcoin is the first emanation of the machine god or something it was extremely extremely crazy but
+
+0:51:31.8 --> 0:51:38.5
+i i loved it but one of the things he explained which what makes what made it click now for me
+
+0:51:38.5 --> 0:51:43.4
+with what you're saying right like with all everything you just said we should i think
+
+0:51:43.4 --> 0:51:49.2
+add the context in the digital machine ai agent world is where this is happening right so we're
+
+0:51:49.2 --> 0:51:53.4
+moving we're all moving there and there's stable coins and there's bitcoin there's all this
+
+0:51:53.4 --> 0:51:57.9
+fucking crypto and and whatnot right and we're moving into that world and there's all these
+
+0:51:57.9 --> 0:52:02.7
+new different actors there like the agents that we mentioned and this guy in the video he shares
+
+0:52:02.7 --> 0:52:07.8
+well, gold is the best base layer commodity money
+
+0:52:07.8 --> 0:52:09.0
+in the physical world.
+
+0:52:09.6 --> 0:52:15.0
+And then we abstracted that into coins, into bills, right?
+
+0:52:15.5 --> 0:52:17.8
+And then we abstracted that even further
+
+0:52:17.8 --> 0:52:19.8
+into electronic money, right?
+
+0:52:20.3 --> 0:52:23.9
+And electronic money, which is just an entry
+
+0:52:23.9 --> 0:52:25.8
+in a centralized database that shows up
+
+0:52:25.8 --> 0:52:27.6
+in your banking app, right?
+
+0:52:27.7 --> 0:52:30.0
+Or same as in your broker app with your stocks.
+
+0:52:31.6 --> 0:52:33.8
+That is the furthest abstraction you can make
+
+0:52:33.8 --> 0:52:36.4
+from the best-based layer commodity money
+
+0:52:36.4 --> 0:52:38.6
+in the physical realm.
+
+0:52:39.8 --> 0:52:43.1
+It cannot really go beyond that.
+
+0:52:43.6 --> 0:52:45.9
+Then if we move to the digital realm,
+
+0:52:46.2 --> 0:52:47.1
+right, the machine realm,
+
+0:52:48.3 --> 0:52:50.1
+what is the best-based layer commodity money
+
+0:52:50.1 --> 0:52:52.2
+in this digital realm?
+
+0:52:52.3 --> 0:52:53.3
+Well, that is Bitcoin.
+
+0:52:53.9 --> 0:52:56.6
+And there are going to be abstractions of Bitcoin
+
+0:52:56.6 --> 0:52:58.3
+or different representations, right?
+
+0:52:58.3 --> 0:53:01.0
+Or it's like, you know, this stable, you know,
+
+0:53:01.3 --> 0:53:05.6
+Tether has 40% backing in Bitcoin, whatever, right?
+
+0:53:05.6 --> 0:53:08.9
+So this stable coin is a partial abstraction
+
+0:53:08.9 --> 0:53:10.3
+or a representation of Bitcoin,
+
+0:53:10.4 --> 0:53:11.8
+however you want to define that.
+
+0:53:12.4 --> 0:53:13.8
+And then maybe on top of that,
+
+0:53:13.9 --> 0:53:17.2
+there can be something else or maybe not even, right?
+
+0:53:17.3 --> 0:53:18.4
+That is kind of my idea.
+
+0:53:18.7 --> 0:53:20.6
+Like in this digital realm,
+
+0:53:20.6 --> 0:53:23.0
+you cannot really abstract that far away
+
+0:53:23.0 --> 0:53:24.7
+from the base layer commodity
+
+0:53:24.7 --> 0:53:27.6
+because you either have the base layer commodity or not, right?
+
+0:53:27.6 --> 0:53:32.1
+There's no way to obfuscate if you own that or not.
+
+0:53:32.2 --> 0:53:35.4
+And you can build software and other protocols around.
+
+0:53:35.4 --> 0:53:38.8
+and on top of it that the agents can actually use
+
+0:53:38.8 --> 0:53:43.7
+to verify whether you have the collateral or not, right?
+
+0:53:43.7 --> 0:53:45.9
+Or if you have that backing or not.
+
+0:53:46.6 --> 0:53:50.4
+And so I think that's a very big idea
+
+0:53:50.4 --> 0:53:53.0
+that I got from that video
+
+0:53:53.0 --> 0:53:55.4
+because again, like we talked about,
+
+0:53:55.5 --> 0:53:56.4
+we are already there.
+
+0:53:56.5 --> 0:53:57.6
+Like the stable coins exist
+
+0:53:57.6 --> 0:54:00.2
+and Bitcoin already exists, right?
+
+0:54:00.2 --> 0:54:01.9
+And if Bitcoin just keeps chugging along
+
+0:54:01.9 --> 0:54:05.1
+and it stays this boring digital base layer
+
+0:54:05.1 --> 0:54:06.7
+of value basically,
+
+0:54:06.7 --> 0:54:10.4
+whatever the outside narrative is
+
+0:54:10.4 --> 0:54:12.0
+whoever won the midterms
+
+0:54:12.0 --> 0:54:14.2
+whatever the agents are saying
+
+0:54:14.2 --> 0:54:16.0
+which stable coin you should use
+
+0:54:16.0 --> 0:54:18.5
+and whatnot, all the things we don't know
+
+0:54:18.5 --> 0:54:19.9
+are going to happen like you mentioned
+
+0:54:19.9 --> 0:54:23.4
+the movement, so we're back to
+
+0:54:23.4 --> 0:54:25.5
+the paths and what is already happening
+
+0:54:25.5 --> 0:54:27.5
+the movement to this digital world
+
+0:54:27.5 --> 0:54:29.6
+the digital world of money, the digital world
+
+0:54:29.6 --> 0:54:31.6
+of value, the digital world of agents
+
+0:54:31.6 --> 0:54:32.8
+this machine world
+
+0:54:32.8 --> 0:54:36.0
+that is already in motion
+
+0:54:36.0 --> 0:54:37.4
+so it's going to happen
+
+0:54:37.4 --> 0:54:41.1
+But the question is more about the timeline,
+
+0:54:41.3 --> 0:54:42.8
+but I like what you said.
+
+0:54:43.2 --> 0:54:44.0
+And I think this is something
+
+0:54:44.0 --> 0:54:45.9
+that we've been talking about in Bitcoin for years.
+
+0:54:46.1 --> 0:54:49.0
+There will, by definition, be an inflection point
+
+0:54:49.0 --> 0:54:53.3
+just because Bitcoin has this absolute scarcity, right?
+
+0:54:53.5 --> 0:54:56.0
+And maybe it's the machines
+
+0:54:56.0 --> 0:54:59.5
+that will actually accelerate the adoption
+
+0:54:59.5 --> 0:55:01.7
+versus the people, you know,
+
+0:55:01.8 --> 0:55:04.1
+because the people are psyoped by fiat money, right?
+
+0:55:04.2 --> 0:55:06.6
+They are just, you know, vastly asleep.
+
+0:55:06.6 --> 0:55:09.5
+It's the ultimate stupidity gap is really what we're fighting.
+
+0:55:09.5 --> 0:55:14.4
+Yeah. It's like the agent just decided for you. Yeah. Yeah. What do you think about that?
+
+0:55:15.5 --> 0:55:24.2
+Totally. Well, so I'm writing about a lot of this right now for someone like on this
+
+0:55:24.2 --> 0:55:28.3
+agentic bank run piece that I've been moving. I'm using it as a way to really frame how I think,
+
+0:55:28.3 --> 0:55:33.4
+you know, we move towards Bitcoin within some of it in the agentic decision making. But
+
+0:55:33.4 --> 0:55:47.8
+But when we move, so I think a lot of it starts with the idea of, to your point about the
+
+0:55:47.8 --> 0:55:54.5
+base layer, and a lot of it starts with an idea of, okay, well, is there a stupidity
+
+0:55:54.5 --> 0:55:58.5
+gap between just operating Bitcoin versus something else?
+
+0:55:59.1 --> 0:56:04.3
+And I wrote a paper back in 2022 called Banks Without Bankers, and it was really trying
+
+0:56:04.3 --> 0:56:11.6
+to address this idea of... If we were to try to criticize the ultimate stupidity gap that exists
+
+0:56:11.6 --> 0:56:17.6
+within banking, it being fractional reserve. Why are you putting your money in something where the
+
+0:56:17.6 --> 0:56:24.0
+money is not there in its entirety? And this was something I wrote a lot about in 2021 after I wrote
+
+0:56:24.0 --> 0:56:31.0
+my book. It was the first topic I was really interested in. And I spent a lot of time and I
+
+0:56:31.0 --> 0:56:35.3
+could ramble about it for a while. But the conclusion is basically fractional reserve
+
+0:56:35.3 --> 0:56:41.2
+is something that has historically always emerged in markets, even in free markets or relatively
+
+0:56:41.2 --> 0:56:47.1
+free markets around this for banking systems. And because of that, the burden of proof, I think,
+
+0:56:47.1 --> 0:56:53.2
+on Bitcoiners who believe it will not is on them. There's a long historical precedent for it. It's
+
+0:56:53.2 --> 0:56:58.2
+just a market-driven phenomenon. I have my personal preferences for things, but ultimately,
+
+0:56:58.2 --> 0:57:03.0
+I want the market-driven phenomenon to exist. So the question becomes, is fractional reserve the
+
+0:57:03.0 --> 0:57:08.3
+result of some form of fundamental market demand, which economists would argue for,
+
+0:57:08.7 --> 0:57:14.8
+saying having an elastic form of money, something that allows credit to exist as a proportion of
+
+0:57:14.8 --> 0:57:22.2
+the money is valuable in an economy for absorbing shocks? Whole debate, right? Or is it just due to
+
+0:57:22.2 --> 0:57:27.5
+an inefficiency of technology? And as we evolve into the proper set of technology, eventually
+
+0:57:27.5 --> 0:57:35.8
+it'll completely close that gap. So I write about how I think that this new system, the 2022 paper
+
+0:57:35.8 --> 0:57:40.9
+that I wrote on this, Banks Without Bankers, that was getting to the point of this new system,
+
+0:57:41.4 --> 0:57:46.0
+we will know in this type of a system whether or not there is some sort of market purpose
+
+0:57:46.0 --> 0:57:55.7
+for fractional reserve. And that's what's really interesting. I think that there's ways that you
+
+0:57:55.7 --> 0:58:02.2
+can use a lot of these very novel financial concepts of flash loans and automated bank runs
+
+0:58:02.2 --> 0:58:06.9
+where a bank run would turn into just a refreshment of whatever token you're representing
+
+0:58:06.9 --> 0:58:11.2
+of it. And that's just an automated function that you all have. And you can only use banks
+
+0:58:11.2 --> 0:58:18.7
+that are participating in something like that. And it's like you got to drive to the bank and
+
+0:58:18.7 --> 0:58:22.0
+pull your money out. It's just like you have a token that's refreshing instantaneously over the
+
+0:58:22.0 --> 0:58:27.4
+internet. So if we have a bunch of mechanisms set up in this new type of a system that kind of
+
+0:58:27.4 --> 0:58:31.7
+pretty much make it technologically impossible to have a fractional reserve bank, then the question
+
+0:58:31.7 --> 0:58:36.3
+becomes, well, would one exist? And I think really the argument for it goes back to the beginning of
+
+0:58:36.3 --> 0:58:44.5
+this conversation, yield. The economist will argue, who's in support of it, that credit expansion
+
+0:58:44.5 --> 0:58:45.7
+through fractional reserve
+
+0:58:45.7 --> 0:58:47.9
+is the lowest form of credit expansion
+
+0:58:47.9 --> 0:58:53.9
+or it is the most efficient version of it.
+
+0:58:54.1 --> 0:58:56.8
+The slowest, the least destructive probably.
+
+0:58:57.0 --> 0:58:58.1
+Yeah, yeah, exactly.
+
+0:58:58.6 --> 0:59:00.8
+And as long as like there's some market level,
+
+0:59:01.0 --> 0:59:03.2
+like is a 99% reserve enough?
+
+0:59:03.3 --> 0:59:05.0
+Is a 98% reserve enough?
+
+0:59:05.5 --> 0:59:06.8
+You know, and there's some market level.
+
+0:59:06.9 --> 0:59:08.5
+Historically in free banking systems
+
+0:59:08.5 --> 0:59:10.3
+is about 20 to 30% reserves
+
+0:59:10.3 --> 0:59:12.6
+is what like private market fractional reserve banking
+
+0:59:12.6 --> 0:59:13.9
+looked like on a gold standard.
+
+0:59:14.5 --> 0:59:18.8
+Um, so, and, and that was like, generally speaking with some bankruptcies happening
+
+0:59:18.8 --> 0:59:22.4
+here and there, and then the competitors buying it up and like the customer is not losing
+
+0:59:22.4 --> 0:59:23.0
+their deposits.
+
+0:59:23.0 --> 0:59:26.9
+You just, you know, you lose the game of profiting off this and the big guy gets bigger.
+
+0:59:27.3 --> 0:59:33.7
+Um, but those systems lasted centuries and, uh, and, and, and, you know, for like being
+
+0:59:33.7 --> 0:59:39.0
+in 19th century, 17th, 18th century institution, like pretty wildly successful, at least based
+
+0:59:39.0 --> 0:59:40.0
+on the historical record.
+
+0:59:40.0 --> 0:59:48.0
+um so i i think it's the but back to the point of does economic yield drive it does issuing credit
+
+0:59:48.0 --> 0:59:52.7
+through fractional reserve structure have a place in the market that can't be substituted with
+
+0:59:52.7 --> 0:59:57.9
+something else like a non-fractional reserve you know collateralized credit or um a fully
+
+0:59:57.9 --> 1:00:02.6
+reserve institution uh is that enough credit because the credit's still being issued under
+
+1:00:02.6 --> 1:00:07.6
+a narrow bank model under a fully reserved bank um credit's still being issued but then you have
+
+1:00:07.6 --> 1:00:12.2
+some degree of maturity mismatch that's happening with your assets so you can still lose deposit or
+
+1:00:12.2 --> 1:00:18.1
+money because you have a liability that doesn't pay back or the liability defaults so is it that
+
+1:00:18.1 --> 1:00:22.8
+you need to have only it just doesn't need to be a double reserve system you know it's kind of this
+
+1:00:22.8 --> 1:00:28.9
+spectrum basically of how much credit to ultimately issue and and that is basically a market question
+
+1:00:28.9 --> 1:00:36.3
+of how much credit in proportion to monetary reserve would exist in that type of a system
+
+1:00:36.3 --> 1:00:41.2
+And I think a good way of thinking about this too is that credit money and commodity money,
+
+1:00:41.3 --> 1:00:46.0
+like the difference is that like a commodity allows you to store value that you created in
+
+1:00:46.0 --> 1:00:50.0
+the past and bring it to the present. It allows you to move from the past to the present. Credit
+
+1:00:50.0 --> 1:00:55.1
+allows you to take an expectation of value created in the future. It has like a fundamental role.
+
+1:00:55.8 --> 1:01:01.5
+The questions are the proportions and fiat has obviously expanded the proportions to non-market
+
+1:01:01.5 --> 1:01:07.1
+extents that you know have all these functional issues that destroy the economy society and
+
+1:01:07.1 --> 1:01:13.0
+you know we can go on about that all day but um yeah it's a super interesting theoretical question
+
+1:01:13.0 --> 1:01:19.1
+and there's a lot of ways to think about it yeah i know you i know you have to go so uh i will share
+
+1:01:19.1 --> 1:01:23.9
+my thought but i think this is a new a new conversation maybe there's a third avenue where
+
+1:01:23.9 --> 1:01:30.8
+you know uh the the the central bankers usually say well you know two percent inflation is a way
+
+1:01:30.8 --> 1:01:34.4
+to incentivize spending and economic activity
+
+1:01:34.4 --> 1:01:35.6
+and so and so, right?
+
+1:01:36.9 --> 1:01:40.0
+Maybe in the agentic economy
+
+1:01:40.0 --> 1:01:42.9
+and all the new markets that are going to pop up
+
+1:01:42.9 --> 1:01:45.6
+that we have no clue about, like you mentioned before,
+
+1:01:46.5 --> 1:01:53.1
+maybe that activity is also just enough
+
+1:01:53.1 --> 1:01:56.1
+to actually prove the point
+
+1:01:56.1 --> 1:01:59.8
+that there's no incentive really needed
+
+1:01:59.8 --> 1:02:05.0
+to perform, you know, all that spending
+
+1:02:05.0 --> 1:02:06.2
+and all that economic activity
+
+1:02:06.2 --> 1:02:11.5
+to upkeep with the system of credits, right?
+
+1:02:11.5 --> 1:02:12.2
+Like this whole idea,
+
+1:02:12.4 --> 1:02:14.6
+like we're going to be infinitely more productive
+
+1:02:14.6 --> 1:02:19.1
+and we're going to be able to do infinitely more things
+
+1:02:19.1 --> 1:02:23.2
+through all these agentic actors
+
+1:02:23.2 --> 1:02:25.5
+than we've ever done before, right?
+
+1:02:25.5 --> 1:02:29.0
+Like it is just going to multiply the agent,
+
+1:02:29.0 --> 1:02:31.4
+like the economic activity of one person
+
+1:02:31.4 --> 1:02:35.1
+into all these different agents
+
+1:02:35.1 --> 1:02:37.0
+that are working for them.
+
+1:02:37.3 --> 1:02:41.3
+So maybe there's even like a context there
+
+1:02:41.3 --> 1:02:45.7
+where your agent tries something, it fails.
+
+1:02:45.8 --> 1:02:46.7
+Okay, fine, it fails.
+
+1:02:46.8 --> 1:02:47.8
+I move on to the next one.
+
+1:02:47.8 --> 1:02:49.4
+Like your velocity of doing stuff,
+
+1:02:49.5 --> 1:02:52.3
+of trying stuff, either building or buying or trying,
+
+1:02:52.7 --> 1:02:56.9
+it's just way, way higher than now in the physical world.
+
+1:02:57.0 --> 1:02:59.4
+So maybe that is also something
+
+1:02:59.4 --> 1:03:03.3
+that kind of offsets or maybe incentivizes
+
+1:03:03.3 --> 1:03:06.9
+the harder money standard
+
+1:03:06.9 --> 1:03:11.2
+rather than perpetual debt creation.
+
+1:03:11.3 --> 1:03:13.2
+But I think that's a different conversation.
+
+1:03:13.4 --> 1:03:14.2
+And I know you need to go,
+
+1:03:14.2 --> 1:03:15.8
+but I do want to ask you one last question.
+
+1:03:17.0 --> 1:03:18.4
+Maybe you already shared it,
+
+1:03:18.4 --> 1:03:21.9
+but I'd love to get your view
+
+1:03:21.9 --> 1:03:25.2
+or like a view you hold with very high conviction
+
+1:03:25.2 --> 1:03:27.0
+that you still think most Bitcoiners
+
+1:03:27.0 --> 1:03:28.2
+or traditional investors
+
+1:03:28.2 --> 1:03:30.2
+or just TradFi people bankers
+
+1:03:30.2 --> 1:03:32.5
+would call crazy or mid-curve?
+
+1:03:35.6 --> 1:03:39.1
+At this point, I think it's that Bitcoin can be full-fledged money
+
+1:03:39.1 --> 1:03:41.2
+and perform all the monetary functions.
+
+1:03:41.4 --> 1:03:44.7
+I think that there's, you know, in my world,
+
+1:03:45.4 --> 1:03:48.4
+I think there's not, like, there's a group of people
+
+1:03:48.4 --> 1:03:51.5
+who I don't think totally believe that.
+
+1:03:52.1 --> 1:03:55.6
+And there's the persistent digital gold narrative.
+
+1:03:56.5 --> 1:03:58.3
+And, you know, I think that that's step one
+
+1:03:58.3 --> 1:03:59.9
+of what it can ultimately be.
+
+1:04:00.5 --> 1:04:07.1
+but um i think when you look at history and how money has existed and when you think about it
+
+1:04:07.1 --> 1:04:17.4
+very fundamentally um that the the the reasons that they think bitcoin is just more of a reserve
+
+1:04:17.4 --> 1:04:23.4
+asset than being something we'll be directly trading peer-to-peer one day are i i think it's
+
+1:04:23.4 --> 1:04:28.9
+just more of a failure of imagination because we haven't had we don't understand how this technology
+
+1:04:28.9 --> 1:04:33.5
+uh, or the financial system around it will ultimately exist. And, um, I think the more
+
+1:04:33.5 --> 1:04:37.8
+that you think about that, it becomes obvious that functionally speaking, something like that
+
+1:04:37.8 --> 1:04:42.1
+absolutely would work as long as the deflationary, you know, scarce money exists in the world.
+
+1:04:42.5 --> 1:04:49.1
+Um, I think people would be trading it peer to peer and, um, and in every other direction
+
+1:04:49.1 --> 1:04:53.9
+ultimately points to that. It's just a question of time scale, um, and in building and building
+
+1:04:53.9 --> 1:05:04.3
+the system around it and um uh you know educating more and more people i agree man and yeah let's
+
+1:05:04.3 --> 1:05:09.2
+see let's see where it goes i really hope we'll see it in our lifetime i think i think we will
+
+1:05:09.2 --> 1:05:15.1
+um i think we definitely will in our lifetime it might take a bit longer than that's a good
+
+1:05:15.1 --> 1:05:21.8
+comfortable with it would be hard for me to not know if we're gonna get there i we should get
+
+1:05:21.8 --> 1:05:29.0
+there if it doesn't happen in our lifetime you know i think uh shot might be lower i i would
+
+1:05:29.0 --> 1:05:33.5
+expect something like that to be within the next 30 years yeah well at least we'll see the path
+
+1:05:33.5 --> 1:05:39.2
+ahead i think before we die yeah you know where it's gonna go all right man well this was a fun
+
+1:05:39.2 --> 1:05:44.6
+exploration thank you so much for your time and uh yeah we'll stay in touch thank you all right
+
+1:05:44.6 --> 1:05:49.2
+take care man thank you i hope you enjoyed this episode if you did you can click here to find more
+
+1:05:49.2 --> 1:05:53.8
+just like it, and click here to find all Bitcoin for Millennials podcast episodes.
+
+1:05:54.3 --> 1:05:58.9
+Also, if you want to help me shine a light on the message of Bitcoin, please like this
+
+1:05:58.9 --> 1:06:01.3
+video and subscribe to stay connected.
+
+1:06:01.7 --> 1:06:03.3
+I hope to see you for a next episode.
+
+1:06:03.7 --> 1:06:03.9
+Bye.
