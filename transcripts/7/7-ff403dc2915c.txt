@@ -1,0 +1,782 @@
+0:00:01.4 --> 0:00:26.3
+Many people bought Bitcoin to get away from the suits, the asset managers, the Wall Street gangsters that blew up the global economy in 2008 and then got bailed out for the trouble. Bitcoin was the exit door. It was the thing you held against the system. And now look around. The biggest asset manager on planet Earth holds Bitcoin for you. The US government has a strategic reserve of it, or at least that's what they say.
+
+0:00:26.3 --> 0:00:32.8
+Michael Saylor and his company Strategy own 848,000 coins and won't stop buying.
+
+0:00:33.2 --> 0:00:35.3
+The Rebellion has ticker symbols now.
+
+0:00:35.5 --> 0:00:37.8
+It's a line item on corporate balance sheets.
+
+0:00:38.1 --> 0:00:40.7
+So there's this question underneath everything.
+
+0:00:40.9 --> 0:00:43.6
+And most people are too proud to ask it directly.
+
+0:00:44.0 --> 0:00:45.2
+So they ask it sideways.
+
+0:00:45.6 --> 0:00:51.0
+The question is, did we win or did we get acquired or was Bitcoin hijacked?
+
+0:00:51.2 --> 0:00:54.0
+I want to sit in that discomfort with you for a minute
+
+0:00:54.0 --> 0:00:57.0
+because I don't think the answer is what many people think.
+
+0:00:57.4 --> 0:01:00.5
+Some Bitcoin maximalists are screaming that this is corruption.
+
+0:01:01.0 --> 0:01:03.9
+The capitalists are screaming that this is victory.
+
+0:01:04.3 --> 0:01:04.9
+And here's the thing.
+
+0:01:05.2 --> 0:01:07.3
+I think they're both about half right.
+
+0:01:07.6 --> 0:01:11.4
+And the half they're both missing is the most interesting part of the entire story.
+
+0:01:11.7 --> 0:01:14.5
+So let me say the thing I actually believe.
+
+0:01:14.6 --> 0:01:17.5
+And then I'm going to spend the rest of this video earning it.
+
+0:01:17.9 --> 0:01:22.6
+The Bitcoin capitalists are dragging Bitcoin across the adoption chasm right now.
+
+0:01:22.6 --> 0:01:29.2
+whether you like it or not and yes it's risky some of them are going to blow up spectacularly
+
+0:01:29.2 --> 0:01:35.6
+and Bitcoin is going to be completely totally fine for a reason that's so simple it almost
+
+0:01:35.6 --> 0:01:41.2
+sounds like a joke let me take you somewhere first though somewhere that's gonna seem like
+
+0:01:41.2 --> 0:01:46.9
+a detour and then suddenly won't I'm Bram Kanstein, this is Bitcoin for Millennials and if you are
+
+0:01:46.9 --> 0:01:51.0
+enjoying my content it would mean a lot to me if you could subscribe to the channel and like my
+
+0:01:51.0 --> 0:01:57.4
+video to support my journey. Thanks a lot. Now let's dive in. Here's what most people get wrong
+
+0:01:57.4 --> 0:02:04.1
+about technology. They think it gets adopted all at once. Like one day nobody has the thing and then
+
+0:02:04.1 --> 0:02:10.4
+everybody does. That is not how it works. It's never how it works. Technology gets adopted in
+
+0:02:10.4 --> 0:02:15.8
+waves and the waves are so predictable that a sociologist mapped the whole thing out back in
+
+0:02:15.8 --> 0:02:24.2
+1962. His name was Everett Rogers. His book was Diffusion of Innovations. And if you've ever seen
+
+0:02:24.2 --> 0:02:29.0
+that bell curve, you know the one with the little categories of people underneath it, that's his.
+
+0:02:29.4 --> 0:02:35.1
+That's where this comes from. What Rogers found is that any new technology moves through five
+
+0:02:35.1 --> 0:02:41.6
+groups of people and they always, always show up in the same order. First, the innovators, a tiny
+
+0:02:41.6 --> 0:02:48.1
+group, about 2.5%. These are the obsessives, the people running the weird new software in 2010
+
+0:02:48.1 --> 0:02:54.1
+because they think it's beautiful, not because it does anything useful yet. Then come the early
+
+0:02:54.1 --> 0:03:00.1
+adopters, about 13.5%. The visionaries, the opinion leaders, the ones who saw it early and
+
+0:03:00.1 --> 0:03:06.4
+wouldn't shut up about it. You probably know which one you were, right? Then you hit the big
+
+0:03:06.4 --> 0:03:12.1
+middle of the curve, the early majority. That's a third of everybody. Then the late majority,
+
+0:03:12.3 --> 0:03:18.8
+another third. And finally, the laggards, the last 16% who only adopt the thing when not adopting it
+
+0:03:18.8 --> 0:03:25.6
+becomes more painful than adopting it. Okay, so far, this is just a curve. Here's where it gets
+
+0:03:25.6 --> 0:03:31.4
+good. In 1991, a man named Geoffrey Moore looks at Rogers' curve and he notices something kind
+
+0:03:31.4 --> 0:03:37.1
+brutal. There's a gap in it, a crack. Right between the early adopters and the early majority,
+
+0:03:37.3 --> 0:03:42.7
+there's this break. He called it the chasm, and he wrote a hugely famous book about it called
+
+0:03:42.7 --> 0:03:49.1
+Crossing the Chasm. So why is there a gap? Why is there a chasm? Because the early adopters and
+
+0:03:49.1 --> 0:03:55.0
+the early majority are completely different animals. They want opposite things. The early
+
+0:03:55.0 --> 0:04:00.6
+adopter, the visionary, they want the revolution. They want the radical break from the old way of
+
+0:04:00.6 --> 0:04:06.2
+doing things. For them, the risk is the whole point. That's the fun. But the early majority,
+
+0:04:06.4 --> 0:04:12.8
+the pragmatics, they want the exact opposite. They don't want a revolution. They want an evolution.
+
+0:04:13.1 --> 0:04:18.0
+They want proof. They want it safe. They want it to be the kind of thing their accountant won't
+
+0:04:18.0 --> 0:04:22.8
+scream at them about. They sit there with their arms crossed and they wait in Roger's own words
+
+0:04:22.8 --> 0:04:28.6
+until there's evidence the thing actually works. Now, Bitcoin is sitting right in that gap and we
+
+0:04:28.6 --> 0:04:33.8
+are watching the bridge being built in real time by exactly the people the early crowd can't stand.
+
+0:04:34.3 --> 0:04:39.8
+Let me ask you something, and really think about it before you answer. Who electrified America?
+
+0:04:40.2 --> 0:04:45.2
+Was it the people who loved electricity, the hobbyists, the tinkerers, the Edison fanboys?
+
+0:04:45.2 --> 0:04:51.9
+No. In 1903, only about 10% of American homes had electric power, and the enthusiasts had been
+
+0:04:51.9 --> 0:04:57.5
+playing with electricity for decades at that point. So what changed? Capital showed up. Big,
+
+0:04:57.5 --> 0:05:02.6
+boring industrial capital. Power companies and eventually the federal government, the Tennessee
+
+0:05:02.6 --> 0:05:08.9
+Valley Authority in 1933, literally built running power lines out to rural places the market hadn't
+
+0:05:08.9 --> 0:05:15.0
+gotten around to yet. The same exact story happened with the car. Household car ownership in America
+
+0:05:15.0 --> 0:05:22.6
+didn't cross 50% until 1951. Think about that. The car was invented decades earlier. It took two
+
+0:05:22.6 --> 0:05:28.1
+world wars and an entire industrial supply chain before the automobile went from a rich guy's toy
+
+0:05:28.1 --> 0:05:34.1
+to a thing sitting in every driveway in the country. The telephone took decades to reach
+
+0:05:34.1 --> 0:05:39.4
+half of American homes. The personal computer, it sat in the hands of guys soldering circuit boards
+
+0:05:39.4 --> 0:05:45.3
+in their garages until a whole ecosystem grew up around it. Business software, printers, tech
+
+0:05:45.3 --> 0:05:51.4
+support, training, more had a name for that. He called it the whole product, the complete package.
+
+0:05:51.4 --> 0:05:58.9
+See, the visionary will happily buy a bare, half-finished protocol and build the rest themselves because they love it.
+
+0:05:59.1 --> 0:06:01.1
+But the pragmatist needs the whole thing.
+
+0:06:01.4 --> 0:06:03.1
+Wrapped up, guaranteed, and safe.
+
+0:06:03.5 --> 0:06:04.7
+You want a fresh example?
+
+0:06:04.9 --> 0:06:05.6
+Electric cars.
+
+0:06:06.0 --> 0:06:11.5
+For years, EVs were this niche thing for true believers and people who wanted to make a statement.
+
+0:06:12.0 --> 0:06:13.3
+And then something clicked.
+
+0:06:13.8 --> 0:06:20.7
+Researchers noticed there's this tipping point, right around 5% of new car sales, where adoption suddenly goes vertical.
+
+0:06:20.7 --> 0:06:25.2
+And every single country that crossed that line had the same things in common.
+
+0:06:25.7 --> 0:06:31.3
+Government incentives, commercial money, and charging stations built by companies that just wanted to make a profit.
+
+0:06:32.0 --> 0:06:40.3
+By 2024, electric cars were over 20% of global sales, more than 17 million of them in one year, over half in China.
+
+0:06:40.6 --> 0:06:44.3
+That did not happen because the early believers started believing harder.
+
+0:06:44.4 --> 0:06:47.2
+It happened because boring money got involved.
+
+0:06:47.8 --> 0:06:49.4
+Do you see the pattern yet?
+
+0:06:49.4 --> 0:06:55.5
+There is not a single major technology in history that crossed the chasm on the strength of its earliest believers alone.
+
+0:06:55.8 --> 0:06:56.7
+Not one.
+
+0:06:57.4 --> 0:07:01.7
+Every transformative technology that ever mattered needed a second wave of people.
+
+0:07:02.1 --> 0:07:09.5
+Pragmatist people, commercial people, people who did not care about the philosophy even a little bit and just wanted the returns, the safety, the utility.
+
+0:07:09.9 --> 0:07:14.5
+And they were almost always people the early crowd found kind of distasteful.
+
+0:07:14.5 --> 0:07:29.1
+When I first really connected those two things, the chasm and the distaste, I realized that if you're a Bitcoiner and you cannot stand what's happening with the financialization, the suits showing up, the ETFs, all of it, history has some uncomfortable news for you.
+
+0:07:29.4 --> 0:07:34.1
+The people you can't stand, they're the ones who finished the job. They always have been.
+
+0:07:34.4 --> 0:07:41.2
+So let's get concrete here. Where is Bitcoin actually sitting on this curve? And I won't use vibes, I'll use real numbers.
+
+0:07:41.2 --> 0:07:45.6
+As of early 2025, about 4% of the world owns Bitcoin.
+
+0:07:45.9 --> 0:07:47.7
+In the US, it's around 14.
+
+0:07:48.1 --> 0:07:52.2
+River Financial put out this report that framed it about as starkly as you can.
+
+0:07:52.6 --> 0:07:57.8
+They said Bitcoin's market cap, even sitting between $1.5 and $2 trillion, is less than
+
+0:07:57.8 --> 0:08:00.0
+1% of its potential market.
+
+0:08:00.4 --> 0:08:04.2
+And they compared where we are right now to the internet in 1990.
+
+0:08:04.8 --> 0:08:10.3
+Now, 2005, when your mom got her first email address, 1990, before the web browser even
+
+0:08:10.3 --> 0:08:16.6
+existed. We are early. Still, after everything, after all those years, we are still that early.
+
+0:08:17.0 --> 0:08:24.2
+And now look at who's buying, because it's not just cypherpunks anymore. Strategy hold 848,000
+
+0:08:24.2 --> 0:08:30.1
+Bitcoin. That's about 4% of all the Bitcoin that will ever exist sitting on one single company's
+
+0:08:30.1 --> 0:08:36.3
+balance sheet. The US spot Bitcoin ETFs, which only launched in January of 2024. Between them,
+
+0:08:36.3 --> 0:08:42.1
+they hold something like 1.6 million coins. BlackRock's fund alone, a product that did not
+
+0:08:42.1 --> 0:08:47.2
+exist three years ago, became one of the most successful ETF launches in the history of the
+
+0:08:47.2 --> 0:08:53.0
+financial industry. And then in March 2025, the US government said they set up a strategic
+
+0:08:53.0 --> 0:08:58.4
+Bitcoin reserve by executive order with an explicit instruction written into it. These
+
+0:08:58.4 --> 0:09:03.8
+Bitcoin shall not be sold. That right there is a sign of the chasm crossing. That's what it
+
+0:09:03.8 --> 0:09:08.8
+physically looks like when it happens because here's what nobody tells you. The early majority
+
+0:09:08.8 --> 0:09:13.2
+does not show up wearing a Bitcoin t-shirt with a hardware wallet in their pocket and a node
+
+0:09:13.2 --> 0:09:17.7
+humming in their closet. That's not how they arrive. They arrive through a brokerage account,
+
+0:09:18.1 --> 0:09:23.5
+a corporate treasury, an ETF, a government reserve. They arrive through institutions because the
+
+0:09:23.5 --> 0:09:29.1
+institution is the wrapper that makes a pragmatist feel safe enough to finally say yes to Bitcoin.
+
+0:09:29.1 --> 0:09:33.8
+And you can hate the wrapper, I get it, but you have to understand what the wrapper is.
+
+0:09:34.2 --> 0:09:35.6
+The wrapper is the bridge.
+
+0:09:37.8 --> 0:09:42.0
+Bitcoin in self-custody is the revolution, but as we've recently seen with the COLDCARD
+
+0:09:42.0 --> 0:09:46.8
+exploit, you could have done everything right and still fall victim to faulty software.
+
+0:09:47.0 --> 0:09:52.3
+When I realized I never had the proper setup, even though I thought I had, I knew I needed
+
+0:09:52.3 --> 0:09:54.5
+help and that's how I found The Bitcoin Way.
+
+0:09:55.0 --> 0:09:59.1
+Their security experts taught me how to self-custody my Bitcoin the right way with air-gapped
+
+0:09:59.1 --> 0:10:04.0
+wallets, backups, running a node, the full architecture. None of their customers were
+
+0:10:04.0 --> 0:10:09.7
+affected by the COLDCARD exploit because they had the proper setup. Bitcoin is way less stressful
+
+0:10:09.7 --> 0:10:15.1
+when it's not a solo mission. That's why I partner with The Bitcoin Way aiming to help 1000 people
+
+0:10:15.1 --> 0:10:21.6
+get a 100% self-custody setup so they can enjoy the same sovereignty as I do. You can book a free
+
+0:10:21.6 --> 0:10:27.6
+intro call today with The Bitcoin Way team at thebitcoinway.com slash Bram. You'll end up with
+
+0:10:27.6 --> 0:10:34.1
+a bulletproof setup, more skills, and a lot more confidence. That's thebitcoinway.com slash Bram.
+
+0:10:36.2 --> 0:10:40.7
+If you're going to spend euros anyway, getting some of it back in Bitcoin makes a lot more sense
+
+0:10:40.7 --> 0:10:46.5
+to me than collecting points I'll probably never use. Invity is a European-based Bitcoin-only app
+
+0:10:46.5 --> 0:10:51.6
+that's launching its own Visa card in December. You can pay in euros or Bitcoin, earn cash back
+
+0:10:51.6 --> 0:10:56.8
+in Bitcoin, and even turn the spare change from everyday purchases into sats with their roundup
+
+0:10:56.8 --> 0:11:01.2
+feature. And there's a reason I'm telling you now. If you sign up for the card and have at least
+
+0:11:01.2 --> 0:11:06.7
+240 euros a month running through one of Invity's automated Bitcoin strategies by November 30,
+
+0:11:07.1 --> 0:11:13.1
+you can lock in their 1.5% cashback tier for life. You can download Invity through my link below. And
+
+0:11:13.1 --> 0:11:19.3
+if you're new, use code BRAM, that's B-R-A-M, to earn up to 50 euros in Bitcoin. If you're spending
+
+0:11:19.3 --> 0:11:27.4
+anyway, you might as well stack sats. Okay, so institutional adoption is normal, even necessary,
+
+0:11:27.4 --> 0:11:32.6
+fine but now I have to slow down because the Bitcoin fundamentalists are not wrong to be scared
+
+0:11:32.6 --> 0:11:38.3
+because there's a real danger in this and we already lived through a preview of it. In 2022
+
+0:11:38.3 --> 0:11:45.4
+we saw a bloodbath. Celsius, Voyager, BlockFi, Three Arrows Capital, FTX, Terra Luna, hundreds
+
+0:11:45.4 --> 0:11:51.6
+of billions of dollars just gone. Real people lost their savings. Some of them lost everything they
+
+0:11:51.6 --> 0:11:57.3
+had and the entire crypto world looked from the outside like one giant fraud held together with
+
+0:11:57.3 --> 0:12:02.8
+duct tape and lies. But here's what I need you to see about all that wreckage, because almost nobody
+
+0:12:02.8 --> 0:12:07.9
+frames it the right way. Every single one of those blowups was the same kind of failure, and not one
+
+0:12:07.9 --> 0:12:14.1
+of them, not a single one, was Bitcoin failing. Terra Luna was an algorithmic stablecoin, a coin
+
+0:12:14.1 --> 0:12:19.3
+that swore up and down it was worth a dollar, but it was backed by another token that it printed
+
+0:12:19.3 --> 0:12:25.2
+itself. There was no Bitcoin underneath it holding it up. It was paper backed by paper. So when
+
+0:12:25.2 --> 0:12:30.5
+confidence cracked in May 2022, the whole thing spiraled straight to zero in a matter of days.
+
+0:12:30.8 --> 0:12:36.8
+$40 billion vaporized. The founder, Do Kwon, is serving 15 years in prison right now.
+
+0:12:37.1 --> 0:12:42.4
+That was not a Bitcoin failure, that was a fake money failure. And then the dominoes started.
+
+0:12:42.8 --> 0:12:47.0
+Three Arrows Capital, this hedge fund, had borrowed enormous piles of money and bet it
+
+0:12:47.0 --> 0:12:52.5
+all heavily on stuff like Luna. So when Luna died, Three Arrows died. And because they had borrowed
+
+0:12:52.5 --> 0:12:57.8
+from basically everyone in the industry, everyone they borrowed from started to die too. Then
+
+0:12:57.8 --> 0:13:03.0
+Celsius and Voyager, turns out they'd quietly taken their customers' deposits and lent them out,
+
+0:13:03.3 --> 0:13:08.2
+rehypothecated them, used customers' coins for their own bets. So when the bets went bad,
+
+0:13:08.3 --> 0:13:13.8
+the customer money just wasn't there. And FTX did the most shameless version of the whole thing.
+
+0:13:13.8 --> 0:13:18.7
+They took customer money, funneled it over its own trading firm, Alameda, which had a secret
+
+0:13:18.7 --> 0:13:23.8
+little exemption from the rules every other customer had to follow. An $8.5 billion hole
+
+0:13:23.8 --> 0:13:29.9
+in the floor. And founder Sam Bankman-Fried got 25 years in jail. You see it right. Do you see
+
+0:13:29.9 --> 0:13:35.6
+the pattern? Every single one of these was somebody creating claims on Bitcoin that weren't actually
+
+0:13:35.6 --> 0:13:42.0
+backed by Bitcoin. IOUs, paper, trust me bro, the coins are totally here. Don't worry about it.
+
+0:13:42.3 --> 0:13:47.0
+Leverage stacked on top of leverage. Abstraction piled on top of abstraction until nobody could
+
+0:13:47.0 --> 0:13:53.4
+even see the hole anymore until it was way too late. And that entire time, every single day
+
+0:13:53.4 --> 0:13:58.5
+through that whole catastrophe, the Bitcoin network produced a block every 10 minutes like
+
+0:13:58.5 --> 0:14:03.7
+nothing was happening at all. Because to the protocol, nothing was happening. The base layer
+
+0:14:03.7 --> 0:14:09.2
+never so much as blinked. The thing that exploded was the layer of human promises that people had
+
+0:14:09.2 --> 0:14:15.9
+built on top of it. Now this, this is the part I find genuinely weirdly beautiful. And it's a real
+
+0:14:15.9 --> 0:14:20.9
+reason I'm not afraid of the capitalists the way the fundamentalists are. In the fiat system,
+
+0:14:20.9 --> 0:14:27.3
+when you build a giant tower of bad debt and leverage, you can hide it for years, for decades
+
+0:14:27.3 --> 0:14:33.8
+even. That's literally what 2008 was. Subprime mortgages got bundled up into securities and
+
+0:14:33.8 --> 0:14:38.7
+those got bundled into things called CDOs and those got insured by other things called credit
+
+0:14:38.7 --> 0:14:44.4
+default swaps layer on layer until almost nobody on earth could see the rot sitting at the very
+
+0:14:44.4 --> 0:14:50.2
+bottom. And when it finally cracked, what happened? The Federal Reserve came riding in with its
+
+0:14:50.2 --> 0:14:55.5
+bailouts. American international group AIG is a major global insurance and financial services
+
+0:14:55.5 --> 0:15:02.6
+organization. That one alone got $180 billion. Other banks got hundreds of billions more.
+
+0:15:03.2 --> 0:15:08.2
+Too big to fail. Do you remember that phrase? The losses got socialized. Spread out across
+
+0:15:08.2 --> 0:15:13.9
+every single person who holds dollars. And then the music just started back up. And that's the
+
+0:15:13.9 --> 0:15:19.3
+defining feature of fiat money. There's a lender of last resort. There is always somebody who can
+
+0:15:19.3 --> 0:15:25.0
+print the money to paper over the hole. It says it right there on the dollar, on the actual bill.
+
+0:15:25.1 --> 0:15:31.5
+It says this note is legal tender for all debts, public and private. It's backed by decree, by a
+
+0:15:31.5 --> 0:15:38.5
+promise that the debt will get honored somehow by someone eventually. It's elastic. You can always,
+
+0:15:38.5 --> 0:15:45.1
+always make more. Now, Bitcoin has none of that. Let me put it this way. There's no lender of
+
+0:15:45.1 --> 0:15:50.9
+last resort in Bitcoin. There's nobody, nobody who can print one extra coin to save you. There
+
+0:15:50.9 --> 0:15:56.4
+is no bailout layer. There will be 21 million coins and that's it. The dollar is backed by
+
+0:15:56.4 --> 0:16:02.6
+credit. Bitcoin is backed by proof of work, by actual energy, actually burned to produce blocks
+
+0:16:02.6 --> 0:16:09.0
+in its blockchain. Trust in fiat money relies on a promise. Trust in Bitcoin relies on physics.
+
+0:16:09.4 --> 0:16:14.4
+So when you try to run the old fiat games on top of Bitcoin, when you lever up and rehypothecate
+
+0:16:14.4 --> 0:16:19.8
+and build your cute little tower of IOUs, something completely different happens than what happens
+
+0:16:19.8 --> 0:16:25.9
+in fiat. Number one, you cannot hide nearly as long because Bitcoin gives you fewer layers to
+
+0:16:25.9 --> 0:16:30.9
+hide behind. And number two, when it finally cracks, nobody is coming to save you. There's
+
+0:16:30.9 --> 0:16:36.4
+no Fed bailout for Bitcoin. You either have the coins or you don't. And if you don't, you blow up.
+
+0:16:36.8 --> 0:16:41.8
+That's the mechanism. The reckless capitalists, they don't corrupt Bitcoin. They blow up against
+
+0:16:41.8 --> 0:16:46.6
+Bitcoin. The protocol doesn't even fight them. It doesn't need to. It just sits there, settling
+
+0:16:46.6 --> 0:16:51.3
+indifferent, producing its blocks every 10 minutes, while the people who lied about their
+
+0:16:51.3 --> 0:16:57.0
+reserves get found out and washed away. Because here's what Bitcoin actually is underneath all of
+
+0:16:57.0 --> 0:17:02.6
+it. Bitcoin is the thing that finally makes consequences real again. It's a filter, and every
+
+0:17:02.6 --> 0:17:07.0
+cycle it runs the reckless players through the filter, and the ones who were lying, the ones who
+
+0:17:07.0 --> 0:17:11.8
+didn't actually have the coins, they do not come out the other side. Think about the difference.
+
+0:17:12.0 --> 0:17:18.0
+The fiat system is designed to prevent blow-ups, which sounds nice, except what it really means is
+
+0:17:18.0 --> 0:17:24.1
+it just accumulates fragility quietly in the dark until the blow-up is so enormous that everyone on
+
+0:17:24.1 --> 0:17:30.6
+earth has to pay for it. Bitcoin is designed to allow blow-ups, which means it sheds its fragility
+
+0:17:30.6 --> 0:17:35.8
+constantly, all the time, and the people who pay are the people who actually took the risk.
+
+0:17:36.0 --> 0:17:40.5
+That is not a bug in the capitalist adoption story, you understand. That's the immune system.
+
+0:17:40.6 --> 0:17:46.0
+That's the thing keeping the body healthy. Now, I could stop right there and that would be a clean,
+
+0:17:46.2 --> 0:17:50.8
+satisfying, feel-good ending and you'd all go stack some more sats, but it wouldn't be the
+
+0:17:50.8 --> 0:17:56.1
+whole truth. The self-correction, the blow-up against Bitcoin thing, it only works down to a
+
+0:17:56.1 --> 0:18:01.6
+certain line. Let's call it the redemption line. And here's what it means. The redemption line is
+
+0:18:01.6 --> 0:18:06.8
+the layer where a paper claim can still be cashed in for actual Bitcoin. Above that line, where the
+
+0:18:06.8 --> 0:18:13.3
+IOUs still redeem for real Bitcoin, the whole system stays honest. Why? Because anybody can
+
+0:18:13.3 --> 0:18:18.6
+walk up and demand their coins and instantly find out if they're really there or not. That's what
+
+0:18:18.6 --> 0:18:24.6
+keeps everyone honest. The blow-ups happen, the truth comes out, and the liars get washed. But
+
+0:18:24.6 --> 0:18:29.7
+below that line, if the claims ever stop redeeming for real coins, if you can't actually get the
+
+0:18:29.7 --> 0:18:35.0
+Bitcoin back, then guess what you've just built? You've rebuilt fiat. You've rebuilt the exact
+
+0:18:35.0 --> 0:18:41.0
+thing that Bitcoin was invented to escape. Paper that points to nothing. And that, said properly,
+
+0:18:41.2 --> 0:18:46.7
+is the real fear of Bitcoin fundamentalists. It was never that institutions are cartoonishly evil,
+
+0:18:46.7 --> 0:18:51.9
+it's this. If enough Bitcoin gets locked up inside custodians and ETFs and lending desks,
+
+0:18:52.2 --> 0:18:56.3
+and then those players start quietly writing more claims than they have actual coins,
+
+0:18:56.6 --> 0:19:01.8
+you get paper Bitcoin. You get fractional reserve Bitcoin. You get the melting ice cube of the fiat
+
+0:19:01.8 --> 0:19:07.0
+system rebuilt right on top of the one asset that was supposed to be completely immune to it.
+
+0:19:07.4 --> 0:19:12.0
+Caitlin Long, who spent 22 years on Wall Street before she came one of the sharpest minds on
+
+0:19:12.0 --> 0:19:18.2
+exactly this problem says it perfectly. She says rehypothecation is antithetical to the Bitcoin
+
+0:19:18.2 --> 0:19:24.6
+ethos because there's a finite supply. So if more coins are owed than actually exist, there's no way
+
+0:19:24.6 --> 0:19:30.8
+to bail anyone out. And you see, that's not a flaw in her argument. That is the argument. The very
+
+0:19:30.8 --> 0:19:35.4
+same thing that makes Bitcoin self-correcting, the hard cap, the fact that you can't print more,
+
+0:19:35.4 --> 0:19:40.4
+that's the thing that makes paper Bitcoin so incredibly dangerous. Because the bailout that
+
+0:19:40.4 --> 0:19:47.1
+saves the fiat system here it literally cannot exist one other thing when those 2022 players
+
+0:19:47.1 --> 0:19:53.0
+blew up the people who eventually got made whole mostly they didn't get made whole by Bitcoin they
+
+0:19:53.0 --> 0:19:59.1
+got made whole by bankruptcy courts FTX creditors are getting paid back more than a hundred percent
+
+0:19:59.1 --> 0:20:04.1
+even in dollar terms which sounds amazing until you realize they're getting the dollar value of
+
+0:20:04.1 --> 0:20:10.2
+their crypto from November 2022 the absolute bottom of the market they got their dollars
+
+0:20:10.2 --> 0:20:16.0
+back and they missed the entire ride up. They were made whole in fiat money, not in Bitcoin.
+
+0:20:16.4 --> 0:20:22.6
+The old systems machinery did that, not Bitcoin. So where does this all leave us? The capitalists
+
+0:20:22.6 --> 0:20:28.5
+are necessary. They are. They're doing the thing that simply has to be done. The thing every single
+
+0:20:28.5 --> 0:20:34.1
+technology in history has needed, dragging Bitcoin across that adoption chasm and into the hands of
+
+0:20:34.1 --> 0:20:39.3
+the early majority. You don't have to like them, but adoption was always, always going to look like
+
+0:20:39.3 --> 0:20:45.1
+this because it has always looked like this for every technology that ever mattered. Boring money
+
+0:20:45.1 --> 0:20:50.9
+is how you win the mainstream. That's not my opinion, but just the historical record. And the
+
+0:20:50.9 --> 0:20:56.6
+fundamentalists, they are also necessary, completely necessary, because they are the ones standing there
+
+0:20:56.6 --> 0:21:01.6
+guarding the redemption line. They're the ones saying, not your keys, not your coins, running
+
+0:21:01.6 --> 0:21:07.4
+their own notes, refusing to let the whole thing drift up above the line into pure paper. And here's
+
+0:21:07.4 --> 0:21:14.0
+something wild. Saylor himself, the chief capitalist, the guy with 848,000 coins, he called
+
+0:21:14.0 --> 0:21:19.5
+the fundamentalists the guardians of Bitcoin's soul. And he's right. The capitalists drive the
+
+0:21:19.5 --> 0:21:24.1
+adoption. But the fundamentalists are the entire reason there's something real and honest underneath
+
+0:21:24.1 --> 0:21:30.6
+it that's actually worth adopting in the first place. So the capitalists need the fundamentalists.
+
+0:21:30.9 --> 0:21:36.6
+Reckless financialization is a genuine risk. It's real. And Saylor named it himself as the failure
+
+0:21:36.6 --> 0:21:43.1
+mode of his own cap. So the answer was never to stop the capitalists. You couldn't, even if you
+
+0:21:43.1 --> 0:21:49.3
+wanted to. The answer is to keep enough of Bitcoin honest, self-custodied, verifiable, redeemable,
+
+0:21:49.3 --> 0:21:54.4
+to hold that redemption line. Because as long as the line holds, the blow-ups stay healthy,
+
+0:21:54.8 --> 0:21:59.7
+the filter keeps running, the reckless keep washing out, and the network just keeps settling.
+
+0:22:00.1 --> 0:22:05.3
+Bitcoin does not need you to like the capitalists. The protocol couldn't care less about your
+
+0:22:05.3 --> 0:22:11.4
+feelings or mine. It is going to get adopted by suits, by governments, by investment funds. And a
+
+0:22:11.4 --> 0:22:16.2
+whole bunch of them are going to do dumb, levered, greedy things. And a whole bunch of them are going
+
+0:22:16.2 --> 0:22:21.6
+to blow up. And every single time one of them does, it is going to look like a crisis on the news.
+
+0:22:21.6 --> 0:22:28.0
+And it is actually going to be the system working exactly as designed. I'll end on this. The thing
+
+0:22:28.0 --> 0:22:34.0
+that attracted most of us, maybe it was never the rebellion. The rebellion was just a costume us
+
+0:22:34.0 --> 0:22:39.4
+early adopters were wearing. The thing we actually fell in love with is the honesty, the proof of
+
+0:22:39.4 --> 0:22:45.3
+work, the simple brutal fact that you either have the coins or you don't. And that thing, that's not
+
+0:22:45.3 --> 0:22:51.5
+going anywhere, no matter who shows up to buy it. So let them come, let them build their towers as
+
+0:22:51.5 --> 0:22:57.5
+high as they want. Bitcoin is just going to keep doing the one thing it has always done, the only
+
+0:22:57.5 --> 0:23:03.3
+thing it ever needed to do. It's going to keep producing blocks every 10 minutes and it's going
+
+0:23:03.3 --> 0:23:06.3
+to keep making the truth impossible to hide.
+
+0:23:06.7 --> 0:23:07.4
+Thanks for watching.
+
+0:23:07.8 --> 0:23:09.7
+Now go on, study Bitcoin.
+
+0:23:09.7 --> 0:23:11.6
+I hope you enjoyed this episode.
+
+0:23:11.8 --> 0:23:16.6
+If you did, you can click here to find more just like it and click here to find all Bitcoin
+
+0:23:16.6 --> 0:23:18.4
+for Millennials podcast episodes.
+
+0:23:19.0 --> 0:23:23.6
+Also, if you want to help me shine a light on the message of Bitcoin, please like this
+
+0:23:23.6 --> 0:23:26.0
+video and subscribe to stay connected.
+
+0:23:26.3 --> 0:23:28.0
+I hope to see you for a next episode.
+
+0:23:28.4 --> 0:23:28.5
+Bye.
