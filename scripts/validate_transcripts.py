@@ -117,7 +117,29 @@ def known_show(show_id):
         return any(s['show_id'] == show_id for s in json.load(f))
 
 
-def validate(rel):
+
+def find_replacement_chars(text):
+    """Return (total_count, line_count, first_line_no, first_timestamp) for literal U+FFFD."""
+    total = 0
+    line_count = 0
+    first_line = None
+    first_ts = None
+    current_ts = None
+    for idx, line in enumerate(text.split('\n'), 1):
+        cm = CUE_RE.match(line.strip())
+        if cm:
+            current_ts = line.strip().split(' -->')[0]
+        if '\ufffd' in line:
+            cnt = line.count('\ufffd')
+            total += cnt
+            line_count += 1
+            if first_line is None:
+                first_line = idx
+                first_ts = current_ts
+    return total, line_count, first_line, first_ts
+
+
+def validate(rel, warn_on_replacement_char=False):
     errors, warnings = [], []
     rel = rel.replace(os.sep, '/')
     if rel.startswith('./'):
@@ -160,6 +182,17 @@ def validate(rel):
         errors.append('contains NUL bytes (not a plain text file)')
     elif ctrl:
         warnings.append(f'contains {len(ctrl)} control character(s) (e.g. U+{ord(ctrl[0]):04X}); please strip them')
+    if '\ufffd' in text:
+        rc_total, rc_lines, rc_first_line, rc_ts = find_replacement_chars(text)
+        loc = f'line {rc_first_line} ({rc_ts})' if rc_ts else f'line {rc_first_line}'
+        msg = (
+            f'contains {rc_total} Unicode replacement character(s) (U+FFFD) '
+            f'across {rc_lines} line(s); first at {loc}'
+        )
+        if warn_on_replacement_char:
+            warnings.append(msg)
+        else:
+            errors.append(msg)
 
     blocks = [b.strip('\n') for b in re.split(r'\n(?:[ \t]*\n)+', text.strip()) if b.strip()]
     cues = 0
@@ -229,7 +262,7 @@ def main():
         return 0
     failed = 0
     for f in sorted(set(files)):
-        errs, warns = validate(f)
+        errs, warns = validate(f, warn_on_replacement_char=a.all)
         status = 'FAIL' if errs else 'OK  '
         print(f'{status} {f}')
         for w in warns[:5]:
