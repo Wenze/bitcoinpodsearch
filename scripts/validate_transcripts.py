@@ -18,9 +18,14 @@ Checks (errors fail the run, warnings do not):
         "Thanks for watching.", "Subscribe.", ...), identical or near-identical after normalisation
       - 30+ consecutive identical or near-identical cues of any text (real episodes peak at 24)
       - low diversity: one normalised cue makes up more than 50% of all cues (files with >= 20 cues)
+  * non-blocking quality warnings (Issue #88; proposed starting defaults, never fail CI):
+      - sparse cues: duration >= 10s with < 1 word/s (may reflect music, silence, or language differences)
+      - high cue overlap: >= 10 overlapping consecutive positive-duration pairs AND >= 20% of valid adjacent pairs
+      - zero-duration cues: start == end after timestamp normalisation (summarised per file)
 Exit code 0 = all files valid, 1 = at least one error.
 """
 import argparse, difflib, json, os, re, subprocess, sys, unicodedata
+from fractions import Fraction
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PATH_RE = re.compile(r'^transcripts/([^/]+)/([^/]+)\.txt$')
@@ -30,6 +35,13 @@ MIN_CUES, MIN_WORDS = 20, 100   # below this: warning (site has sparse episodes)
 HARD_MIN_CUES, HARD_MIN_WORDS = 3, 10
 MAX_BYTES = 5_000_000
 ROUNDING_SLACK = 1.0  # seconds; feed SRTs occasionally end a fraction of a second before they start
+
+# Non-blocking quality warning thresholds (Issue #88; proposed starting defaults, warnings only)
+SPARSE_MIN_SECONDS = 10.0     # long cue duration floor (seconds) for sparse-cue warning
+SPARSE_MAX_WPS = 1.0          # word-rate ceiling (words/second); strictly below triggers warning
+OVERLAP_MIN_PAIRS = 10        # minimum overlapping consecutive positive-duration pairs
+OVERLAP_MIN_RATIO = 0.20      # minimum fraction of valid adjacent positive-duration pairs
+QUALITY_WARN_MAX_EXAMPLES = 2 # max (block, timestamp) examples shown per warning category
 
 # Whisper hallucination-loop detection (thresholds tuned on 1,664 real site transcripts: 0 false positives)
 HALLUCINATION_PHRASES = {
@@ -96,6 +108,67 @@ def hallucination_checks(texts):
             if share > DIVERSITY_SHARE:
                 errors.append(f'low diversity: "{top[:40]}" is {counts[top]} of {n} cues ({share:.0%})')
     return errors
+
+
+def _format_examples(items, limit=QUALITY_WARN_MAX_EXAMPLES):
+    return ', '.join(f'block {block_no} at {ts}' for block_no, ts in items[:limit])
+
+
+def quality_warnings(cue_meta):
+    """Return non-blocking quality warnings (at most one per category per file).
+
+    Each item in cue_meta is (block_no, start_ds, end_ds, start_str, word_count),
+    where start_ds and end_ds are exact integer tenths of a second from CUE_RE.
+    """
+    warnings = []
+    if not cue_meta:
+        return warnings
+
+    sparse_min_ds = int(round(SPARSE_MIN_SECONDS * 10))
+    sparse_max_wps = Fraction(str(SPARSE_MAX_WPS))
+    overlap_min_ratio = Fraction(str(OVERLAP_MIN_RATIO))
+
+    sparse_hits = []
+    zero_hits = []
+    overlap_hits = []
+    valid_pairs = 0
+
+    for idx, (block_no, start_ds, end_ds, start_str, word_count) in enumerate(cue_meta):
+        dur_ds = end_ds - start_ds
+        if dur_ds == 0:
+            zero_hits.append((block_no, start_str))
+        elif dur_ds >= sparse_min_ds and Fraction(word_count * 10, dur_ds) < sparse_max_wps:
+            sparse_hits.append((block_no, start_str))
+
+        if idx > 0:
+            _, prev_start_ds, prev_end_ds, _, _ = cue_meta[idx - 1]
+            if prev_end_ds > prev_start_ds and end_ds > start_ds:
+                valid_pairs += 1
+                if min(prev_end_ds, end_ds) - max(prev_start_ds, start_ds) > 0:
+                    overlap_hits.append((block_no, start_str))
+
+    if sparse_hits:
+        warnings.append(
+            f'sparse cues: {len(sparse_hits)} cue(s) >= {SPARSE_MIN_SECONDS:g}s with < {SPARSE_MAX_WPS:g} word/s '
+            f'(e.g. {_format_examples(sparse_hits)}); may reflect music, silence, or language differences'
+        )
+    if (
+        valid_pairs > 0
+        and len(overlap_hits) >= OVERLAP_MIN_PAIRS
+        and Fraction(len(overlap_hits), valid_pairs) >= overlap_min_ratio
+    ):
+        pct = (len(overlap_hits) / valid_pairs) * 100.0
+        warnings.append(
+            f'high cue overlap: {len(overlap_hits)}/{valid_pairs} ({pct:.1f}%) consecutive cue pairs overlap '
+            f'(e.g. {_format_examples(overlap_hits)}); rolling captions can explain this'
+        )
+    if zero_hits:
+        warnings.append(
+            f'zero-duration cues: {len(zero_hits)} cue(s) with start == end '
+            f'(e.g. {_format_examples(zero_hits)})'
+        )
+    return warnings
+
 
 _queue_cache = {}
 
@@ -198,6 +271,7 @@ def validate(rel, warn_on_replacement_char=False):
     cues = 0
     words = 0
     cue_texts = []
+    cue_meta = []
     prev_start = -1.0
     last_end = 0.0
     for i, b in enumerate(blocks, 1):
@@ -210,8 +284,11 @@ def validate(rel, warn_on_replacement_char=False):
                 break
             continue
         g = [int(x) for x in cm.groups()]
-        start = g[0] * 3600 + g[1] * 60 + g[2] + g[3] / 10
-        end = g[4] * 3600 + g[5] * 60 + g[6] + g[7] / 10
+        start_ds = (g[0] * 3600 + g[1] * 60 + g[2]) * 10 + g[3]
+        end_ds = (g[4] * 3600 + g[5] * 60 + g[6]) * 10 + g[7]
+        start = start_ds / 10
+        end = end_ds / 10
+        start_str = lines[0].strip().split(' -->')[0]
         body = '\n'.join(lines[1:]).strip()
         if not body:
             errors.append(f'block {i}: timestamp has no transcript text')
@@ -225,8 +302,10 @@ def validate(rel, warn_on_replacement_char=False):
         prev_start = max(prev_start, start)
         last_end = max(last_end, end)
         cues += 1
+        cue_words = len(body.split())
         cue_texts.append(body)
-        words += len(body.split())
+        cue_meta.append((i, start_ds, end_ds, start_str, cue_words))
+        words += cue_words
 
     if cues == 0:
         errors.append('no timestamped cues found')
@@ -234,6 +313,8 @@ def validate(rel, warn_on_replacement_char=False):
         errors.append(f'too little content ({cues} cues, {words} words; need at least {HARD_MIN_CUES} cues and {HARD_MIN_WORDS} words)')
     elif cues < MIN_CUES or words < MIN_WORDS:
         warnings.append(f'little content ({cues} cues, {words} words); fine for a short or sparse episode, check it is complete')
+    if cue_meta:
+        warnings.extend(quality_warnings(cue_meta))
     if cue_texts:
         errors.extend(hallucination_checks(cue_texts))
     return errors, warnings
